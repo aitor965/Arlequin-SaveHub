@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.11.5.beta3",
+  "tag_name": "v26.11.6-beta.3",
+  "published_at": "2026-11-29T03:10:16Z",
+  "body": "- TVHub: nueva app para Google TV y Android TV («Instalar en la TV») con menos retraso y hasta 120 FPS; el navegador de la TV ya va a 60 FPS, con la opción «Menos retraso», la calidad «Rápida» para shooters y un aviso en las TV Samsung."
+ },
+ {
   "name": "Arlequin GameHub 26.11.5.beta2",
   "tag_name": "v26.11.6-beta.2",
   "published_at": "2026-11-28T03:55:25Z",
