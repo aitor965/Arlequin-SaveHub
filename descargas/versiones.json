@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.11.5.beta4",
+  "tag_name": "v26.11.6-beta.4",
+  "published_at": "2026-11-30T14:16:36Z",
+  "body": "- ShopHub: al buscar por nombre solo salen los juegos que buscas, nuevo interruptor «Ocultar gratis» y la ficha te dice en qué tienda es más barato.\n- TVHub: interruptor «1080p a 60 Hz» para Miracast, aviso de que el Chromecast va sin cifrar por la wifi y la app de la TV, más segura.\n- RemoteHub: para vincular un móvil hay que aceptarlo en el PC y los móviles que no uses en 30 días se quitan solos (actualiza la app del móvil).\n- Seguridad: GameHub comprueba que la dirección a la que manda tus envíos es la oficial."
+ },
+ {
   "name": "Arlequin GameHub 26.11.5.beta3",
   "tag_name": "v26.11.6-beta.3",
   "published_at": "2026-11-29T03:10:16Z",
