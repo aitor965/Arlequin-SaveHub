@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.1",
+  "tag_name": "v26.12.1",
+  "published_at": "2026-12-03T03:05:55Z",
+  "body": "- 🌐 Idioma nuevo: ucraniano (Українська).\n- Biblioteca: nuevo Ankama Launcher 2, con grupos de cuentas y tus personajes de Dofus con sus horas. «Jugar» ya no abre el juego dos veces, y tener abierto solo el lanzador ya no cuenta como jugar.\n- Ficha del juego: botón «Tus FPS / Comunidad», y cerrar o apagar ya no pierde la partida medida.\n- SaveHub: botón «Rehacer la lista de huecos» si no se puede leer.\n- HUD y mirilla: sin avisos falsos del conector de 16 pines en las RTX 4060 y 5060.\n- Estadísticas: monitores con pulgadas, resolución y Hz.\n- ShopHub: te avisa cuando baja un juego de tus deseados, dice dónde es más barato y puedes ocultar los gratis y otras tiendas.\n- SocialHub: cada juego ocupa todo el ancho y salen primero los directos en tu idioma.\n- TVHub: app para Google TV y Android TV con hasta 120 FPS, y «1080p a 60 Hz» en Miracast.\n- RemoteHub: vincular un móvil hay que aceptarlo en el PC; controlar el directo y los botones propios son de ArlequinPro.\n- Privacidad: con «Ayuda a mejorar Arlequin» se envían los minutos que juegas cada día, sin decir a qué (se apaga en Opciones).\n- Estabilidad: si Windows no deja crear la ventana, GameHub sigue en POTATO MODE, y gasta menos mientras juegas."
+ },
+ {
   "name": "Arlequin GameHub 26.12.0.beta2",
   "tag_name": "v26.12.0-beta.2",
   "published_at": "2026-12-03T00:01:55Z",
