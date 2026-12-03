@@ -35,13 +35,13 @@
 
 <main class="contenedor legal">
   <h1>Privacy policy</h1>
-  <p class="fecha">Last updated: 30 November 2026 · Applies to Arlequin GameHub (including SaveHub, its save backup part) · This is a translation of the <a href="../privacy-policy.html">Spanish version</a>, which prevails in case of doubt.</p>
+  <p class="fecha">Last updated: 3 December 2026 · Applies to Arlequin GameHub (including SaveHub, its save backup part) · This is a translation of the <a href="../privacy-policy.html">Spanish version</a>, which prevails in case of doubt.</p>
 
   <div class="caja">
     <strong>In short:</strong> Arlequin GameHub runs on your PC. It doesn't need an account, doesn't show ads and your
     saves stay on your computer, unless you decide to upload backups to your own Google Drive, OneDrive or Dropbox
     account. The first time you open it you're offered <b>Help improve Arlequin</b>, which anonymously shares save paths,
-    the computer's hardware and, if you turn it on, your sessions' FPS (section 3). You're asked with a Yes or a No
+    the computer's hardware, the minutes played each day (without saying which games) and, if you turn it on, your sessions' FPS (section 3). You're asked with a Yes or a No
     (nothing is chosen in advance) and you can change it later in Options.
   </div>
 
@@ -124,7 +124,7 @@
       <tr><td>Google Apps Script (project)</td><td>Only with <b>Help improve Arlequin</b> turned on.</td>
         <td>The anonymous data in section 3.</td></tr>
       <tr><td>Supabase (project)</td><td>With <b>Help improve Arlequin</b> turned on (the submissions in section 3 and the
-        crash reports in 3.7); when you send a suggestion (3.8); when GameHub starts and every 6 hours, to read the
+        crash reports in 3.7; with it turned off, only the window report you agree to send); when you send a suggestion (3.8); when GameHub starts and every 6 hours, to read the
         project's notices and settings; when you open the Hall of Fame, to read it up to date; and when an AimHub run
         starts with AimHub shared, to ask for its run ticket (3.5.1); and when GameHub starts, when you open LootHub and every 4 hours, to read the list of free games.</td>
         <td>What those sections describe. The reads are a normal request: Supabase may see your IP address under its own
@@ -229,10 +229,11 @@
 
   <h3 id="metricas">3.3 Each metric separately</h3>
   <p>In <b>Options → Privacy and data</b> you can choose what you share: save and settings paths, hardware, screens, peripherals
-  (keyboard, mouse, controllers and headsets), internet, country, sessions with FPS, BenchHub and AimHub. What you don't share isn't sent. You still see your own data in
+  (keyboard, mouse, controllers and headsets), internet, country, sessions with FPS, hours played, BenchHub and AimHub. What you don't share isn't sent. You still see your own data in
   GameHub the same way (Your PC, your FPS and the "Runs on my PC" filter). What's worked out from community data (for
   example, FPS estimates with other players' sessions, comparisons or statistics) is only shown to those who share
   that same metric or have ArlequinPro.</p>
+  <p><b>Hours played:</b> with Help improve Arlequin and the <b>Hours played</b> metric turned on, GameHub notes on your computer the minutes you play each day and sends them when you close the game: only the day and that day's total minutes, <b>without saying which games</b>, with the same identifiers as the other submissions (the installation's and the computer's). They are used for the total hours played on this website's home page, which is published as a sum for everyone. Your computer keeps the last 45 days at most. If you turn off the metric or Help improve, nothing is noted and what was noted is deleted. If you previously had the sessions with FPS metric turned off, this one starts turned off.</p>
 
   <h3 id="uso">3.4 Where it's stored and what it's used for</h3>
   <p>Submissions are stored in private files in the project's Drive (Google Apps Script) and in a private project database
@@ -310,6 +311,7 @@
     <li>the GameHub version, the Windows version, the date and the random installation identifier.</li>
   </ul>
   <p><b>No screenshots are taken</b>, and nothing you see, type or have on your PC is sent. Before sending it, your user folder and user name are removed from the text. If the option is off, crashes stay on your PC (20 at most) and are not sent.</p>
+  <p><b>If GameHub's window can't be created at startup</b>, the report also includes: how long GameHub waited, the WebView2 version, the computer's total and free memory, free disk space in ranges (for example, “less than 5 GB”), whether GameHub's data folders can be written to, how many WebView2 and GameHub processes are open, whether GameHub was opened when Windows started and how many minutes the PC has been on. Never names of files, folders or other programs. On Windows, <b>with Help improve Arlequin turned off</b>, a window asks for your permission before sending this report: it is only sent if you press “Send”; with “Don't send”, it isn't even saved. You can have your answer remembered and change it in <b>Options → Privacy and data</b>. This is the only exception: other crashes are not sent with the option off.</p>
 
   <h2 id="sugerencias">3.8 Suggestions and problems</h2>
   <p>In <b>Options → Privacy and data</b> you can write a suggestion or a problem to the developer. It is sent right away,
