@@ -35,13 +35,13 @@
 
 <main class="contenedor legal">
   <h1>Polityka prywatności</h1>
-  <p class="fecha">Ostatnia aktualizacja: 30 listopada 2026 · Dotyczy Arlequin GameHub (w tym SaveHub, części odpowiedzialnej za kopie zapisów) · To tłumaczenie <a href="../privacy-policy.html">wersji hiszpańskiej</a>, która ma pierwszeństwo w razie wątpliwości.</p>
+  <p class="fecha">Ostatnia aktualizacja: 3 grudnia 2026 · Dotyczy Arlequin GameHub (w tym SaveHub, części odpowiedzialnej za kopie zapisów) · To tłumaczenie <a href="../privacy-policy.html">wersji hiszpańskiej</a>, która ma pierwszeństwo w razie wątpliwości.</p>
 
   <div class="caja">
     <strong>W skrócie:</strong> Arlequin GameHub działa na twoim komputerze. Nie wymaga konta, nie pokazuje reklam, a twoje
     zapisy zostają na twoim komputerze, chyba że zdecydujesz się wysyłać kopie na własne konto Google Drive, OneDrive lub Dropbox.
     Przy pierwszym uruchomieniu zostanie ci zaproponowane <b>Pomóż ulepszyć Arlequin</b>, co anonimowo udostępnia ścieżki zapisów,
-    sprzęt komputera i, jeśli to włączysz, FPS z twoich sesji (sekcja 3). Pytanie pada z odpowiedzią Tak lub Nie
+    sprzęt komputera, minuty gry każdego dnia (bez podawania w jakie gry) i, jeśli to włączysz, FPS z twoich sesji (sekcja 3). Pytanie pada z odpowiedzią Tak lub Nie
     (nic nie jest wybrane z góry), a później możesz to zmienić w Opcjach.
   </div>
 
@@ -124,7 +124,7 @@
       <tr><td>Google Apps Script (projekt)</td><td>Tylko przy włączonym <b>Pomóż ulepszyć Arlequin</b>.</td>
         <td>Dane anonimowe z sekcji 3.</td></tr>
       <tr><td>Supabase (projekt)</td><td>Przy włączonym <b>Pomóż ulepszyć Arlequin</b> (dane z sekcji 3 i
-        raporty awarii z 3.7); gdy wysyłasz sugestię (3.8); przy starcie GameHub i co 6 godzin, aby odczytać
+        raporty awarii z 3.7; przy wyłączonym tylko raport o oknie, na którego wysłanie się zgodzisz); gdy wysyłasz sugestię (3.8); przy starcie GameHub i co 6 godzin, aby odczytać
         komunikaty i ustawienia projektu; gdy otwierasz Hall of Fame, aby odczytać go w aktualnej wersji; gdy podejście w AimHub
         zaczyna się przy udostępnianym AimHub, aby poprosić o jego bilet podejścia (3.5.1); oraz przy starcie GameHub, gdy otwierasz LootHub i co 4 godziny, aby odczytać listę darmowych gier.</td>
         <td>To, co opisują te sekcje. Odczyty to zwykłe żądanie: Supabase może widzieć twój adres IP zgodnie z własną
@@ -228,10 +228,11 @@
 
   <h3 id="metricas">3.3 Każda metryka osobno</h3>
   <p>W <b>Opcje → Prywatność i dane</b> możesz wybrać, co udostępniasz: ścieżki zapisów i ustawień, sprzęt, ekrany, peryferia
-  (klawiaturę, mysz, kontrolery i słuchawki), internet, kraj, sesje z FPS, BenchHub i AimHub. To, czego nie udostępniasz, nie jest wysyłane. Nadal widzisz swoje dane w
+  (klawiaturę, mysz, kontrolery i słuchawki), internet, kraj, sesje z FPS, godziny gry, BenchHub i AimHub. To, czego nie udostępniasz, nie jest wysyłane. Nadal widzisz swoje dane w
   GameHub tak samo (Twój PC, twoje FPS i filtr „Działa na moim PC”). To, co jest wyliczane z danych społeczności (na
   przykład szacunki FPS z sesji innych graczy, porównania lub statystyki), jest pokazywane tylko tym, którzy udostępniają
   tę samą metrykę lub mają ArlequinPro.</p>
+  <p><b>Godziny gry:</b> przy włączonym Pomóż ulepszyć Arlequin i włączonej metryce <b>Godziny gry</b> GameHub zapisuje na twoim komputerze, ile minut grasz każdego dnia, i wysyła to po zamknięciu gry: tylko dzień i łączną liczbę minut tego dnia, <b>bez podawania w jakie gry</b>, z tymi samymi identyfikatorami co pozostałe dane (instalacji i komputera). Służą do łącznej liczby godzin gry na stronie głównej tej witryny, publikowanej jako suma wszystkich. Na twoim komputerze przechowywane jest najwyżej ostatnie 45 dni. Jeśli wyłączysz metrykę lub Pomóż ulepszyć, nic nie jest zapisywane, a to, co zapisano, jest usuwane. Jeśli metryka sesji z FPS była wcześniej wyłączona, ta na początku też jest wyłączona.</p>
 
   <h3 id="uso">3.4 Gdzie jest przechowywane i do czego służy</h3>
   <p>Wysyłki są przechowywane w prywatnych plikach na Dysku projektu (Google Apps Script) i w prywatnej bazie danych projektu
@@ -309,6 +310,7 @@
     <li>wersja GameHub, wersja Windows, data i losowy identyfikator instalacji.</li>
   </ul>
   <p><b>Nie są robione zrzuty ekranu</b> i nie jest wysyłane nic z tego, co widzisz, piszesz lub masz na komputerze. Przed wysłaniem z tekstu usuwany jest twój folder użytkownika i nazwa użytkownika. Jeśli opcja jest wyłączona, awarie zostają na twoim komputerze (najwyżej 20) i nie są wysyłane.</p>
+  <p><b>Jeśli przy starcie nie da się utworzyć okna GameHub</b>, raport zawiera też: jak długo GameHub czekał, wersję WebView2, całkowitą i wolną pamięć komputera, wolne miejsce na dysku w przedziałach (na przykład „mniej niż 5 GB”), czy można zapisywać w folderach danych GameHub, ile procesów WebView2 i GameHub jest otwartych, czy GameHub uruchomił się wraz z Windows i od ilu minut komputer jest włączony. Nigdy nazw plików, folderów ani innych programów. W Windows, <b>przy wyłączonym Pomóż ulepszyć Arlequin</b>, okno prosi o zgodę przed wysłaniem tego raportu: jest wysyłany tylko po naciśnięciu „Wyślij”; przy „Nie wysyłaj” nie jest nawet zapisywany. Możesz zaznaczyć zapamiętanie odpowiedzi i zmienić ją w <b>Opcje → Prywatność i dane</b>. To jedyny wyjątek: inne awarie przy wyłączonej opcji nie są wysyłane.</p>
 
   <h2 id="sugerencias">3.8 Sugestie i problemy</h2>
   <p>W <b>Opcje → Prywatność i dane</b> możesz napisać do twórcy sugestię lub problem. Jest wysyłane od razu,
