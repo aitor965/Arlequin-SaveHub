@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.3.beta1",
+  "tag_name": "v26.12.4-beta.1",
+  "published_at": "2026-12-03T15:20:37Z",
+  "body": "- Actualizar: si GameHub no puede abrir su ventana y se queda en POTATO MODE, ahora se puede actualizar desde ahí con un botón.\n- POTATO MODE: si falta Microsoft Edge WebView2, el aviso pide instalarlo en vez de reiniciar el PC."
+ },
+ {
   "name": "Arlequin GameHub 26.12.3",
   "tag_name": "v26.12.3",
   "published_at": "2026-12-03T06:44:04Z",
