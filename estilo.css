@@ -426,6 +426,7 @@ details p { color: var(--tenue); margin: 10px 0 0; font-size: 14.5px; }
 .est-tarjeta-titulo { margin: 0 0 9px; font-size: 13.5px; font-weight: 800; color: #fff; }
 .est-fila { display: flex; align-items: center; gap: 9px; font-size: 12.5px; padding: 2px 0; min-width: 0; }
 .est-fila.sangria { padding-left: 24px; }
+.est-fila.sangria.dos { padding-left: 48px; }
 .est-puesto { width: 18px; flex: none; text-align: right; font-size: 11px; color: var(--tenue); font-variant-numeric: tabular-nums; }
 .est-valor { width: 38%; flex: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: rgb(232 236 246 / .9); }
 .est-ver { display: inline-block; margin-top: 8px; font-size: 12px; font-weight: 700; }
@@ -476,6 +477,7 @@ html[dir="rtl"] .hall-pestanas .hall-antiguas { margin-left: 0; margin-right: au
 html[dir="rtl"] .hall-capa-opciones button, html[dir="rtl"] .est-pestanas button, html[dir="rtl"] .est-linea { text-align: right; }
 html[dir="rtl"] .est-linea-valor .est-junto { margin-left: 0; margin-right: 12px; }
 html[dir="rtl"] .est-fila.sangria { padding-left: 0; padding-right: 24px; }
+html[dir="rtl"] .est-fila.sangria.dos { padding-right: 48px; }
 html[dir="rtl"] .est-puesto { text-align: left; }
 html[dir="rtl"] .est-detalle-lista { padding-right: 0; padding-left: 4px; }
 html[dir="rtl"] .en-beta { margin-right: 0; margin-left: 4px; }

@@ -1,5 +1,4 @@
-// Copia de src/fabrica.js de GameHub para el Hall of Fame de la web (filtro y etiqueta de OC). Si cambia allí, volver a
-// copiarla (herramienta del chat de la web: hall.py). Expone window.FABRICA.ocDeFila(fila de lab_runs).
+// Copia de src/fabrica.js de GameHub (la genera herramientas/textos_web_estadisticas.py): no cambiar aquí.
 (function () {
 // Datos de fábrica de procesadores y gráficas de sobremesa, para saber si una prueba de BenchHub lleva
 // overclock (`ocDe`): lo que va por encima de lo que da la pieza de fábrica. Revisado a mano el 18-10-2026 (las
@@ -215,7 +214,7 @@ function gbpsVram(mhz, gpu) {
 function clDeModelo(modelo) {
   const m = String(modelo || '').toUpperCase()
   for (let i = 1; i < m.length; i++) {
-    if (m[i] !== 'C' || !/[0-9HL]/.test(m[i - 1])) continue
+    if (m[i] !== 'C' || !/[0-9HL ]/.test(m[i - 1])) continue
     const d = m.slice(i + 1).match(/^\d+/)?.[0]
     if (d?.length === 2 && +d >= 9 && +d <= 60) return +d
   }
@@ -224,6 +223,15 @@ function clDeModelo(modelo) {
 
 const n = (x) => (typeof x === 'number' ? x : parseFloat(x))
 const r1 = (x) => Math.round(x * 10) / 10
+
+// RAM con overclock (la misma regla que `ram_con_oc` de Control Hub): más rápida que la de fábrica de sus módulos, o con un CL
+// más bajo a una velocidad parecida o con menos latencia real en ns (CL / MT/s; un 3 % de margen), como una 3733 CL14 en unos
+// módulos de 4400 C19.
+function ramConOc(mts, cl, fm, fcl) {
+  if (!(fm > 0 && mts > 0)) return false
+  if (mts > fm + 150) return true
+  return cl > 0 && fcl > 0 && cl < fcl && (mts >= fm - 50 || cl / mts < 0.97 * fcl / fm)
+}
 
 // Lo que lleva overclock en una prueba: { cpu: [...], ram: [...], gpu: [...], hay } con un motivo por cosa ({ id, datos }:
 // el texto lo pone `textoOc`). Lo que no se puede leer (Curve Optimizer, undervolt) no sale.
@@ -239,7 +247,7 @@ function ocDe(p) {
   if (cpu?.tdp && n(p.ppt) > cpu.tdp * 1.35 * 1.1) oc.cpu.push({ id: 'pbo', w: Math.round(n(p.ppt)), fabrica: Math.round(cpu.tdp * 1.35) })
   // RAM más rápida que la de su perfil de fábrica (XMP/EXPO), o a la misma con un CL más bajo.
   const [mts, cl, fm, fcl] = [n(p.ramMts), n(p.ramCl), n(p.ramMtsFabrica), n(p.ramClFabrica)]
-  if (fm > 0 && mts > 0 && (mts > fm + 150 || (cl > 0 && fcl > 0 && cl < fcl && mts >= fm - 50))) {
+  if (ramConOc(mts, cl, fm, fcl)) {
     oc.ram.push({ id: 'ram', mts, cl: cl > 0 ? cl : null, fabrica: fm, cl_fabrica: fcl > 0 ? fcl : null })
   }
   // La memoria de la gráfica más de un 2 % por encima de la de fábrica (en Gbps, como la da el driver en la prueba).
@@ -274,5 +282,5 @@ function ocDeFila(f) {
     return ocDeEntrada({ piezas: { portatil: !!f.laptop, cpu: f.cpu_model, gpu: f.gpu_model }, datos: d && typeof d === 'object' ? d : {}, ajustes: a })
   } catch (e) { return null }
 }
-window.FABRICA = { ocDeFila: ocDeFila }
+window.FABRICA = { ocDeFila: ocDeFila, gbpsVram: gbpsVram }
 })()
