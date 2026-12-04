@@ -326,10 +326,48 @@
       a.innerHTML = '<span class="boton-dos"><span>' + a.innerHTML + '</span><small class="detalle"></small></span>'
       a.querySelector('.detalle').textContent = texto
     }
+    // Cómo se instala, desplegable debajo de la nota del botón de Linux (pedido por el dueño el 04-12-2026).
+    function instalar(a) {
+      var I = {
+      "es": ["Cómo se instala en Linux y en la Steam Deck", "Descarga la AppImage con el botón de arriba. No hay instalador: ese archivo es el programa.", "Muévela a una carpeta fija (por ejemplo, una carpeta «Aplicaciones» dentro de tu carpeta personal).", "Clic derecho en el archivo → Propiedades → Permisos → marca que se puede ejecutar como programa.", "Ábrela con doble clic.", "En la Steam Deck, hazlo todo en Modo escritorio (botón STEAM → Encendido → Cambiar a escritorio).", "No tienes que volver a descargarla: se actualiza sola."],
+      "en": ["How to install it on Linux and Steam Deck", "Download the AppImage with the button above. There is no installer: that file is the program.", "Move it to a folder where it will stay (for example, an “Applications” folder inside your home folder).", "Right-click the file → Properties → Permissions → allow running it as a program.", "Double-click to open it.", "On Steam Deck, do all of this in Desktop Mode (STEAM button → Power → Switch to Desktop).", "You don't need to download it again: it updates itself."],
+      "zh-CN": ["如何在 Linux 和 Steam Deck 上安装", "用上面的按钮下载 AppImage。没有安装程序：这个文件就是程序本身。", "把它移到一个固定的文件夹（例如个人文件夹里的“应用程序”文件夹）。", "右键单击文件 → 属性 → 权限 → 允许作为程序执行。", "双击打开。", "在 Steam Deck 上，请在桌面模式下完成这些步骤（STEAM 键 → 电源 → 切换至桌面模式）。", "无需重新下载：它会自动更新。"],
+      "ru": ["Как установить на Linux и Steam Deck", "Скачайте AppImage кнопкой выше. Установщика нет: этот файл и есть программа.", "Переместите его в постоянную папку (например, в папку «Приложения» внутри домашней папки).", "Щёлкните по файлу правой кнопкой → Свойства → Права → разрешите запуск как программы.", "Откройте двойным щелчком.", "На Steam Deck делайте всё это в режиме рабочего стола (кнопка STEAM → Питание → Перейти на рабочий стол).", "Скачивать заново не нужно: программа обновляется сама."],
+      "pt-BR": ["Como instalar no Linux e no Steam Deck", "Baixe a AppImage pelo botão acima. Não há instalador: esse arquivo é o programa.", "Mova-o para uma pasta fixa (por exemplo, uma pasta “Aplicativos” dentro da sua pasta pessoal).", "Clique com o botão direito no arquivo → Propriedades → Permissões → permita executar como programa.", "Abra com um duplo clique.", "No Steam Deck, faça tudo no Modo Desktop (botão STEAM → Ligar/Desligar → Mudar para o desktop).", "Não precisa baixar de novo: ele se atualiza sozinho."],
+      "de": ["So installierst du es unter Linux und auf dem Steam Deck", "Lade die AppImage mit dem Knopf oben herunter. Es gibt kein Installationsprogramm: Diese Datei ist das Programm.", "Verschiebe sie in einen festen Ordner (zum Beispiel einen Ordner „Anwendungen“ in deinem persönlichen Ordner).", "Rechtsklick auf die Datei → Eigenschaften → Berechtigungen → Ausführen als Programm erlauben.", "Öffne sie mit einem Doppelklick.", "Auf dem Steam Deck machst du das alles im Desktop-Modus (STEAM-Taste → Ein/Aus → Zum Desktop wechseln).", "Du musst sie nicht erneut herunterladen: Sie aktualisiert sich selbst."],
+      "fr": ["Comment l’installer sous Linux et sur Steam Deck", "Télécharge l’AppImage avec le bouton ci-dessus. Il n’y a pas d’installateur : ce fichier est le programme.", "Déplace-la dans un dossier où elle restera (par exemple un dossier « Applications » dans ton dossier personnel).", "Clic droit sur le fichier → Propriétés → Permissions → autorise son exécution comme programme.", "Ouvre-la par un double-clic.", "Sur Steam Deck, fais tout cela en mode Bureau (bouton STEAM → Marche/Arrêt → Passer au bureau).", "Pas besoin de la retélécharger : elle se met à jour toute seule."],
+      "it": ["Come installarlo su Linux e Steam Deck", "Scarica l’AppImage con il pulsante qui sopra. Non c’è un installatore: quel file è il programma.", "Spostalo in una cartella fissa (per esempio una cartella «Applicazioni» dentro la tua cartella personale).", "Clic destro sul file → Proprietà → Permessi → consenti di eseguirlo come programma.", "Aprilo con un doppio clic.", "Su Steam Deck fai tutto in Modalità desktop (tasto STEAM → Alimentazione → Passa al desktop).", "Non devi riscaricarlo: si aggiorna da solo."],
+      "ja": ["Linux と Steam Deck へのインストール方法", "上のボタンから AppImage をダウンロードします。インストーラーはありません。このファイルがプログラム本体です。", "置き場所を決めたフォルダーに移動します(例:ホームフォルダー内の「アプリ」フォルダー)。", "ファイルを右クリック → プロパティ → パーミッション → プログラムとしての実行を許可します。", "ダブルクリックで起動します。", "Steam Deck では、すべてデスクトップモードで行います(STEAM ボタン → 電源 → デスクトップに切り替え)。", "もう一度ダウンロードする必要はありません。自動で更新されます。"],
+      "pl": ["Jak zainstalować na Linuksie i Steam Decku", "Pobierz AppImage przyciskiem powyżej. Nie ma instalatora: ten plik to program.", "Przenieś go do stałego folderu (np. folderu „Aplikacje” w katalogu domowym).", "Kliknij plik prawym przyciskiem → Właściwości → Uprawnienia → zezwól na uruchamianie jako program.", "Otwórz go dwukrotnym kliknięciem.", "Na Steam Decku zrób to wszystko w trybie pulpitu (przycisk STEAM → Zasilanie → Przełącz na pulpit).", "Nie musisz pobierać go ponownie: aktualizuje się sam."],
+      "ar": ["طريقة التثبيت على Linux وSteam Deck", "نزّل ملف AppImage بالزر أعلاه. لا يوجد برنامج تثبيت: هذا الملف هو البرنامج.", "انقله إلى مجلد ثابت (مثلًا مجلد «التطبيقات» داخل مجلدك الشخصي).", "انقر على الملف بالزر الأيمن ← الخصائص ← الأذونات ← اسمح بتشغيله كبرنامج.", "افتحه بالنقر المزدوج.", "على Steam Deck نفّذ كل ذلك في وضع سطح المكتب (زر STEAM ← الطاقة ← التبديل إلى سطح المكتب).", "لا حاجة لتنزيله مرة أخرى: فهو يحدّث نفسه."],
+      "ca": ["Com s’instal·la a Linux i a la Steam Deck", "Baixa l’AppImage amb el botó de dalt. No hi ha instal·lador: aquest fitxer és el programa.", "Mou-lo a una carpeta fixa (per exemple, una carpeta «Aplicacions» dins de la teva carpeta personal).", "Clic dret al fitxer → Propietats → Permisos → permet executar-lo com a programa.", "Obre’l amb un doble clic.", "A la Steam Deck, fes-ho tot en Mode escriptori (botó STEAM → Engegada → Canvia a l’escriptori).", "No cal que el tornis a baixar: s’actualitza sol."],
+      "tr": ["Linux ve Steam Deck’e nasıl kurulur", "AppImage dosyasını yukarıdaki düğmeyle indir. Kurulum programı yok: programın kendisi bu dosya.", "Kalıcı bir klasöre taşı (örneğin kişisel klasörünün içinde bir “Uygulamalar” klasörü).", "Dosyaya sağ tıkla → Özellikler → İzinler → program olarak çalıştırmaya izin ver.", "Çift tıklayarak aç.", "Steam Deck’te bunların hepsini Masaüstü Modu’nda yap (STEAM düğmesi → Güç → Masaüstüne geç).", "Yeniden indirmen gerekmez: kendini günceller."],
+      "ko": ["Linux와 Steam Deck에 설치하는 방법", "위 버튼으로 AppImage를 다운로드합니다. 설치 프로그램은 없으며, 이 파일이 곧 프로그램입니다.", "계속 둘 폴더로 옮깁니다(예: 개인 폴더 안의 ‘애플리케이션’ 폴더).", "파일을 마우스 오른쪽 버튼으로 클릭 → 속성 → 권한 → 프로그램으로 실행 허용.", "더블 클릭하여 실행합니다.", "Steam Deck에서는 이 모든 과정을 데스크톱 모드에서 하세요(STEAM 버튼 → 전원 → 데스크톱 모드로 전환).", "다시 다운로드할 필요가 없습니다. 자동으로 업데이트됩니다."],
+      "uk": ["Як встановити на Linux і Steam Deck", "Завантажте AppImage кнопкою вище. Інсталятора немає: цей файл і є програмою.", "Перемістіть його в постійну теку (наприклад, теку «Програми» в домашній теці).", "Клацніть файл правою кнопкою → Властивості → Права доступу → дозвольте запуск як програми.", "Відкрийте подвійним клацанням.", "На Steam Deck робіть усе це в режимі стільниці (кнопка STEAM → Живлення → Перейти до стільниці).", "Завантажувати знову не потрібно: програма оновлюється сама."]
+      }
+      var t = I[document.documentElement.lang] || I.en
+      var caja = a.closest('.acciones') || a
+      var nota = caja.nextElementSibling
+      var tras = nota && nota.classList.contains('nota') ? nota : caja
+      var d = document.createElement('details')
+      d.className = 'cristal'
+      d.style.cssText = 'text-align: start; max-width: 640px; margin: 12px 0 0; padding: 12px 18px'
+      if (getComputedStyle(tras).textAlign === 'center') d.style.margin = '12px auto 0'
+      var titulo = document.createElement('summary')
+      titulo.textContent = '🐧 ' + t[0]
+      titulo.style.cssText = 'cursor: pointer; font-weight: 800; color: var(--amarillo)'
+      var lista = document.createElement('ol')
+      lista.style.cssText = 'margin: 10px 0; padding-inline-start: 22px; line-height: 1.6'
+      t.slice(1, 5).forEach(function (paso) { var li = document.createElement('li'); li.textContent = paso; lista.appendChild(li) })
+      d.appendChild(titulo)
+      d.appendChild(lista)
+      t.slice(5).forEach(function (linea) { var p = document.createElement('p'); p.className = 'nota'; p.textContent = linea; d.appendChild(p) })
+      tras.parentNode.insertBefore(d, tras.nextSibling)
+    }
     var botones = function (sel) { return Array.prototype.filter.call(document.querySelectorAll(sel), function (a) { return !a.closest('header') }) }
     botones('a.tienda-ms').forEach(function (a) { detalle(a, TIENDA_MS[0], TIENDA_MS[1]) })
     botones('a.linux').forEach(function (a) {
-      if (LINUX) return detalle(a, LINUX[0], LINUX[1], LINUX[2])
+      if (LINUX) { instalar(a); return detalle(a, LINUX[0], LINUX[1], LINUX[2]) }
       // Sin AppImage: fuera el botón y su nota.
       var caja = a.closest('.acciones') || a
       var nota = caja.nextElementSibling
