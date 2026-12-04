@@ -165,7 +165,7 @@
     <li><b>Co usuwasz z biblioteki:</b> jeśli usuwasz coś z biblioteki, mówiąc, czy to gra, czy nie, wysyłane są jego nazwa, sklep, ID sklepu i twoja odpowiedź („to gra” lub „to nie gra”), aby to, co wiele komputerów uznaje za nie-grę, przestało pokazywać się wszystkim.</li>
     <li><b>Serwery gier, które wpisujesz:</b> jeśli w grze z serwerami (takiej jak Dofus) wybierzesz „Inny” i wpiszesz serwer, którego nie ma na liście, nazwa gry i serwera zostaną wysłane jednorazowo, aby dodać go do listy. Nic więcej.</li>
     <li>Wersja GameHub i <b>losowy identyfikator instalacji</b>, używany tylko do policzenia, ile różnych
-      komputerów potwierdza te same dane. Nie jest powiązany z twoim imieniem ani kontem. Każda wysyłka niesie ponadto <b>identyfikator tego komputera</b> (krótki kod uzyskany z identyfikatora Windows twojego komputera, z którego nie da się odtworzyć oryginału), aby łączyć wysyłki z tego samego komputera, jeśli ponownie zainstalujesz GameHub.</li>
+      komputerów potwierdza te same dane. Nie jest powiązany z twoim imieniem ani kontem. Każda wysyłka niesie ponadto <b>identyfikator tego komputera</b> (krótki kod uzyskany z identyfikatora Windows twojego komputera, z którego nie da się odtworzyć oryginału), aby łączyć wysyłki z tego samego komputera, jeśli ponownie zainstalujesz GameHub. Niesie też <b>skrót każdej karty sieciowej płyty głównej</b> (krótki kod uzyskany z jej adresu MAC, nigdy sam adres MAC, którego nie da się z niego odzyskać), aby rozpoznać, czy dwa identyfikatory komputera to ten sam komputer.</li>
   </ul>
   <p>Zawartość zapisu nigdy nie jest wysyłana. Wysyłka następuje najwyżej raz na godzinę i tylko jeśli jest coś nowego.</p>
   <p><b>Katalog gier:</b> aby rozpoznawać gry na innych komputerach (na przykład zainstalowaną w folderze, w którym jej sklep
@@ -222,7 +222,7 @@
   skalowanie, generowanie klatek, ray tracing, VSync i limit FPS) oraz model procesora, karty graficznej i pamięci, na których
   grano. Służy to do wyliczenia, ile FPS osiąga każda gra w zależności od sprzętu oraz czy
   pochodziły z niestabilnego podkręcania. Wysyłana jest też pamięć RAM (w GB) używana przez samą grę, bez reszty komputera. Jeśli ustawienia graficzne zmienią się w trakcie gry, dane są wysyłane w odcinkach, każdy z własnymi FPS i ustawieniami; jeśli zmienią się tylko przy wyjściu i nie wiadomo kiedy, ta rozgrywka nie jest wysyłana.</p>
-  <p>Nazwa komputera, twoja nazwa użytkownika, numery seryjne ani żaden inny identyfikator sprzętu nie są wysyłane. Sprzęt jest wysyłany
+  <p>Nazwa komputera, twoja nazwa użytkownika, numery seryjne ani żaden inny identyfikator sprzętu nie są wysyłane. Wyjątkiem jest skrót kart sieciowych dołączany do każdej wysyłki (patrz wyżej). Sprzęt jest wysyłany
   za pierwszym razem, a potem najwyżej co 30 dni (lub gdy klikniesz Wczytaj ponownie, jeśli coś się zmieniło), i przechowywany jest jeden
   wiersz na instalację, który jest zastępowany, jeśli zmienisz podzespoły.</p>
 
