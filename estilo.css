@@ -432,15 +432,16 @@ details p { color: var(--tenue); margin: 10px 0 0; font-size: 14.5px; }
 .est-ver { display: inline-block; margin-top: 8px; font-size: 12px; font-weight: 700; }
 .est-vacio { padding: 26px 20px; border-radius: 16px; text-align: center; color: var(--tenue); font-size: 13.5px; margin: 14px 0; }
 .est-vacio b { color: #fff; font-size: 15px; }
-.est-detalle { width: min(560px, 100%); min-width: 0; }
+.est-detalle { width: fit-content; min-width: min(460px, 100%); max-width: min(900px, 100%); }
 .est-detalle:has(.est-detalle-lista.dos) { width: min(760px, 100%); }
 .est-capa { grid-template-columns: minmax(0, 1fr); }
 .est-detalle-lista { overflow-y: auto; min-height: 0; padding-right: 4px; }
 .est-detalle-lista.dos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 0 22px; }
 .est-detalle .est-fila { padding: 4px 6px; border-radius: 8px; font-size: 13px; }
 .est-detalle .est-fila:hover { background: rgb(255 255 255 / .04); }
-.est-detalle .est-valor { width: auto; flex: 1; white-space: normal; overflow-wrap: anywhere; line-height: 1.3; }
-.est-detalle .est-barra { flex: none; width: 30%; }
+.est-detalle .est-valor { width: auto; flex: 1; }
+.est-detalle .est-barra { flex: none; width: 180px; }
+.est-detalle-lista.dos .est-barra { width: 30%; }
 .est-modelos, .est-embudo { flex: none; font: inherit; font-size: 12px; font-weight: 700; background: none; border: 0; cursor: pointer; padding: 0 2px; }
 .est-embudo { color: var(--tenue); font-size: 14px; }
 .est-modelos { min-width: 2.6em; text-align: right; }
