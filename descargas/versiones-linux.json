@@ -1,0 +1,9 @@
+[
+ {
+  "visible": "26.12.0.beta1",
+  "version": "26.12.0-beta.1",
+  "base_windows": "26.12.3.beta1",
+  "published_at": "2026-12-04T01:53:18Z",
+  "body": "- BenchHub: ahora se puede pasar la prueba de DirectX 12 eligiendo la versión de Proton, para compararlas entre sí y con Windows.\n- BenchHub: en las placas MSI compatibles puedes fijar los ventiladores durante la prueba (actualiza los sensores avanzados).\n- AimHub: sensibilidad del ratón corregida y va a los Hz de tu pantalla.\n- Sonido: AimHub y la Caja de la suerte suenan siempre al mismo volumen.\n- Actualizar: GameHub para Linux ya se actualiza solo.\n- General: trae lo de GameHub de Windows hasta la 26.12.3.beta1. Es una beta, probada solo en Nobara."
+ }
+]
