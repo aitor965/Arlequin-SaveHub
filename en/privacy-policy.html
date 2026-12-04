@@ -165,7 +165,7 @@
     <li><b>What you remove from the library:</b> if you remove something from the library by saying whether it is a game or not, its name, its store, its store ID and your answer (“it is a game” or “it is not a game”) are sent, so that what several computers say is not a game stops showing up for everyone.</li>
     <li><b>Game servers you type in:</b> if in a game with servers (such as Dofus) you choose “Other” and type a server the list does not have, the name of the game and of the server are sent once, to add it to the list. Nothing else.</li>
     <li>The GameHub version and a <b>random installation identifier</b>, used only to count how many different
-      computers confirm the same data. It isn't linked to your name or your account. Each submission also carries <b>this computer's ID</b> (a short code taken from your PC's Windows identifier, impossible to turn back into the original), so that submissions from the same PC can be joined together if you reinstall GameHub.</li>
+      computers confirm the same data. It isn't linked to your name or your account. Each submission also carries <b>this computer's ID</b> (a short code taken from your PC's Windows identifier, impossible to turn back into the original), so that submissions from the same PC can be joined together if you reinstall GameHub. It also carries a <b>summary of each network card on the motherboard</b> (a short code taken from its MAC address, never the MAC itself, which can't be recovered from it), to tell whether two computer IDs are the same PC.</li>
   </ul>
   <p>The content of a save is never sent. It's sent at most once an hour and only if there's something new.</p>
   <p><b>Game catalogue:</b> to recognise games on other computers (for example, one installed in a folder where its store
@@ -223,7 +223,7 @@
   upscaling, frame generation, ray tracing, VSync and FPS limit) and the CPU, graphics card and memory model it was
   played with. It's used to work out how many FPS each game gets depending on the hardware and whether they
   came from an unstable overclock. The RAM (in GB) used by the game itself, not by the rest of the PC, is also sent. If the graphics settings change during a session, it is sent in segments, each with its own FPS and settings; if they only change on exit and it is not known when, that session is not sent.</p>
-  <p>The computer name, your username, serial numbers and any other hardware identifier are not sent. Hardware is sent
+  <p>The computer name, your username, serial numbers and any other hardware identifier are not sent. The exception is the network card summary that goes with each submission (see above). Hardware is sent
   the first time and then at most every 30 days (or when you click Refresh, if something has changed), and a single
   row is kept per installation, which is replaced if you change components.</p>
 

@@ -168,7 +168,7 @@
       equipos dicen que no es un juego deje de salir a todos.</li>
     <li><b>Servidores de juego que escribes a mano:</b> si en un juego con servidores (como Dofus) eliges «Otro» y escribes un servidor que la lista no tiene, se envía una vez el nombre del juego y el del servidor, para añadirlo a la lista. Nada más.</li>
     <li>La versión de GameHub y un <b>identificador aleatorio de la instalación</b>, que solo sirve para contar cuántos
-      equipos distintos confirman un mismo dato. No está ligado a tu nombre ni a tu cuenta. Cada envío lleva además el <b>ID de este equipo</b> (un código corto sacado del identificador de Windows de tu PC, del que no se puede sacar el original), para juntar los envíos del mismo PC si reinstalas GameHub.</li>
+      equipos distintos confirman un mismo dato. No está ligado a tu nombre ni a tu cuenta. Cada envío lleva además el <b>ID de este equipo</b> (un código corto sacado del identificador de Windows de tu PC, del que no se puede sacar el original), para juntar los envíos del mismo PC si reinstalas GameHub. Y lleva un <b>resumen de cada tarjeta de red de la placa</b> (un código corto sacado de su dirección MAC, nunca la MAC, que no se puede recuperar de él), para saber si dos ID de equipo son el mismo PC.</li>
   </ul>
   <p>Nunca se envía el contenido de ninguna partida. Como mucho se envía una vez por hora y solo si hay algo nuevo.</p>
   <p><b>Catálogo de juegos:</b> para reconocer juegos en otros equipos (por ejemplo, uno instalado en una carpeta
@@ -224,7 +224,7 @@
   gráfica y memoria con el que se jugó. Sirve para calcular cuántos FPS da cada juego según el hardware y para saber si se
   consiguieron con un overclock inestable. Además se envía la RAM (en GB) que usa el propio juego, sin el resto del PC. Si los ajustes gráficos cambian durante la partida, se envía por tramos, cada uno con sus FPS y sus ajustes; si solo cambian al salir y no se sabe cuándo, esa partida no se envía.</p>
   <p>No se envían el nombre del equipo, tu nombre de usuario, números de serie ni ningún otro identificador del
-  hardware. El hardware se envía la primera vez y luego como mucho cada 30 días (o al pulsar Actualizar, si ha cambiado
+  hardware. La excepción es el resumen de las tarjetas de red que acompaña a cada envío (apartado de arriba). El hardware se envía la primera vez y luego como mucho cada 30 días (o al pulsar Actualizar, si ha cambiado
   algo), y se guarda una sola fila por instalación, que se sustituye si cambias de componentes.</p>
 
   <h3 id="metricas">3.3 Cada métrica por separado</h3>
