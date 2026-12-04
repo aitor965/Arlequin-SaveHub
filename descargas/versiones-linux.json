@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta2",
+  "version": "26.12.0-beta.2",
+  "base_windows": "26.12.3.beta1",
+  "published_at": "2026-12-04T08:26:06Z",
+  "body": "- AimHub: sala nueva sin navegador, a los Hz de tu pantalla, con menos retraso, sonido directo y el menú del final dentro de la sala.\n- BenchHub: la imagen para compartir lleva más datos, ya incluye DirectX 12 y puedes elegir qué sale.\n- POTATO MODE: ya casi no gasta procesador mientras está parado.\n- Opciones: al abrirlas ya no sale un instante el tema o los candados que no son; Privacidad explica que cada envío lleva un resumen de tus tarjetas de red (no la dirección MAC), para reconocer el mismo PC.\n- General: la ventana ya no se queda en 60 imágenes por segundo, no parpadea al abrir otras encima, mantiene las esquinas redondeadas y los números usan la letra del texto. Es una beta, probada solo en Nobara."
+ },
+ {
   "visible": "26.12.0.beta1",
   "version": "26.12.0-beta.1",
   "base_windows": "26.12.3.beta1",
