@@ -428,8 +428,8 @@
       var total = filas.reduce(function (a, f) { return a + f.equipos }, 0)
       function fila(c, f, mx, sangria, extra) {
         return '<div class="est-fila' + (sangria ? sangria > 1 ? ' sangria dos' : ' sangria' : '') + '"><span class="est-valor" title="' + esc(f.valor) + '">' + esc(soloModelo(c, f.valor)) + '</span>' +
-          barra(f.porcentaje, colorMarca(c, f.valor) || s.color, mx) + cifra(f) + (extra || '') +
-          (filtrable && !sangria && c === detalle && f.valor !== 'Otros' ? '<button type="button" class="est-embudo" data-filtrar="' + esc(f.valor) + '" title="' + esc(t('Filtrar por esto')) + '">⏷</button>' : '') + '</div>'
+          barra(f.porcentaje, colorMarca(c, f.valor) || s.color, mx) + cifra(f) + (extra || (modelos ? '<span class="est-modelos"></span>' : '')) +
+          (filtrable && !sangria && c === detalle && f.valor !== 'Otros' ? '<button type="button" class="est-embudo" data-filtrar="' + esc(f.valor) + '" title="' + esc(t('Filtrar por esto')) + '">⏷</button>' : filtrable ? '<span class="est-embudo"></span>' : '') + '</div>'
       }
       // Sistema operativo: cada fila lleva sus versiones (Linux: distros y, dentro de cada una, sus versiones).
       function filaSO(n, ruta, nivel) {
