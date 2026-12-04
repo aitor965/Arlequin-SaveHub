@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta3",
+  "version": "26.12.0-beta.3",
+  "base_windows": "26.12.3.beta1",
+  "published_at": "2026-12-04T23:02:13Z",
+  "body": "- Instalar: al abrir la AppImage descargada, GameHub se instala solo (en Aplicaciones, con icono en el menú y en el escritorio).\n- ReplayHub: clips (Alt+F10), grabar a mano con pausa y marcadores, pistas de sonido separadas por programa y volumen.\n- HUD y mirilla: sensores avanzados y ventiladores con el servicio de sensores, más estables.\n- SaveHub: restaurar es más seguro: nunca toca carpetas del sistema, de Steam ni de Proton.\n- Caja de la suerte: ya no se congela en la primera tirada y gira fluida.\n- Enlaces: «Obtener gratis» y los demás enlaces vuelven a abrir el navegador.\n- POTATO MODE: menos consumo en la bandeja y en POTATO MODE."
+ },
+ {
   "visible": "26.12.0.beta2",
   "version": "26.12.0-beta.2",
   "base_windows": "26.12.3.beta1",
