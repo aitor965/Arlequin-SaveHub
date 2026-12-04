@@ -287,7 +287,11 @@
   }).catch(function () { error = true; pintar() })
 
   // ---- Pintar ----
-  function barra(pct, color, max) {
+  // «Sin marca conocida» no lleva barra ni cuenta para la más larga: así se ven las de las marcas.
+  var SIN_BARRA = 'Sin marca conocida'
+  function maxDe(filas, campo) { return Math.max.apply(null, filas.filter(function (f) { return f.valor !== SIN_BARRA }).map(function (f) { return f[campo || 'porcentaje'] }).concat([0])) }
+  function barra(pct, color, max, valor) {
+    if (valor === SIN_BARRA) return '<span class="est-barra vacia"></span>'
     return '<span class="est-barra"><span style="width:' + Math.max(3, pct / (max || 100) * 100) + '%;background:' + color + '"></span></span>'
   }
   function cifra(f) { return '<span class="est-cifra"><b>' + esc(f.porcentaje) + '%</b> · ' + esc(f.equipos) + '</span>' }
@@ -424,11 +428,11 @@
       var modelos = MODELOS_DE[detalle] ? datosDe(MODELOS_DE[detalle]) : null
       var junto = esTop && JUNTO[detalle] ? datosDe(JUNTO[detalle]) : null
       var filtrable = conFiltros && s.filtros.indexOf(detalle) >= 0 && columnas.indexOf(detalle) >= 0
-      var max = Math.max.apply(null, filas.map(function (f) { return f.porcentaje }))
+      var max = maxDe(filas)
       var total = filas.reduce(function (a, f) { return a + f.equipos }, 0)
       function fila(c, f, mx, sangria, extra) {
         return '<div class="est-fila' + (sangria ? sangria > 1 ? ' sangria dos' : ' sangria' : '') + '"><span class="est-valor" title="' + esc(f.valor) + '">' + esc(soloModelo(c, f.valor)) + '</span>' +
-          barra(f.porcentaje, colorMarca(c, f.valor) || s.color, mx) + cifra(f) + (extra || (modelos ? '<span class="est-modelos"></span>' : '')) +
+          barra(f.porcentaje, colorMarca(c, f.valor) || s.color, mx, f.valor) + cifra(f) + (extra || (modelos ? '<span class="est-modelos"></span>' : '')) +
           (filtrable && !sangria && c === detalle && f.valor !== 'Otros' ? '<button type="button" class="est-embudo" data-filtrar="' + esc(f.valor) + '" title="' + esc(t('Filtrar por esto')) + '">⏷</button>' : filtrable ? '<span class="est-embudo"></span>' : '') + '</div>'
       }
       // Sistema operativo: cada fila lleva sus versiones (Linux: distros y, dentro de cada una, sus versiones).
@@ -490,11 +494,11 @@
 
   // Una tarjeta: las 5 primeras con su barra y «Ver todos».
   function categoria(c, todas, color) {
-    var max = Math.max.apply(null, todas.map(function (f) { return f.porcentaje }))
+    var max = maxDe(todas)
     return '<div class="cristal est-tarjeta" data-abrir="' + esc(c) + '" title="' + esc(t('Ver el detalle')) + '"><p class="est-tarjeta-titulo">' + esc(nombreCategoria(c)) + '</p>' +
       todas.slice(0, VISIBLES).map(function (f, k) {
         return '<div class="est-fila"><span class="est-puesto">' + (k + 1) + '</span><span class="est-valor" title="' + esc(f.valor) + '">' + esc(soloModelo(c, f.valor)) + '</span>' +
-          barra(f.porcentaje, colorMarca(c, f.valor) || color, max) + cifra(f) + '</div>'
+          barra(f.porcentaje, colorMarca(c, f.valor) || color, max, f.valor) + cifra(f) + '</div>'
       }).join('') +
       (todas.length > VISIBLES ? '<span class="est-ver" style="color:' + color + '">' + esc(t('Ver todos ({n})', { n: todas.length })) + '</span>' : '') +
       (NOTAS[c] ? '<p class="est-nota">' + esc(t(NOTAS[c])) + '</p>' : '') + '</div>'
