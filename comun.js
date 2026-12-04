@@ -11,8 +11,8 @@
   var TIENDA_MS = ['26.12.1', '2026-12-03']
   // La última versión de descarga directa (versión, día, bytes del instalador de descargas/): cambiarla al publicar.
   var DIRECTA = ['26.12.3.beta1', '2026-12-03', 21107817]
-  // La preview de Linux del botón «Linux (preview)» (versión, día, bytes de la AppImage de descargas/linux/, a trozos):
-  // la cambia publicar_linux_web.py de GameHub. null = aún no hay AppImage en la web: el botón no sale.
+  // La versión de Linux del botón «Linux (beta)» (versión, día, bytes de la AppImage, que está en una release de GitHub):
+  // la cambia publicar_linux_web.py de GameHub. null = aún no hay AppImage: el botón no sale.
   var LINUX = ['26.11.0.preview2', '2026-11-03', 122939896]
   // [código, carpeta, abreviatura, nombre en su idioma, color del botón]
   var IDIOMAS = [
