@@ -333,7 +333,7 @@
       var n = SECCIONES.indexOf(x) >= 0 ? nFiltros : 0
       var sub = n ? tp('1 filtro puesto', '{n} filtros puestos', n) : x.resumen ? t(x.resumen) : x.grupos.map(function (g) { return t(g[0]) }).join(' · ')
       return '<button type="button" data-pestana="' + x.id + '" style="--c:' + x.color + '"' + (x === s ? ' class="activa"' : '') + '>' +
-        '<span class="est-icono">' + x.icono + '</span><span class="est-nombre"><b>' + esc(t(x.nombre)) + '</b><small>' + esc(sub) + '</small></span></button>'
+        '<span class="est-icono">' + x.icono + '</span><span class="est-nombre"><b>' + esc(t(x.nombre)) + '</b><small title="' + esc(sub) + '">' + esc(sub) + '</small></span></button>'
     }).join('') + '</div>'
 
     if (esTop) {
