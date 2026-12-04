@@ -402,6 +402,7 @@ details p { color: var(--tenue); margin: 10px 0 0; font-size: 14.5px; }
 .est-linea-barra { display: flex; align-items: center; gap: 8px; }
 .est-linea-nota { grid-column: 2 / -1; font-size: 11px; color: var(--tenue); }
 .est-barra { position: relative; flex: 1; height: 8px; min-width: 40px; border-radius: 99px; background: rgb(255 255 255 / .05); overflow: hidden; }
+.est-barra.vacia { background: none; }
 .est-barra > span { display: block; height: 100%; border-radius: 99px; opacity: .85; }
 .est-barra > i { position: absolute; top: 0; height: 100%; width: 2px; background: rgb(255 255 255 / .6); }
 .est-cifra { flex: none; min-width: 6.4em; text-align: right; font-size: 11.5px; color: var(--tenue); white-space: nowrap; font-variant-numeric: tabular-nums; }
