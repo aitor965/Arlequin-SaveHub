@@ -442,7 +442,7 @@
         var suyos = modelos ? modelos.filter(function (m) { return m.valor !== 'Otros' && String(m.valor).toLowerCase().indexOf(String(f.valor).toLowerCase()) >= 0 }) : []
         var abierta = abiertas[f.valor]
         var extra = suyos.length ? '<button type="button" class="est-modelos" data-marca="' + esc(f.valor) + '" style="color:' + s.color + '" title="' + esc(t('Ver sus modelos')) + '">' + suyos.length + ' ' + (abierta ? '▴' : '▾') + '</button>' : ''
-        return fila(detalle, f, max, false, extra) + (abierta ? suyos.map(function (m) { return fila(MODELOS_DE[detalle], m, max, true) }).join('') : '')
+        return fila(detalle, f, max, false, extra) + (abierta ? suyos.map(function (m) { return fila(MODELOS_DE[detalle], m, Math.max.apply(null, suyos.map(function (x) { return x.porcentaje })), true) }).join('') : '')
       }).join('')
       var h2 = '<div class="hall-capa-caja cristal est-detalle" role="dialog" aria-modal="true" aria-label="' + esc(nombreCategoria(detalle)) + '"><div class="hall-capa-cabeza"><b>' + esc(nombreCategoria(detalle)) + '</b>' +
         '<button type="button" class="hall-capa-x" data-cerrar aria-label="' + esc(t('Cerrar')) + '">✕</button></div>' +

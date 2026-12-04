@@ -439,6 +439,13 @@ details p { color: var(--tenue); margin: 10px 0 0; font-size: 14.5px; }
 .est-detalle-lista.dos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 0 22px; }
 .est-detalle .est-fila { padding: 4px 6px; border-radius: 8px; font-size: 13px; }
 .est-detalle .est-fila:hover { background: rgb(255 255 255 / .04); }
+.est-detalle .est-fila.sangria { padding-left: 30px; font-size: 12.5px; }
+.est-detalle .est-fila.sangria.dos { padding-left: 54px; }
+.est-detalle .est-fila.sangria .est-valor { color: rgb(232 236 246 / .72); }
+.est-detalle .est-fila.sangria .est-barra { height: 5px; }
+.est-detalle .est-fila.sangria .est-barra > span { opacity: .55; }
+html[dir="rtl"] .est-detalle .est-fila.sangria { padding-left: 6px; padding-right: 30px; }
+html[dir="rtl"] .est-detalle .est-fila.sangria.dos { padding-right: 54px; }
 .est-detalle .est-valor { width: auto; flex: 1; }
 .est-detalle .est-barra { flex: none; width: 180px; }
 .est-detalle-lista.dos .est-barra { width: 30%; }
