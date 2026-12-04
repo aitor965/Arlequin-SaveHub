@@ -1,0 +1,14 @@
+{
+  "version": "26.12.0-beta.1",
+  "notes": "## 26.12.0.beta1\n- BenchHub: ahora se puede pasar la prueba de DirectX 12 eligiendo la versión de Proton, para compararlas entre sí y con Windows.\n- BenchHub: en las placas MSI compatibles puedes fijar los ventiladores durante la prueba (actualiza los sensores avanzados).\n- AimHub: sensibilidad del ratón corregida y va a los Hz de tu pantalla.\n- Sonido: AimHub y la Caja de la suerte suenan siempre al mismo volumen.\n- Actualizar: GameHub para Linux ya se actualiza solo.\n- General: trae lo de GameHub de Windows hasta la 26.12.3.beta1. Es una beta, probada solo en Nobara.",
+  "pub_date": "2026-12-04T01:53:18Z",
+  "platforms": {
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeGVHRW96SndhU1Z4bzZXTWRadERIazRFbXJJYm1lbDFqaE1kRmI1UDM3ZWIxazRzR2tRcHArNGlreWlvNmxBa3hwMEUzYUFYNDBtN3kxTjZvQndnS1hSbzAva0dEb0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ5MDQ0CWZpbGU6QXJsZXF1aW4gR2FtZUh1Yl8yNi4xMi4wLWJldGEuMV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjI2LjEyLjAtYmV0YS4xCjBVeUhtenMvUW1xaXMzaXp5UzFQNVd5VWh1b2JITUs2SFM0d1EwY0hFdm9hZWhDR2ovOCtsOG1keStxbWxvODl5eERZQjJPYzZ0QzFhTzc2ekc2U0N3PT0K",
+      "url": "https://github.com/aitor965/Arlequin-GameHub-Releases/releases/download/linux-v26.12.0-beta.1/Arlequin-GameHub_26.12.0.beta1_amd64.AppImage"
+    }
+  },
+  "notes_idiomas": {
+    "en": "## 26.12.0.beta1\n- BenchHub: you can now run the DirectX 12 test choosing the Proton version, to compare them with each other and with Windows.\n- BenchHub: on compatible MSI boards you can fix the fan speed during the test (update the advanced sensors).\n- AimHub: mouse sensitivity fixed, and it runs at your screen's refresh rate.\n- Sound: AimHub and the Lucky box always sound at the same volume.\n- Updates: GameHub for Linux now updates itself.\n- General: includes everything from GameHub for Windows up to 26.12.3.beta1. It's a beta, only tested on Nobara."
+  }
+}
