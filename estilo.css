@@ -404,7 +404,7 @@ details p { color: var(--tenue); margin: 10px 0 0; font-size: 14.5px; }
 .est-barra { position: relative; flex: 1; height: 8px; min-width: 40px; border-radius: 99px; background: rgb(255 255 255 / .05); overflow: hidden; }
 .est-barra > span { display: block; height: 100%; border-radius: 99px; opacity: .85; }
 .est-barra > i { position: absolute; top: 0; height: 100%; width: 2px; background: rgb(255 255 255 / .6); }
-.est-cifra { flex: none; font-size: 11.5px; color: var(--tenue); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.est-cifra { flex: none; min-width: 6.4em; text-align: right; font-size: 11.5px; color: var(--tenue); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .est-cifra b { color: var(--texto); font-weight: 600; }
 .est-filtros { padding: 14px 16px; border-radius: 16px; margin-bottom: 18px; }
 .est-filtros-cabeza { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; font-size: 14px; }
@@ -432,16 +432,20 @@ details p { color: var(--tenue); margin: 10px 0 0; font-size: 14.5px; }
 .est-ver { display: inline-block; margin-top: 8px; font-size: 12px; font-weight: 700; }
 .est-vacio { padding: 26px 20px; border-radius: 16px; text-align: center; color: var(--tenue); font-size: 13.5px; margin: 14px 0; }
 .est-vacio b { color: #fff; font-size: 15px; }
-.est-detalle { width: min(760px, 100%); min-width: 0; }
+.est-detalle { width: min(560px, 100%); min-width: 0; }
+.est-detalle:has(.est-detalle-lista.dos) { width: min(760px, 100%); }
 .est-capa { grid-template-columns: minmax(0, 1fr); }
 .est-detalle-lista { overflow-y: auto; min-height: 0; padding-right: 4px; }
 .est-detalle-lista.dos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 0 22px; }
 .est-detalle .est-fila { padding: 4px 6px; border-radius: 8px; font-size: 13px; }
 .est-detalle .est-fila:hover { background: rgb(255 255 255 / .04); }
 .est-detalle .est-valor { width: auto; flex: 1; }
-.est-detalle .est-barra { flex: none; width: 30%; }
+.est-detalle .est-barra { flex: none; width: 36%; }
 .est-modelos, .est-embudo { flex: none; font: inherit; font-size: 12px; font-weight: 700; background: none; border: 0; cursor: pointer; padding: 0 2px; }
 .est-embudo { color: var(--tenue); font-size: 14px; }
+.est-modelos { min-width: 2.6em; text-align: right; }
+.est-embudo { min-width: 1.2em; }
+span.est-modelos, span.est-embudo { visibility: hidden; }
 .est-embudo:hover { color: #fff; }
 @media (max-width: 640px) {
   .est-linea { grid-template-columns: minmax(0, 1fr) auto; }
