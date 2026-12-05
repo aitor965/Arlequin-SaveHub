@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta5",
+  "version": "26.12.0-beta.5",
+  "base_windows": "26.12.3.beta1",
+  "published_at": "2026-12-05T15:27:49Z",
+  "body": "- Biblioteca: más tiendas: juegos de Linux y de Flatpak, itch.io, Bottles, y EA, Ubisoft y Battle.net instalados con Proton o Wine. En los juegos de Steam con Proton, interruptores «FSR 4» (AMD) y «DLSS al día» (NVIDIA).\n- SaveHub: ya no copia la carpeta entera de algunos juegos (como Half-Life), cambiar de hueco no borra programas ni scripts de la carpeta de partidas y ya se restauran las copias con «:» o «\\» en los nombres.\n- EmuHub: detecta RetroDECK y el RetroArch de Steam.\n- ReplayHub: en directo, escenas, cámara y vista previa (también en vertical 9:16), y los clips del directo salen de lo que se emite.\n- TVHub: llega a Linux: ve o juega en la TV de casa con su navegador o con Chromecast.\n- HUD y mirilla: FPS también en los juegos de OpenGL de Steam, con un interruptor en su ficha.\n- Tu PC: sensores de gráficas NVIDIA y de placas ASUS, ASRock, Gigabyte y otras.\n- FixHub: portada también en los juegos que no tienes.\n- Steam Deck: GameHub se añade solo a Steam para salir en el Modo Juego, y Tu PC y BenchHub saben la velocidad de su RAM.\n- General: si la gráfica se reinicia, GameHub se vuelve a abrir solo; con Wayland la ventana cabe en tu pantalla (en KDE recuerda su sitio y tamaño), y ya no se pierde el primer clic al mover la ventana ni salta la barra al deslizar. Es una beta, probada sobre todo en Nobara."
+ },
+ {
   "visible": "26.12.0.beta4",
   "version": "26.12.0-beta.4",
   "base_windows": "26.12.3.beta1",
