@@ -112,7 +112,7 @@
     ["loothub.html", "💎", "var(--verde)"],
     ["shophub.html", "🛒", "var(--amarillo)", false],
     ["socialhub.html", "📡", "var(--azul)", false],
-    ["fixhub.html", "🛠️", "var(--amarillo)", "directa"],
+    ["fixhub.html", "🛠️", "var(--amarillo)"],
     ["emuhub.html", "🕹️", "var(--rosa)", "directa"],
     ["replayhub.html", "🎬", "var(--rosa)"],
     ["benchhub.html", "🏁", "var(--naranja)", false],
