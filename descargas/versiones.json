@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.4",
+  "tag_name": "v26.12.4",
+  "published_at": "2026-12-05T20:13:28Z",
+  "body": "- 🌐 Idioma nuevo: hindi (हिन्दी).\n- FixHub: sigue juegos y fallos con avisos y respuestas, botón «No me sirvió» y portadas también de juegos que no tienes.\n- AimHub: la sala va en su propia ventana, con menos retraso.\n- ReplayHub: pistas de sonido aparte para los programas que elijas.\n- SaveHub: en juegos como Half-Life ya no copia la carpeta entera, y cambiar de hueco o restaurar no borra programas ni archivos que no pueda devolver.\n- BenchHub: la imagen para compartir lleva más datos y eliges cuáles.\n- LootHub y ShopHub: al abrir Steam o Epic, el botón avisa de que la app se está abriendo.\n- TVHub: instalador más pequeño; lo que hace falta para instalar en la TV se baja la primera vez.\n- Actualizar: botón «Actualizar» en POTATO MODE si no se puede crear la ventana, mejor aviso si falta WebView2 e instalador completo en polaco y catalán.\n- General: menos consumo en POTATO, la ventana ya no se abre diminuta y los números se leen mejor."
+ },
+ {
   "name": "Arlequin GameHub 26.12.3.beta1",
   "tag_name": "v26.12.4-beta.1",
   "published_at": "2026-12-03T15:20:37Z",
