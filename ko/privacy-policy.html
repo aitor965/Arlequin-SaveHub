@@ -16,6 +16,7 @@
 <link rel="alternate" hreflang="it" href="https://arlequinsavehub.com/it/privacy-policy.html">
 <link rel="alternate" hreflang="ja" href="https://arlequinsavehub.com/ja/privacy-policy.html">
 <link rel="alternate" hreflang="pl" href="https://arlequinsavehub.com/pl/privacy-policy.html">
+<link rel="alternate" hreflang="hi" href="https://arlequinsavehub.com/hi/privacy-policy.html">
 <link rel="alternate" hreflang="uk" href="https://arlequinsavehub.com/uk/privacy-policy.html">
 <link rel="alternate" hreflang="ar" href="https://arlequinsavehub.com/ar/privacy-policy.html">
 <link rel="alternate" hreflang="ca" href="https://arlequinsavehub.com/ca/privacy-policy.html">
@@ -87,7 +88,7 @@
       <tr><td>Google Apps Script(방송)</td><td><b>SocialHub</b>를 열 때(최대 10분에 한 번), 그리고 Twitch 채널을 팔로우하는 경우 채널을 팔로우할 때와 최대 8분에 한 번.</td>
         <td>Twitch에서 가장 많이 시청되는 게임의 방송 공개 목록을 읽는 요청입니다. “가장 많이 방송 중인” 목록을 위해 라이브러리에 있는 게임 중 카테고리가 있는 게임의 Twitch ID, 선택한 언어, 카테고리를 검색할 때 입력한 내용이 전송되지만 저장되지는 않습니다. 설치된 게임과 목록의 대조는 사용자의 PC에서 이루어집니다. Twitch 채널을 팔로우하는 경우 채널 이름(요청당 최대 100개)도 이 스크립트로 전송되며, 스크립트는 Twitch에 그중 어느 채널이 방송 중인지 물어 제목과 게임을 돌려줍니다. 새 채널을 팔로우할 때는 채널이 존재하는지 확인하기 위해 이름이 한 번 전송됩니다. Arlequin은 그 목록을 보관하지 않습니다.</td></tr>
       <tr><td>Supabase(FixHub)</td><td><b>FixHub</b>를 사용할 때와 게임 페이지를 열 때만.</td>
-        <td>사용자가 작성한 문제와 해결 방법(닉네임 포함), 그리고 다른 GameHub 사용자에게 보이는 “나에게는 효과가 있었어요” 투표. 또한 사용 한도 적용과 본인 글을 삭제할 수 있도록 PC 설치 ID의 해시 요약(sha256). 서버는 유럽 연합(아일랜드)에 있으며 나머지와 분리된 별도 프로젝트입니다. 게임 페이지를 열면 GameHub는 FixHub에 해당 게임의 문제와 해결 방법이 몇 개인지 물어보며, 이때 설치 식별자 없이 게임 키만 보냅니다. “나에게는 효과가 있었어요” 투표를 할 때마다 중복 투표를 막기 위해 사용자 네트워크의 해시 요약(IPv6의 경우 /64 네트워크)이 30일 동안만 보관되며, 이후에는 삭제되고 투표는 유지됩니다. 해결 방법에 답글을 달 수 있고(닉네임과 함께 다른 사람에게 보임), “도움이 안 됐어요”에 투표할 수 있으며 이 투표는 “나에게는 효과가 있었어요”와 같은 방식으로 저장됩니다. 문제를 작성할 때 함께 보낼 컴퓨터 정보(게임 스토어, 시스템, 프로세서, 그래픽 카드, RAM, 그래픽 드라이버, GameHub 버전, HUD 또는 고급 센서 사용 여부)를 선택할 수 있습니다. 선택한 항목만 전송되어 해당 문제에 표시됩니다. 게임이나 문제를 팔로우하면 목록은 PC에 저장되며, GameHub는 새 소식을 확인하기 위해 30분마다 설치 식별자와 함께 목록을 보내고 서버는 이를 저장하지 않습니다.</td></tr>
+        <td>사용자가 작성한 문제와 해결 방법(닉네임 포함), 그리고 다른 GameHub 사용자에게 보이는 “나에게는 효과가 있었어요” 투표. 또한 사용 한도 적용과 본인 글을 삭제할 수 있도록 PC 설치 ID의 해시 요약(sha256). 서버는 유럽 연합(아일랜드)에 있으며 나머지와 분리된 별도 프로젝트입니다. 게임 페이지를 열면 GameHub는 FixHub에 해당 게임의 문제와 해결 방법이 몇 개인지 물어보며, 이때 설치 식별자 없이 게임 키만 보냅니다. “나에게는 효과가 있었어요” 투표를 할 때마다 중복 투표를 막기 위해 사용자 네트워크의 해시 요약(IPv6의 경우 /64 네트워크)이 30일 동안만 보관되며, 이후에는 삭제되고 투표는 유지됩니다. 해결 방법에 답글을 달 수 있고(닉네임과 함께 다른 사람에게 보임), “도움이 안 됐어요”에 투표할 수 있으며 이 투표는 “나에게는 효과가 있었어요”와 같은 방식으로 저장됩니다. 문제를 작성할 때 함께 보낼 컴퓨터 정보(게임 스토어 — Steam 게임이면 Steam ID 포함 —, 시스템, 프로세서, 그래픽 카드, RAM, 그래픽 드라이버, GameHub 버전, HUD 또는 고급 센서 사용 여부)를 선택할 수 있습니다. 선택한 항목만 전송되어 해당 문제에 표시됩니다. 게임이나 문제를 팔로우하면 목록은 PC에 저장되며, GameHub는 새 소식을 확인하기 위해 30분마다 설치 식별자와 함께 목록을 보내고 서버는 이를 저장하지 않습니다.</td></tr>
       <tr><td>DeepL 및 Microsoft Translator(FixHub)</td><td>FixHub에서 <b>번역</b>을 누를 때만.</td>
         <td>해당 문제 또는 해결 방법의 텍스트와 번역할 언어. PC가 아닌 FixHub 서버가 보내므로 해당 서비스는 사용자의 IP 주소를 볼 수 없습니다. 번역문은 다른 사람이 다시 요청하지 않아도 되도록 저장됩니다.</td></tr>
       <tr><td>Cloudflare</td><td>인터넷 지표를 켠 경우에만(3.2항).</td>

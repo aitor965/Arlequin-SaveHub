@@ -16,6 +16,7 @@
 <link rel="alternate" hreflang="it" href="https://arlequinsavehub.com/it/privacy-policy.html">
 <link rel="alternate" hreflang="ja" href="https://arlequinsavehub.com/ja/privacy-policy.html">
 <link rel="alternate" hreflang="pl" href="https://arlequinsavehub.com/pl/privacy-policy.html">
+<link rel="alternate" hreflang="hi" href="https://arlequinsavehub.com/hi/privacy-policy.html">
 <link rel="alternate" hreflang="uk" href="https://arlequinsavehub.com/uk/privacy-policy.html">
 <link rel="alternate" hreflang="ar" href="https://arlequinsavehub.com/ar/privacy-policy.html">
 <link rel="alternate" hreflang="ca" href="https://arlequinsavehub.com/ca/privacy-policy.html">
@@ -84,7 +85,7 @@
       <tr><td>Google Apps Script（直播）</td><td>打开 <b>SocialHub</b> 时，最多每 10 分钟一次；如果你关注了 Twitch 频道，则在关注某个频道时，以及最多每 8 分钟一次。</td>
         <td>读取 Twitch 上观看人数最多的游戏的公开直播列表；对于“直播最多”列表，会发送你游戏库中有分类的游戏的 Twitch 编号、你选择的语言，以及你搜索分类时输入的内容；这些都不会被保存。你已安装的游戏在你的电脑上与该列表比对。 如果你关注了 Twitch 频道，这些频道的名称（每次请求最多 100 个）也会发给这个脚本，由它向 Twitch 查询哪些正在直播，并返回直播标题和游戏；关注新频道时，其名称会发送一次，用于确认该频道存在。Arlequin 不会保存这份列表。</td></tr>
       <tr><td>Supabase（FixHub）</td><td>仅在使用 <b>FixHub</b> 以及打开某个游戏的页面时。</td>
-        <td>你写的问题和解决办法（附昵称）以及你的“对我有用”投票，其他 GameHub 用户可以看到；以及你电脑安装 ID 的加密摘要（sha256），用于使用限制并让你能删除自己的内容。服务器位于欧盟（爱尔兰），与其他部分分属不同项目。 打开某个游戏的页面时，GameHub 会向 FixHub 询问该游戏有多少已知问题和修复方法，为此只发送游戏的标识，不带安装标识。每次给“对我有用”投票时，会保存一份你所在网络的加密摘要（IPv6 下为 /64 网络），仅保留 30 天，用来避免重复计票；之后会被删除，投票本身保留。你可以回复某个解决办法（附昵称，其他人可见），也可以投“对我没用”票，其保存方式与“对我有用”相同。发布问题时，你可以勾选要附带哪些电脑信息（游戏所属商店、系统、处理器、显卡、内存、显卡驱动、GameHub 版本，以及是否使用 HUD 或高级传感器）；只发送勾选的内容，并显示在该问题上。如果你关注了游戏或问题，关注列表保存在你的电脑上；GameHub 每 30 分钟将它连同安装标识一起发送以检查更新，服务器不保存该列表。</td></tr>
+        <td>你写的问题和解决办法（附昵称）以及你的“对我有用”投票，其他 GameHub 用户可以看到；以及你电脑安装 ID 的加密摘要（sha256），用于使用限制并让你能删除自己的内容。服务器位于欧盟（爱尔兰），与其他部分分属不同项目。 打开某个游戏的页面时，GameHub 会向 FixHub 询问该游戏有多少已知问题和修复方法，为此只发送游戏的标识，不带安装标识。每次给“对我有用”投票时，会保存一份你所在网络的加密摘要（IPv6 下为 /64 网络），仅保留 30 天，用来避免重复计票；之后会被删除，投票本身保留。你可以回复某个解决办法（附昵称，其他人可见），也可以投“对我没用”票，其保存方式与“对我有用”相同。发布问题时，你可以勾选要附带哪些电脑信息（游戏所属商店（Steam 游戏还会附带其 Steam ID）、系统、处理器、显卡、内存、显卡驱动、GameHub 版本，以及是否使用 HUD 或高级传感器）；只发送勾选的内容，并显示在该问题上。如果你关注了游戏或问题，关注列表保存在你的电脑上；GameHub 每 30 分钟将它连同安装标识一起发送以检查更新，服务器不保存该列表。</td></tr>
       <tr><td>DeepL 和 Microsoft Translator（FixHub）</td><td>仅在 FixHub 中点击<b>翻译</b>时。</td>
         <td>该问题或解决办法的文字以及目标语言。由 FixHub 服务器发送，而不是你的电脑，因此这些服务看不到你的 IP 地址。翻译结果会保存下来，其他人无需再次请求。</td></tr>
       <tr><td>Cloudflare</td><td>仅在开启网络指标时（第 3.2 节）。</td>

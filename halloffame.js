@@ -261,6 +261,23 @@
       conApodo: 'З нікнеймом', sinOc: 'Без OC', ventiladores: 'Вентилятори', apodoInfo: 'З нікнеймом: лише ті, хто його вказав. Усі: разом з анонімними.',
       actualizado: function (f) { return 'Оновлено ' + f },
     },
+    hi: {
+      cargando: 'कम्युनिटी के नतीजे लोड हो रहे हैं…', error: 'नतीजे लोड नहीं हो सके। पेज को दोबारा लोड करके देखें।',
+      vacio: 'अभी तक कोई टेस्ट प्रकाशित नहीं हुआ है।', nadie: 'इन फ़िल्टर के साथ कोई नहीं है।',
+      pestanas: { total: 'कुल', cpu: 'प्रोसेसर', ram: 'RAM', gpu: 'ग्राफ़िक्स' },
+      modos: { hub: 'BenchHub', lab: 'BenchHub' },
+      hubInfo: 'BenchHub: प्रोसेसर, RAM और ग्राफ़िक्स का तेज़ टेस्ट। हर PC का हर हिस्से में सबसे अच्छा टेस्ट दिखता है।',
+      labInfo: 'BenchHub: हर PC का सबसे अच्छा कुल स्कोर दिखता है।',
+      antiguas: 'पुराने वर्शन', antiguasInfo: 'पिछले वर्शन से किए गए टेस्ट, उस समय के स्कोर के साथ: इनकी तुलना मौजूदा स्कोर से नहीं की जा सकती।',
+      version: function (a, g, lab) { return [a && (lab ? 'BenchHub' : 'प्रोसेसर और RAM') + ' v' + a, g && 'ग्राफ़िक्स v' + g].filter(Boolean).join(' · ') },
+      partes: function (c, r, g) { return 'प्रोसेसर ' + c + ' · RAM ' + r + ' · ग्राफ़िक्स ' + g },
+      tipos: { todos: 'सभी', sobremesa: 'डेस्कटॉप', portatil: 'लैपटॉप' },
+      marcaCpu: 'प्रोसेसर का ब्रांड', modeloCpu: 'प्रोसेसर का मॉडल', marcaGpu: 'ग्राफ़िक्स का ब्रांड', modeloGpu: 'ग्राफ़िक्स का मॉडल',
+      todas: 'सभी', todos: 'सभी', quitar: 'फ़िल्टर हटाएँ', anonimo: 'गुमनाम', creador: 'Arlequin GameHub के निर्माता',
+      portatil: 'लैपटॉप', sistema: 'सिस्टम', puestos: function (n) { return n + ' PC' },
+      conApodo: 'निकनेम वाले', sinOc: 'बिना OC', ventiladores: 'पंखे', apodoInfo: 'निकनेम वाले: सिर्फ़ वे लोग जिन्होंने निकनेम रखा है। सभी: गुमनाम लोग भी।',
+      actualizado: function (f) { return f + ' को अपडेट किया गया' },
+    },
   }
   var lang = document.documentElement.lang
   var T = TEXTOS[lang] || TEXTOS.en
@@ -391,6 +408,14 @@
       info: 'Кожен захід показує, з чим його пройдено: гру й чутливість, DPI, FOV і частоту екрана (Гц). Реакція: середнє з 5 раундів (чим менше, тим краще).',
       nadie: 'У цьому режимі ще нікого немає.', precision: 'точність', porDiana: 'на ціль', enDiana: 'у ціль', mejor: 'найкращий', vertical: 'вертикаль',
       jugadores: function (n) { return 'Гравців: ' + n },
+    },
+    hi: {
+      titulo: 'कम्युनिटी के सबसे अच्छे निशानेबाज़',
+      lema: '<b>AimHub</b> के सबसे अच्छे रन (GameHub में Hubs → AimHub): हर मोड और अवधि में हर खिलाड़ी का सबसे अच्छा रन, प्रकाशित होने से पहले जाँचा गया।',
+      beta: 'beta', modos: { rejilla: 'ग्रिड', flick: 'Flick', micro: 'माइक्रो-एडजस्ट', orden: 'क्रम', seguimiento: 'ट्रैकिंग', reaccion: 'रिएक्शन' },
+      info: 'हर रन के साथ दिखता है कि उसे किस सेटअप पर खेला गया: गेम और सेंसिटिविटी, DPI, FOV और स्क्रीन के Hz। रिएक्शन: 5 राउंड का औसत (कम होना बेहतर है)।',
+      nadie: 'इस मोड में अभी कोई नहीं है।', precision: 'सटीकता', porDiana: 'प्रति टारगेट', enDiana: 'टारगेट पर', mejor: 'सर्वश्रेष्ठ', vertical: 'वर्टिकल',
+      jugadores: function (n) { return n + ' खिलाड़ी' },
     },
   }
   var A = AIM[lang] || AIM.en
@@ -805,6 +830,27 @@
         tflops: 'Moc obliczeniowa (FP32)', 'pcie.subida': 'PCIe: z PC do grafiki', 'pcie.bajada': 'PCIe: z grafiki do PC',
         fps: 'FPS', fps_1: '1% low', fps_01: '0,1% low', fps_vatio: 'FPS na wat', mhz: 'MHz', temp: 'maks. temperatura', vatios: 'maks. pobór mocy',
         hotspot: 'hotspot', vram_temp: 'temperatura pamięci', voltaje: 'maks. napięcie' },
+    },
+    hi: {
+      ver: 'टेस्ट देखें और तुलना करें', titulo: 'Hall of Fame के टेस्ट', anadir: '+ तुलना के लिए एक और जोड़ें', max: 'एक बार में ज़्यादा से ज़्यादा 4।',
+      buscar: 'निकनेम, प्रोसेसर या ग्राफ़िक्स कार्ड से खोजें', quitar: 'हटाएँ', cerrar: 'बंद करें',
+      ayuda: 'हरे रंग में हर आँकड़े का सबसे अच्छा मान; % पहले वाले के मुकाबले है; पीले रंग में वह जो अलग है।',
+      g: { puntos: 'पॉइंट', piezas: 'पार्ट्स', cpu: 'प्रोसेसर', ram: 'RAM', gpu: 'ग्राफ़िक्स', ajustes: 'सेटिंग्स' },
+      f: { total: 'कुल', cpu: 'प्रोसेसर', ram: 'RAM', gpu: 'ग्राफ़िक्स', nucleos: 'कोर / थ्रेड', vram: 'VRAM', ramTxt: 'RAM', fabrica: 'RAM की रेटेड स्पीड',
+        portatil: 'लैपटॉप', si: 'हाँ', no: 'नहीं', fecha: 'तारीख', version: 'वर्शन', isa: 'इंस्ट्रक्शन', driver: 'ड्राइवर',
+        uno: '1 कोर', todos: 'सभी कोर', mhz1: '1 कोर पर MHz', mhzN: 'सभी कोर पर MHz', limite: 'गर्मी या पावर के कारण धीमा', temp: 'अधिकतम तापमान',
+        vatios: 'अधिकतम पावर खपत', lectura: 'रीड', escritura: 'राइट', copia: 'कॉपी', latencia: 'लेटेंसी', cache: 'लेटेंसी, साइज़', fps: 'FPS',
+        fps1: '1% low', fps01: '0.1% low', mhz: 'MHz', mhzMem: 'मेमोरी MHz', consumoPct: 'पावर (अधिकतम का %)', uso: 'उपयोग',
+        hilo1: '1 थ्रेड', hilosN: 'सभी थ्रेड', hilos: 'थ्रेड', escalado: 'स्केलिंग', nucleo: 'कोर', ancho: 'रीड,' },
+      pruebas: { comprimir: 'कंप्रेशन', resumenes: 'एन्क्रिप्शन और हैशिंग', fisica: 'फ़िज़िक्स', logica: 'लॉजिक', juego: 'गेम', vectorial: 'वेक्टर' },
+      datos: { un_nucleo: '1 कोर (सभी 5 टेस्ट)', todos: 'सभी कोर (सभी 5 टेस्ट)', mhz_1: '1 थ्रेड पर MHz', entre_nucleos: 'कोर-टू-कोर लेटेंसी (औसत)',
+        entre_nucleos_max: 'कोर-टू-कोर लेटेंसी (सबसे खराब)', entre_nucleos_ccd: 'एक CCD के अंदर कोर-टू-कोर लेटेंसी', pts_vatio: 'प्रति वाट पॉइंट',
+        lectura: 'रीड', escritura: 'राइट', copia: 'कॉपी', latencia: 'लेटेंसी (1 GB)', latencia_carga: 'लोड में लेटेंसी', l1: 'L1 कैश', l2: 'L2 कैश', l3: 'L3 कैश',
+        lectura_1ccd: 'एक ही CCD पर रीड', escritura_1ccd: 'एक ही CCD पर राइट', copia_1ccd: 'एक ही CCD पर कॉपी',
+        'vram.lectura': 'VRAM: रीड', 'vram.escritura': 'VRAM: राइट', 'vram.copia': 'VRAM: कॉपी', 'vram.latencia': 'VRAM: लेटेंसी', 'vram.errores': 'VRAM: त्रुटियाँ',
+        tflops: 'शुद्ध कंप्यूट (FP32)', 'pcie.subida': 'PCIe: PC से ग्राफ़िक्स कार्ड तक', 'pcie.bajada': 'PCIe: ग्राफ़िक्स कार्ड से PC तक',
+        fps: 'FPS', fps_1: '1% low', fps_01: '0.1% low', fps_vatio: 'प्रति वाट FPS', mhz: 'MHz', temp: 'अधिकतम तापमान', vatios: 'अधिकतम पावर खपत',
+        hotspot: 'हॉटस्पॉट', vram_temp: 'मेमोरी का तापमान', voltaje: 'अधिकतम वोल्टेज' },
     },
   }
   var N = NOMBRES[lang] || NOMBRES.en

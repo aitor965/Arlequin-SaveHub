@@ -38,9 +38,10 @@
     ca: ['/ca/', 'Aquesta pàgina no existeix', 'Pot ser que l’enllaç sigui antic o estigui mal escrit.', 'Ves a l’inici'],
     tr: ['/tr/', 'Bu sayfa yok', 'Bağlantı eski ya da yanlış yazılmış olabilir.', 'Ana sayfaya git'],
     ko: ['/ko/', '이 페이지는 존재하지 않아요', '링크가 오래되었거나 잘못 입력되었을 수 있어요.', '홈으로 가기'],
-    uk: ['/uk/', 'Такої сторінки не існує', 'Можливо, посилання застаріле або в ньому помилка.', 'На головну']
+    uk: ['/uk/', 'Такої сторінки не існує', 'Можливо, посилання застаріле або в ньому помилка.', 'На головну'],
+    hi: ['/hi/', 'यह पेज मौजूद नहीं है', 'हो सकता है कि लिंक पुराना हो या गलत लिखा गया हो।', 'होम पेज पर जाएँ']
   }
-  var pref = { es: 'es', zh: 'zh-CN', ru: 'ru', pt: 'pt-BR', de: 'de', fr: 'fr', it: 'it', ja: 'ja', pl: 'pl', ar: 'ar', ca: 'ca', tr: 'tr', ko: 'ko', uk: 'uk' }
+  var pref = { es: 'es', zh: 'zh-CN', ru: 'ru', pt: 'pt-BR', de: 'de', fr: 'fr', it: 'it', ja: 'ja', pl: 'pl', ar: 'ar', ca: 'ca', tr: 'tr', ko: 'ko', uk: 'uk', hi: 'hi' }
   var id = null
   try { id = localStorage.getItem('idioma') } catch (e) { /* sin almacenamiento */ }
   if (!T[id]) {

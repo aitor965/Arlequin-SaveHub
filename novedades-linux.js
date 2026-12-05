@@ -17,7 +17,8 @@
     ca: ['El GameHub per a Linux té les seves pròpies versions.', 'Basada en la {v} de Windows', 'L’ÚLTIMA', 'Encara no n’hi ha cap.', 'No s’han pogut carregar les versions.'],
     tr: ['Linux için GameHub’ın kendi sürümleri var.', 'Windows {v} sürümüne dayanır', 'EN YENİ', 'Henüz yok.', 'Sürümler yüklenemedi.'],
     ko: ['Linux용 GameHub는 자체 버전 번호를 사용합니다.', 'Windows {v} 버전 기반', '최신', '아직 없습니다.', '버전을 불러올 수 없습니다.'],
-    uk: ['GameHub для Linux має власні версії.', 'На основі версії {v} для Windows', 'ОСТАННЯ', 'Поки немає.', 'Не вдалося завантажити версії.']
+    uk: ['GameHub для Linux має власні версії.', 'На основі версії {v} для Windows', 'ОСТАННЯ', 'Поки немає.', 'Не вдалося завантажити версії.'],
+    hi: ['Linux के लिए GameHub के अपने वर्शन हैं।', 'Windows {v} पर आधारित', 'नवीनतम', 'अभी कोई नहीं है।', 'वर्शन लोड नहीं हो सके।']
   }
   var windows = document.getElementById('versiones')
   if (!windows) return
