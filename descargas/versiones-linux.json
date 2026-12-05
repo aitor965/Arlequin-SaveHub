@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta4",
+  "version": "26.12.0-beta.4",
+  "base_windows": "26.12.3.beta1",
+  "published_at": "2026-12-05T04:33:52Z",
+  "body": "- EmuHub: llega a Linux. Detecta tus emuladores (Flatpak, del sistema, AppImage y EmuDeck) y copia sus partidas.\n- ReplayHub: lista y editor de clips, y ya puedes emitir en directo y grabar el directo. Los clips en H.264 y HEVC ya no salen sin sonido.\n- SaveHub: encuentra las partidas de los juegos nativos de Linux sin llevarse ajustes de otros programas.\n- FixHub: sigue juegos y fallos con avisos, responde a los arreglos, vota «No me sirvió» y acompaña tu fallo con los datos de tu equipo.\n- HUD y mirilla: FPS en juegos de 32 bits y de OpenGL (en los de OpenGL de Steam, todavía no), y en KDE los atajos se cambian desde GameHub.\n- BenchHub: en Estrés, el HUD se ve encima de la escena 3D.\n- Actualizar: puedes pedir aviso en pantalla de versiones nuevas o que se instale sola la última.\n- Opciones: ya se puede desinstalar desde Opciones → General.\n- Estadísticas: el país sale de tu zona horaria y la Steam Deck sale con su nombre.\n- General: la ventana ya no se abre diminuta. Es una beta, probada solo en Nobara."
+ },
+ {
   "visible": "26.12.0.beta3",
   "version": "26.12.0-beta.3",
   "base_windows": "26.12.3.beta1",
