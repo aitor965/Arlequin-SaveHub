@@ -449,6 +449,13 @@
     var v = null; try { (typeof f.settings === 'string' ? JSON.parse(f.settings) : f.settings || []).forEach(function (a) { if (a[0] === 'Ventiladores de la placa') v = a[1] }) } catch (e) { /* nada */ }
     return v && v !== 'auto' ? v : null
   }
+  // Linux: con qué Proton se pasó la prueba de DirectX 12 (ajuste «Proton (DirectX 12)», desde la 26.12.0.beta2).
+  // «GE-Proton10-34» o «Proton 9.0» tal cual; si el nombre no dice «Proton», se le pone delante.
+  function protonDe(f) {
+    if (sistemaDe(f) !== 'linux') return null
+    var v = null; try { (typeof f.settings === 'string' ? JSON.parse(f.settings) : f.settings || []).forEach(function (a) { if (a[0] === 'Proton (DirectX 12)') v = String(a[1] || '').trim() }) } catch (e) { /* nada */ }
+    return v ? (/proton/i.test(v) ? v : 'Proton ' + v) : null
+  }
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] }) }
   var num = new Intl.NumberFormat(lang)
 
@@ -600,6 +607,8 @@
             '<span class="sistema ' + sistemaDe(f) + '">' + (sistemaDe(f) === 'linux' ? 'Linux' : 'Windows') + '</span>' +
             (f.creator ? '<span class="insignia">★ ' + T.creador + '</span>' : '') +
             (ocDe(f) && ocDe(f).hay ? '<span class="insignia" style="color:#ff3d9a">OC</span>' : '') +
+            // En la pestaña DirectX 12, el Proton con el que se pasó (solo Linux).
+            (p.id === 'dx12' && protonDe(f) ? '<span class="insignia" style="color:#4fc3ff;text-transform:none">' + esc(protonDe(f)) + '</span>' : '') +
             (ventiladoresDe(f) ? '<span class="insignia" style="color:#1de9d0">' + esc(T.ventiladores + ' ' + ventiladoresDe(f)) + '</span>' : '') +
             '<span class="piezas">' + piezas + '</span>' +
             (enLab && f.cpu_score != null ? '<span class="piezas">' + esc(T.partes(num.format(f.cpu_score), num.format(f.ram_score), num.format(f.gpu_score))) + '</span>' : '') +
