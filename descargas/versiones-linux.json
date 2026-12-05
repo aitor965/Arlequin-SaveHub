@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta6",
+  "version": "26.12.0-beta.6",
+  "base_windows": "26.12.3.beta1",
+  "published_at": "2026-12-05T17:23:04Z",
+  "body": "- 🌐 Idioma nuevo: hindi (हिन्दी).\n- Biblioteca: al abrir un juego en la app de Steam o Epic, el botón dice «Abriendo la app…».\n- LootHub: la ficha ya no sale cortada por arriba.\n- ShopHub: la ficha ya no sale cortada por arriba.\n- Actualizar: tras actualizarse GameHub, los enlaces vuelven a abrirse."
+ },
+ {
   "visible": "26.12.0.beta5",
   "version": "26.12.0-beta.5",
   "base_windows": "26.12.3.beta1",
