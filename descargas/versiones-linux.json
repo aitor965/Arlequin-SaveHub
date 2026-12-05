@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta7",
+  "version": "26.12.0-beta.7",
+  "base_windows": "26.12.3.beta1",
+  "published_at": "2026-12-05T18:08:44Z",
+  "body": "- Caja de la suerte: ya no suena rara, y las portadas de la ruleta y la del premio salen enteras, sin cortes."
+ },
+ {
   "visible": "26.12.0.beta6",
   "version": "26.12.0-beta.6",
   "base_windows": "26.12.3.beta1",
