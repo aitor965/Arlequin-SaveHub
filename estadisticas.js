@@ -305,7 +305,9 @@
     var conSecciones = SECCIONES.indexOf(s) >= 0
     var columnas = d.columnas, todas = d.filas
     var conFiltros = columnas.length > 0 && todas.length > 0
-    var activos = conSecciones ? Object.keys(estado.filtros).filter(function (c) { return estado.filtros[c] != null && columnas.indexOf(c) >= 0 }).map(function (c) { return [c, estado.filtros[c]] }) : []
+    // «Lo más usado» tiene su propio filtro de tipo de equipo (Todo / Sobremesa / Portátil), aparte de los de las demás pestañas.
+    var activos = conSecciones ? Object.keys(estado.filtros).filter(function (c) { return estado.filtros[c] != null && columnas.indexOf(c) >= 0 }).map(function (c) { return [c, estado.filtros[c]] })
+      : esTop && estado.tipoTop && columnas.indexOf('Tipo de equipo') >= 0 ? [['Tipo de equipo', estado.tipoTop]] : []
     var filtradas = todas.filter(function (f) { return activos.every(function (a) { return mismoValor(a[0], f[columnas.indexOf(a[0])], a[1]) }) })
     var filtrando = activos.length > 0
     var pocos = filtrando && filtradas.length < MIN_GRUPO
@@ -340,7 +342,15 @@
         '<span class="est-icono">' + x.icono + '</span><span class="est-nombre"><b>' + esc(t(x.nombre)) + '</b><small title="' + esc(sub) + '">' + esc(sub) + '</small></span></button>'
     }).join('') + '</div>'
 
-    if (esTop) {
+    if (esTop && conFiltros && columnas.indexOf('Tipo de equipo') >= 0) {
+      h += '<div class="est-tipos" role="group" aria-label="' + esc(t('Tipo de equipo')) + '">' + [[null, 'Todo'], ['Sobremesa', 'Sobremesa'], ['Portátil', 'Portátil']].map(function (o) {
+        return '<button type="button" data-tipo="' + esc(o[0] || '') + '" style="--c:' + s.color + '"' + ((estado.tipoTop || null) === o[0] ? ' class="activa" aria-pressed="true"' : ' aria-pressed="false"') + '>' + esc(t(o[1])) + '</button>'
+      }).join('') + (estado.tipoTop ? '<span class="est-cuenta" style="color:' + s.color + '">' + esc(tp('Coincide 1 de {total} equipos ({p} %).', 'Coinciden {n} de {total} equipos ({p} %).', filtradas.length, { total: todas.length, p: Math.round(1000 * filtradas.length / Math.max(1, todas.length)) / 10 })) + '</span>' : '') + '</div>'
+    }
+
+    if (esTop && pocos) {
+      h += '<div class="cristal est-vacio"><b>' + esc(t('Muy pocos equipos con estos filtros')) + '</b><br>' + esc(t('Hacen falta al menos {n} para enseñar algo (así nadie queda señalado). Quita algún filtro.', { n: MIN_GRUPO })) + '</div>'
+    } else if (esTop) {
       h += '<div class="est-top">' + COLUMNAS_MAS_USADO.map(function (ids) {
         return '<div class="est-top-col">' + SECCIONES.filter(function (sec) { return ids.indexOf(sec.id) >= 0 }).map(function (sec) {
           var grupos = sec.grupos.map(function (g) { return [g[0], g[1].filter(function (c) { return FUERA_DE_MAS_USADO.indexOf(c) < 0 && (datosDe(c) || []).length })] })
@@ -412,6 +422,7 @@
 
     caja.querySelectorAll('[data-pestana]').forEach(function (b) { b.onclick = function () { estado.seccion = b.getAttribute('data-pestana'); guardar(); pintar() } })
     caja.querySelectorAll('[data-abrir]').forEach(function (b) { b.onclick = function () { detalle = b.getAttribute('data-abrir'); abiertas = {}; conAtras(); pintarDetalle() } })
+    caja.querySelectorAll('[data-tipo]').forEach(function (b) { b.onclick = function () { estado.tipoTop = b.getAttribute('data-tipo') || null; guardar(); pintar() } })
     caja.querySelectorAll('[data-filtro]').forEach(function (sel) {
       sel.onchange = function () { var c = sel.getAttribute('data-filtro'); if (sel.value) estado.filtros[c] = sel.value; else delete estado.filtros[c]; guardar(); pintar() }
     })

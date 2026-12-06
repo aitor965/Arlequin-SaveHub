@@ -409,6 +409,11 @@ details p { color: var(--tenue); margin: 10px 0 0; font-size: 14.5px; }
 .est-cifra b { color: var(--texto); font-weight: 600; }
 .est-filtros { padding: 14px 16px; border-radius: 16px; margin-bottom: 18px; }
 .est-filtros-cabeza { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; font-size: 14px; }
+.est-tipos { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-bottom: 14px; }
+.est-tipos button { --c: var(--morado); font: inherit; font-size: 13px; font-weight: 700; color: var(--tenue); cursor: pointer; padding: 7px 16px; border-radius: 12px; border: 0; background: rgb(255 255 255 / .03); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .08); }
+.est-tipos button:hover { background: rgb(255 255 255 / .06); }
+.est-tipos button.activa { color: #fff; background: color-mix(in srgb, var(--c) 16%, transparent); box-shadow: inset 0 0 0 1px var(--c); }
+.est-tipos .est-cuenta { margin: 0 0 0 8px; }
 .est-selects { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(190px, 100%), 1fr)); gap: 10px; }
 .est-selects label { display: flex; flex-direction: column; gap: 4px; min-width: 0; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--tenue); }
 .est-selects label span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
