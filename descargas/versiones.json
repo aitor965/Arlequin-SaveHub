@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.5.beta1",
+  "tag_name": "v26.12.6-beta.1",
+  "published_at": "2026-12-06T06:15:45Z",
+  "body": "- AimHub: nueva prueba «Encuentra tu sensibilidad» (5 rondas a ciegas que te recomiendan tu nueva sensibilidad en cm y en tu juego); con Pro, «Afinar más» y el historial de pruebas.\n- EmuHub: SaveHub copia las partidas de Azahar (3DS) y Ryujinx (Switch), y se reconocen los juegos .gcz y EBOOT.PBP.\n- Estadísticas: «Juegos» muestra los últimos 12 meses y «Lo más usado» se puede filtrar por Todo, Sobremesa o Portátil.\n- TVHub: una TV echada ya no vuelve a salir en «Quién mira».\n- Opciones: al cerrar la ventana con la X, GameHub espera a que acaben las copias de partidas.\n- Privacidad y datos: las horas jugadas (sin decir a qué juegos) se envían siempre, ya no hay interruptor.\n- Planes: ya no pone «Test interno» a quien tiene PRO de regalo."
+ },
+ {
   "name": "Arlequin GameHub 26.12.5",
   "tag_name": "v26.12.5",
   "published_at": "2026-12-05T20:58:36Z",
