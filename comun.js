@@ -8,7 +8,7 @@
   var DESCARGA = 'https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe'
   // La versión de la Microsoft Store y el día que salió esa versión (no el día que llegó a la Store): cambiarla con cada
   // estable que se suba a la Store.
-  var TIENDA_MS = ['26.12.3', '2026-12-04']
+  var TIENDA_MS = ['26.12.5', '2026-12-05']
   // La última versión de descarga directa (versión, día, bytes del instalador de descargas/): cambiarla al publicar.
   var DIRECTA = ['26.12.5.beta1', '2026-12-06', 18672763]
   // La versión de Linux del botón «Linux (beta)» (versión, día, bytes de la AppImage, que está en una release de GitHub):
