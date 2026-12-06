@@ -1,4 +1,4 @@
-// Hall of Fame de BenchHub y BenchLab en la web: lee la BD pública (bd/manifest.json → la .db, con sql.js) igual que
+// Hall of Fame de BenchHub y BenchLab en la web: lee bd/hall.json (o, si falta, la BD pública con sql.js) igual que
 // GameHub: BenchHub (tabla bench_runs: la mejor prueba limpia de cada PC en cada pestaña, best_*; sin ids) y BenchLab
 // (tabla lab_runs: el mejor total de cada PC), los dos con Total/Procesador/RAM/Gráfica. Lo de versiones anteriores
 // (old_version = 1, con sus puntos de entonces) va aparte, en «Versiones antiguas». Filtros: tipo de equipo
@@ -497,23 +497,45 @@
     return new Promise(function (ok, mal) { var s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = mal; document.head.appendChild(s) })
   }
 
+  // Los datos (06-12-2026): primero `bd/hall.json`, que publica Control Hub con cada BD con solo las tablas que leen esta
+  // página y Estadísticas (~250 KB, sin sql.js). Si no está o es de otra BD que la del manifest, la BD entera con sql.js,
+  // como antes. Cada tabla llega como la da sql.js: { columns, values } (o null si no está).
+  var CONSULTAS = {
+    bench_runs: 'SELECT * FROM bench_runs ORDER BY position',
+    lab_runs: 'SELECT * FROM lab_runs ORDER BY position',
+    hardware_stats: 'SELECT category, value, installations, percent FROM hardware_stats ORDER BY category, position',
+    hardware_rows: 'SELECT data FROM hardware_rows ORDER BY position',
+    meta: 'SELECT key, value FROM meta',
+  }
+  function cargarDatos() {
+    return fetch(raiz + 'bd/manifest.json', plazo({ cache: 'no-cache' })).then(function (r) { if (!r.ok) throw r; return r.json() }).then(function (m) {
+      var hall = fetch(raiz + 'bd/hall.json?v=' + encodeURIComponent(m.version), plazo({})).then(function (r) { if (!r.ok) throw r; return r.json() })
+        .then(function (h) {
+          if (!h || h.version !== m.version || !h.tablas) throw new Error('hall.json de otra BD')
+          return { m: m, tabla: function (n) { return h.tablas[n] || null }, cerrar: function () { /* nada */ } }
+        })
+      return hall.catch(function () {
+        return Promise.all([
+          cargarScript(SQLJS + 'sql-wasm.js').then(function () { return window.initSqlJs({ locateFile: function (f) { return SQLJS + f } }) }),
+          fetch(raiz + 'bd/' + m.file, plazo({})).then(function (r) { if (!r.ok) throw r; return r.arrayBuffer() }),
+        ]).then(function (t) {
+          var bd = new t[0].Database(new Uint8Array(t[1]))
+          return { m: m, tabla: function (n) { try { return bd.exec(CONSULTAS[n])[0] || null } catch (e) { return null } }, cerrar: function () { bd.close() } }
+        })
+      })
+    })
+  }
+  function objetos(t) { return t ? t.values.map(function (v) { var o = {}; t.columns.forEach(function (c, i) { o[c] = v[i] }); return o }) : [] }
+
   caja.innerHTML = '<p class="hall-aviso">' + T.cargando + '</p>'
-  Promise.all([
-    cargarScript(SQLJS + 'sql-wasm.js').then(function () { return window.initSqlJs({ locateFile: function (f) { return SQLJS + f } }) }),
-    fetch(raiz + 'bd/manifest.json', plazo({ cache: 'no-cache' })).then(function (r) { if (!r.ok) throw r; return r.json() })
-      .then(function (m) { return fetch(raiz + 'bd/' + m.file, plazo({})).then(function (r) { if (!r.ok) throw r; return r.arrayBuffer() }).then(function (b) { return [m, b] }) }),
-  ]).then(function (todo) {
-    var SQL = todo[0], m = todo[1][0], bd = new SQL.Database(new Uint8Array(todo[1][1]))
+  cargarDatos().then(function (datos) {
+    var m = datos.m
+    try { filas = objetos(datos.tabla('bench_runs')) } catch (e) { filas = [] }
     try {
-      var res = bd.exec('SELECT * FROM bench_runs ORDER BY position')[0]
-      filas = res ? res.values.map(function (v) { var o = {}; res.columns.forEach(function (c, i) { o[c] = v[i] }); return o }) : []
-    } catch (e) { filas = [] }
-    try {
-      var rl = bd.exec('SELECT * FROM lab_runs ORDER BY position')[0]
-      lab = rl ? rl.values.map(function (v) { var o = {}; rl.columns.forEach(function (c, i) { o[c] = v[i] }); return o }) : []
+      lab = objetos(datos.tabla('lab_runs'))
       lab.forEach(function (f) { f.dx12 = puntosDx12(f.data) })
     } catch (e) { lab = [] }
-    bd.close()
+    datos.cerrar()
     var f = String(m.published_at || '').slice(0, 10)
     if (f) document.getElementById('hall-fecha').textContent = T.actualizado(new Date(f + 'T12:00:00Z').toLocaleDateString(lang))
     pintar()

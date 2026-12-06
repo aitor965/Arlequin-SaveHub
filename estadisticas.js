@@ -1,6 +1,6 @@
 // Estadísticas de la comunidad en la web (31-10-2026, pedido por el dueño): lo mismo que Estadísticas de GameHub
 // (src/componentes/Estadisticas.jsx), con sus pestañas, filtros y detalle, pero sin «lo tuyo» (la web no conoce tu PC).
-// Lee la BD pública (bd/manifest.json → la .db, con sql.js) como el Hall of Fame: hardware_stats (las listas ya
+// Lee bd/hall.json (o, si falta, la BD pública con sql.js) como el Hall of Fame: hardware_stats (las listas ya
 // contadas), hardware_rows + meta.hw_columns (equipos anónimos para los filtros) y lab_runs (Rendimiento).
 // Textos: en español aquí; los demás idiomas, en estadisticas-textos.js (sacados de los de GameHub con
 // herramientas/textos_web_estadisticas.py del repo de GameHub, más los propios de la web).
@@ -253,36 +253,55 @@
   function cargarScript(src) {
     return new Promise(function (ok, mal) { var s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = mal; document.head.appendChild(s) })
   }
-  function filasDe(bd, sql) {
-    try {
-      var r = bd.exec(sql)[0]
-      return r ? r.values.map(function (v) { var o = {}; r.columns.forEach(function (c, i) { o[c] = v[i] }); return o }) : []
-    } catch (e) { return [] }
+  // Los datos (06-12-2026): primero `bd/hall.json`, que publica Control Hub con cada BD con solo las tablas que leen esta
+  // página y Estadísticas (~250 KB, sin sql.js). Si no está o es de otra BD que la del manifest, la BD entera con sql.js,
+  // como antes. Cada tabla llega como la da sql.js: { columns, values } (o null si no está).
+  var CONSULTAS = {
+    bench_runs: 'SELECT * FROM bench_runs ORDER BY position',
+    lab_runs: 'SELECT * FROM lab_runs ORDER BY position',
+    hardware_stats: 'SELECT category, value, installations, percent FROM hardware_stats ORDER BY category, position',
+    hardware_rows: 'SELECT data FROM hardware_rows ORDER BY position',
+    meta: 'SELECT key, value FROM meta',
   }
+  function cargarDatos() {
+    return fetch(raiz + 'bd/manifest.json', plazo({ cache: 'no-cache' })).then(function (r) { if (!r.ok) throw r; return r.json() }).then(function (m) {
+      var hall = fetch(raiz + 'bd/hall.json?v=' + encodeURIComponent(m.version), plazo({})).then(function (r) { if (!r.ok) throw r; return r.json() })
+        .then(function (h) {
+          if (!h || h.version !== m.version || !h.tablas) throw new Error('hall.json de otra BD')
+          return { m: m, tabla: function (n) { return h.tablas[n] || null }, cerrar: function () { /* nada */ } }
+        })
+      return hall.catch(function () {
+        return Promise.all([
+          cargarScript(SQLJS + 'sql-wasm.js').then(function () { return window.initSqlJs({ locateFile: function (f) { return SQLJS + f } }) }),
+          fetch(raiz + 'bd/' + m.file, plazo({})).then(function (r) { if (!r.ok) throw r; return r.arrayBuffer() }),
+        ]).then(function (t) {
+          var bd = new t[0].Database(new Uint8Array(t[1]))
+          return { m: m, tabla: function (n) { try { return bd.exec(CONSULTAS[n])[0] || null } catch (e) { return null } }, cerrar: function () { bd.close() } }
+        })
+      })
+    })
+  }
+  function objetos(t) { return t ? t.values.map(function (v) { var o = {}; t.columns.forEach(function (c, i) { o[c] = v[i] }); return o }) : [] }
+  function filasDe(bd, n) { try { return objetos(bd.tabla(n)) } catch (e) { return [] } }
   caja.innerHTML = '<p class="hall-aviso">' + esc(t('Cargando las estadísticas de la comunidad…')) + '</p>'
-  Promise.all([
-    cargarScript(SQLJS + 'sql-wasm.js').then(function () { return window.initSqlJs({ locateFile: function (f) { return SQLJS + f } }) }),
-    fetch(raiz + 'bd/manifest.json', plazo({ cache: 'no-cache' })).then(function (r) { if (!r.ok) throw r; return r.json() })
-      .then(function (m) { return fetch(raiz + 'bd/' + m.file, plazo({})).then(function (r) { if (!r.ok) throw r; return r.arrayBuffer() }) }),
-  ]).then(function (todo) {
-    var bd = new todo[0].Database(new Uint8Array(todo[1]))
+  cargarDatos().then(function (bd) {
     var meta = {}
-    filasDe(bd, 'SELECT key, value FROM meta').forEach(function (f) { meta[f.key] = f.value })
+    filasDe(bd, 'meta').forEach(function (f) { meta[f.key] = f.value })
     var categorias = {}
-    filasDe(bd, 'SELECT category, value, installations, percent FROM hardware_stats ORDER BY category, position').forEach(function (f) {
+    filasDe(bd, 'hardware_stats').forEach(function (f) {
       (categorias[f.category] = categorias[f.category] || []).push({ valor: f.value, equipos: f.installations, porcentaje: f.percent })
     })
     d = {
       equipos: Number(meta.hw_installations) || 0, dias: Number(meta.hw_days) || 180,
       actualizado: String(meta.generated_at || '').slice(0, 10), categorias: categorias,
       columnas: json(meta.hw_columns) || [],
-      filas: filasDe(bd, 'SELECT data FROM hardware_rows ORDER BY position').map(function (f) { return json(f.data) }).filter(Boolean),
+      filas: filasDe(bd, 'hardware_rows').map(function (f) { return json(f.data) }).filter(Boolean),
     }
     // Un mismo modelo escrito de varias formas, en una sola fila.
     if (R.unirModelos) d = R.unirModelos(d)
     // Si las pruebas de BenchHub fallan, el resto (hardware) se sigue viendo.
-    try { bench = deBench(filasDe(bd, 'SELECT * FROM lab_runs ORDER BY position')) } catch (e) { bench = null }
-    bd.close()
+    try { bench = deBench(filasDe(bd, 'lab_runs')) } catch (e) { bench = null }
+    bd.cerrar()
     pintar()
   }).catch(function () { error = true; pintar() })
 
