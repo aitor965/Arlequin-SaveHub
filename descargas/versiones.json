@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.8",
+  "tag_name": "v26.12.8",
+  "published_at": "2026-12-07T21:37:22Z",
+  "body": "- Ventana: si cierras GameHub minimizado estando maximizado, vuelve a abrirse maximizado; ya no asoma en la pantalla de al lado y, al quitar el maximizado, vuelve a tu tamaño."
+ },
+ {
   "name": "Arlequin GameHub 26.12.7",
   "tag_name": "v26.12.7",
   "published_at": "2026-12-07T18:51:54Z",
