@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta8",
+  "version": "26.12.0-beta.8",
+  "base_windows": "26.12.6",
+  "published_at": "2026-12-07T07:39:31Z",
+  "body": "- Búsqueda: Ctrl+K (o Y en el mando) busca juegos, colecciones, apartados y ajustes.\n- Colecciones: crea tus propias colecciones de juegos, en la barra lateral y en Play Hub.\n- Mi resumen: nuevo «Tu año en GameHub», con tarjetas y una imagen para compartir.\n- AimHub: nueva prueba «Encuentra tu sensibilidad», con 5 rondas a ciegas.\n- Mandos: toda la interfaz se maneja con el mando, puedes configurar el tuyo y los genéricos leen su cruceta.\n- Play Hub: los avisos también se manejan con el mando.\n- ShopHub: aviso cuando baja el precio de un juego deseado.\n- Tu PC: ya salen el teclado, el ratón, los mandos y los cascos sin cable, y el panel del monitor según otros usuarios.\n- BenchHub: eliges la gráfica si tienes dos dedicadas.\n- Caja de la suerte: los grupos se adaptan al tamaño de tu biblioteca.\n- EmuHub: partidas de Azahar y Ryujinx, y juegos .gcz y .pbp.\n- ReplayHub: pistas de sonido aparte para los programas que elijas.\n- Estadísticas: «Juegos» muestra los últimos 12 meses.\n- TVHub: una TV echada ya no vuelve a salir en «Quién mira».\n- Avisos: con «No molestar» activado, los avisos salen dentro de GameHub.\n- Privacidad: las horas jugadas (sin decir a qué juegos) se envían siempre.\n- Opciones: al cerrar con la X, GameHub espera a que acaben las copias de partidas."
+ },
+ {
   "visible": "26.12.0.beta7",
   "version": "26.12.0-beta.7",
   "base_windows": "26.12.3.beta1",
