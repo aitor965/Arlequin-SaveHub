@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.7",
+  "tag_name": "v26.12.7",
+  "published_at": "2026-12-07T18:51:54Z",
+  "body": "- LootHub: regalos de IndieGala y Stove, apartado «Regalos de claves» al final (se agotan; se puede apagar) y los juegos sin fecha de fin, aparte (también se pueden ocultar).\n- RemoteHub: arreglados los gatillos de mandos como el Xbox Elite 2 al jugar con el móvil (en la app, pulsa «Actualizar»)."
+ },
+ {
   "name": "Arlequin GameHub 26.12.6",
   "tag_name": "v26.12.6",
   "published_at": "2026-12-07T04:45:12Z",
