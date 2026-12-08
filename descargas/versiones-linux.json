@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta10",
+  "version": "26.12.0-beta.10",
+  "base_windows": "26.12.8",
+  "published_at": "2026-12-08T17:12:41Z",
+  "body": "- RemoteHub: nuevo en Linux, controla el PC desde el móvil (vídeo, volumen, ratón, teclado y mando). App 1.13 con los gatillos del mando Elite 2 arreglados.\n- Biblioteca: los juegos instalados con la app de Epic para Linux salen y se abren con ella, con «Instalar» y el progreso de la descarga.\n- SaveHub: encuentra las partidas de los juegos de la app de Epic para Linux.\n- LootHub: IndieGala y Stove, apartado «Regalos de claves» y los juegos sin fecha de fin aparte.\n- HUD y mirilla: batería de ratones y cascos por USB de varias marcas.\n- Ajustes gráficos: ya se pueden cambiar los de los juegos de Unity.\n- Play Hub: la cruceta de los mandos genéricos ya funciona.\n- Tu PC: aviso cuando hay un driver de gráfica nuevo."
+ },
+ {
   "visible": "26.12.0.beta9",
   "version": "26.12.0-beta.9",
   "base_windows": "26.12.6",
