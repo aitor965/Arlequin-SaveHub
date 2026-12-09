@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.8.beta3",
+  "tag_name": "v26.12.9-beta.3",
+  "published_at": "2026-12-09T02:46:26Z",
+  "body": "- Estadísticas: «Tu año» enseña arriba el total jugado y la partida más larga, en Horas los 4 juegos más jugados y las horas por sistema.\n- Estadísticas: «Tu año» junta Windows y Linux a través de tu nube y puedes poner tu apodo en la imagen.\n- Estadísticas: ya no sale la partida falsa que dejaba un desinstalador y la imagen cuadrada tiene menos huecos."
+ },
+ {
   "name": "Arlequin GameHub 26.12.8.beta2",
   "tag_name": "v26.12.9-beta.2",
   "published_at": "2026-12-09T01:55:04Z",
