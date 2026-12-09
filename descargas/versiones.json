@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.8.beta1",
+  "tag_name": "v26.12.9-beta.1",
+  "published_at": "2026-12-09T01:10:29Z",
+  "body": "- Estadísticas: en «Tu año» eliges qué sale en la imagen (cuadrada o 16:9) y hay puestos en los Hall of Fame, partida más larga, FPS, comparación con el año anterior, juegos con más clips, descubrimiento del año y años anteriores.\n- Estadísticas: «Tu año» también cuenta los juegos ocultos si tienen horas para ello.\n- Biblioteca: lo que añades a mano ya no lo esconde la lista de la comunidad.\n- Tu PC: el «teclado» de los mandos de Xbox ya no sale como «Microsoft Keyboard».\n- Opciones: reordenadas; Aspecto, Menú lateral, Mando y Play Hub tienen página propia, la nube se conecta también desde Nube y el interruptor de Epic Games ya se ve."
+ },
+ {
   "name": "Arlequin GameHub 26.12.8",
   "tag_name": "v26.12.8",
   "published_at": "2026-12-07T21:37:22Z",
