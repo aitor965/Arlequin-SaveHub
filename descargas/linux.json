@@ -1,9 +1,9 @@
 {
-  "version": "26.12.0-beta.10",
-  "visible": "26.12.0.beta10",
-  "base_windows": "26.12.8",
-  "nombre": "Arlequin-GameHub_26.12.0.beta10_amd64.AppImage",
-  "url": "https://github.com/aitor965/Arlequin-GameHub-Releases/releases/download/linux-v26.12.0-beta.10/Arlequin-GameHub_26.12.0.beta10_amd64.AppImage",
-  "size": 190147064,
-  "sha256": "b72661e7670ae81c6fc38d67e92314a5bde5555889ba6743fbfed21c72f75b6b"
+  "version": "26.12.0-beta.11",
+  "visible": "26.12.0.beta11",
+  "base_windows": "26.12.8.beta3",
+  "nombre": "Arlequin-GameHub_26.12.0.beta11_amd64.AppImage",
+  "url": "https://github.com/aitor965/Arlequin-GameHub-Releases/releases/download/linux-v26.12.0-beta.11/Arlequin-GameHub_26.12.0.beta11_amd64.AppImage",
+  "size": 190200312,
+  "sha256": "1e8d5bca1800333fafda7d4e0702543780da474e09acd000b45960bff58dc830"
 }

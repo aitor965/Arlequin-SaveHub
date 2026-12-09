@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta11",
+  "version": "26.12.0-beta.11",
+  "base_windows": "26.12.8.beta3",
+  "published_at": "2026-12-09T03:08:17Z",
+  "body": "- Tu año: elige qué sale en la imagen (cuadrada o apaisada) y mira tus puestos en los Hall of Fame, la partida más larga, los FPS y años anteriores; con arranque doble, junta Windows y Linux.\n- Biblioteca: lo que añades a mano ya no lo esconde la lista de la comunidad.\n- Tu PC: el «teclado» que traen los mandos ya no cuenta como teclado.\n- Opciones: reordenadas, con páginas propias para Aspecto, Menú lateral, Mando y Play Hub; la nube se conecta también desde Opciones → Nube."
+ },
+ {
   "visible": "26.12.0.beta10",
   "version": "26.12.0-beta.10",
   "base_windows": "26.12.8",
