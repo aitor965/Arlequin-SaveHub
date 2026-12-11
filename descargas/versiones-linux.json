@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta15",
+  "version": "26.12.0-beta.15",
+  "base_windows": "26.12.8.beta4",
+  "published_at": "2026-12-11T12:24:00Z",
+  "body": "- Tu año: «Más FPS» sale ahora de tu mejor partida (de 5 minutos o más), no de la media de todas."
+ },
+ {
   "visible": "26.12.0.beta14",
   "version": "26.12.0-beta.14",
   "base_windows": "26.12.8.beta4",
