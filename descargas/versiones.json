@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.8.beta5",
+  "tag_name": "v26.12.9-beta.5",
+  "published_at": "2026-12-11T15:50:56Z",
+  "body": "- Biblioteca: la ficha del juego enseña las horas de Windows y de Linux por separado; los extras de Steam (contenido adicional, libros de arte, bandas sonoras) y los de Death Stranding en el launcher nuevo de Epic ya no salen como juegos.\n- Estadísticas: los empatados llevan el mismo número, también en Mi resumen.\n- Tu año: «Más FPS» sale ahora de tu mejor partida (5 minutos o más), no de la media.\n- General: al apagar o cerrar sesión en Windows con GameHub abierto, ya no se apunta un fallo ni se abre POTATO MODE."
+ },
+ {
   "name": "Arlequin GameHub 26.12.8.beta4",
   "tag_name": "v26.12.9-beta.4",
   "published_at": "2026-12-11T08:17:10Z",
