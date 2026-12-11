@@ -89,6 +89,14 @@
     if (!m) return null
     return m[1] === '#ed1c24' && c.indexOf('Procesador') === 0 ? '#ff8a00' : m[1]
   }
+  // Procesadores y gráficas: la marca delante, en su color (11-12-2026, el dueño). Devuelve HTML ya escapado.
+  var NOMBRE_MARCA = { '#ed1c24': 'AMD', '#ff8a00': 'AMD', '#0071c5': 'Intel', '#76b900': 'NVIDIA' }
+  function nombreHtml(c, v) {
+    // En los vatios la marca va delante de la gráfica, no de los vatios.
+    if (c === 'Vatios de gráficas NVIDIA de portátil') return esc(soloModelo(c, v)).replace('· ', '· <b style="color:#76b900">NVIDIA</b> ')
+    var color = (c === 'Procesador (modelo)' || c === 'Gráfica (modelo)') && colorMarca(c, v)
+    return (color ? '<b style="color:' + color + '">' + NOMBRE_MARCA[color] + '</b> ' : '') + esc(soloModelo(c, v))
+  }
   var pulgadas = function (p) { return Math.round(p * 10) / 10 + '"' }
   // Solo el modelo (la marca ya la dice el color), como GameHub; el nombre completo, al pasar el ratón.
   function soloModelo(c, v) {
@@ -463,7 +471,7 @@
       var max = maxDe(filas)
       var total = filas.reduce(function (a, f) { return a + f.equipos }, 0)
       function fila(c, f, mx, sangria, extra) {
-        return '<div class="est-fila' + (sangria ? sangria > 1 ? ' sangria dos' : ' sangria' : '') + '"><span class="est-valor" title="' + esc(f.valor) + '">' + esc(soloModelo(c, f.valor)) + '</span>' +
+        return '<div class="est-fila' + (sangria ? sangria > 1 ? ' sangria dos' : ' sangria' : '') + '"><span class="est-valor" title="' + esc(f.valor) + '">' + nombreHtml(c, f.valor) + '</span>' +
           barra(f.porcentaje, colorMarca(c, f.valor) || s.color, mx, f.valor) + cifra(f) + (extra || (modelos ? '<span class="est-modelos"></span>' : '')) +
           (filtrable && !sangria && c === detalle && f.valor !== 'Otros' ? '<button type="button" class="est-embudo" data-filtrar="' + esc(f.valor) + '" title="' + esc(t('Filtrar por esto')) + '" aria-label="' + esc(t('Filtrar por esto')) + '">' + EMBUDO + '</button>' : filtrable ? '<span class="est-embudo"></span>' : '') + '</div>'
       }
@@ -537,7 +545,7 @@
     var num = puestos(todas, function (f) { return sinValor(f.valor) ? f.valor : f.equipos })
     return '<div class="cristal est-tarjeta" data-abrir="' + esc(c) + '" title="' + esc(t('Ver el detalle')) + '"><p class="est-tarjeta-titulo">' + esc(nombreCategoria(c)) + '</p>' +
       todas.slice(0, VISIBLES).map(function (f, k) {
-        return '<div class="est-fila"><span class="est-puesto">' + num[k] + '</span><span class="est-valor" title="' + esc(f.valor) + '">' + esc(soloModelo(c, f.valor)) + '</span>' +
+        return '<div class="est-fila"><span class="est-puesto">' + num[k] + '</span><span class="est-valor" title="' + esc(f.valor) + '">' + nombreHtml(c, f.valor) + '</span>' +
           barra(f.porcentaje, colorMarca(c, f.valor) || color, max, f.valor) + cifra(f) + '</div>'
       }).join('') +
       (todas.length > VISIBLES ? '<span class="est-ver" style="color:' + color + '">' + esc(t('Ver todos ({n})', { n: todas.length })) + '</span>' : '') +
@@ -551,8 +559,8 @@
     var empatados = filas.filter(function (f) { return f !== top && !sinValor(f.valor) && f.equipos === top.equipos }).length
     return '<button type="button" class="est-linea" data-abrir="' + esc(c) + '" title="' + esc(t('Ver el detalle')) + '">' +
       '<span class="est-linea-cat">' + esc(nombreCategoria(c)) + '</span>' +
-      '<span class="est-linea-valor" title="' + esc(top.valor) + '">' + (otro ? '<small>' + esc(t('Cantidad')) + '</small> ' : '') + esc(soloModelo(c, top.valor)) +
-      (otro ? ' <small class="est-junto">' + esc(t('Tamaño')) + '</small> ' + esc(soloModelo(JUNTO[c], otro.valor)) + ' <small>' + esc(otro.porcentaje) + '%</small>' : '') + '</span>' +
+      '<span class="est-linea-valor" title="' + esc(top.valor) + '">' + (otro ? '<small>' + esc(t('Cantidad')) + '</small> ' : '') + nombreHtml(c, top.valor) +
+      (otro ? ' <small class="est-junto">' + esc(t('Tamaño')) + '</small> ' + nombreHtml(JUNTO[c], otro.valor) + ' <small>' + esc(otro.porcentaje) + '%</small>' : '') + '</span>' +
       '<span class="est-linea-barra">' + barra(top.porcentaje, colorMarca(c, top.valor) || color) + cifra(top) + '</span>' +
       (empatados ? '<span class="est-linea-nota">' + esc(tp('Empatado con 1 más', 'Empatado con {n} más', empatados)) + '</span>' : '') + '</button>'
   }
@@ -563,7 +571,7 @@
     var nf = new Intl.NumberFormat(lang)
     var num = puestos(filas, function (f) { return f.normal })
     return '<div class="cristal est-tarjeta fija"><p class="est-tarjeta-titulo">' + esc(t(titulo)) + '</p>' + filas.map(function (f, k) {
-      return '<div class="est-fila"><span class="est-puesto">' + num[k] + '</span><span class="est-valor" title="' + esc(f.modelo) + '">' + esc(soloModelo(tipo, f.modelo)) + '</span>' +
+      return '<div class="est-fila"><span class="est-puesto">' + num[k] + '</span><span class="est-valor" title="' + esc(f.modelo) + '">' + nombreHtml(tipo, f.modelo) + '</span>' +
         '<span class="est-barra"><span style="width:' + Math.max(3, f.normal / max * 100) + '%;background:' + color + '"></span>' +
         (f.mejor > f.normal ? '<i style="left:calc(' + (f.mejor / max * 100) + '% - 2px)" title="' + esc(t('El mejor')) + '"></i>' : '') + '</span>' +
         '<span class="est-cifra" title="' + esc(t('Lo normal · el mejor · PC')) + '"><b>' + nf.format(f.normal) + ' ' + esc(unidad || t('puntos')) + '</b> · ' + nf.format(f.mejor) + (f.info != null ? ' · ' + nf.format(f.info) + ' ns' : '') + ' · ' +

@@ -466,6 +466,9 @@ span.est-modelos, span.est-embudo { visibility: hidden; }
   .est-detalle { width: 100%; min-width: 0; }
   .est-detalle .est-fila .est-barra { display: none; }
   .est-detalle .est-valor { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+  /* Tarjetas de procesadores y gráficas (llevan la marca delante): sin barra, para que quepa el nombre. */
+  .est-tarjeta:has(.est-valor b) .est-barra { display: none; }
+  .est-tarjeta:has(.est-valor b) .est-valor { width: auto; flex: 1; min-width: 0; white-space: normal; overflow-wrap: anywhere; }
 }
 @media (max-width: 640px) {
   .est-linea { grid-template-columns: minmax(0, 1fr) auto; }
