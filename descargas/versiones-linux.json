@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta13",
+  "version": "26.12.0-beta.13",
+  "base_windows": "26.12.8.beta4",
+  "published_at": "2026-12-11T09:20:38Z",
+  "body": "- Biblioteca: con la app de Epic para Linux salen también tus juegos sin instalar, con portada y horas; puedes poner portada y fondo propios a los juegos sin imagen, y ya no pregunta «¿Es un juego?» por uno que ya tienes.\n- Poca memoria: modo ahorro en PCs justos de RAM, y las carátulas gastan menos.\n- Nube: lo jugado en Windows y Linux se suma, hay más interruptores de lo que se sincroniza y avisa si cambias opciones en otro equipo.\n- Estadísticas: horas jugadas sin inflar, «Tu año» con tu apodo y las horas por sistema, y el gráfico de temperaturas se ve bien en pantallas anchas.\n- ReplayHub: en Fedora sin H.264 ni HEVC explica por qué faltan y cómo recuperarlos.\n- SocialHub: los directos de tus juegos salen aunque falle la lista de los más vistos.\n- LootHub: reconoce como tuyo el juego de Epic regalado como «Deluxe Edition».\n- Arreglos: más de una docena de fallos pequeños en la ficha del juego, SaveHub, AimHub, el Tour y las portadas."
+ },
+ {
   "visible": "26.12.0.beta11",
   "version": "26.12.0-beta.11",
   "base_windows": "26.12.8.beta3",

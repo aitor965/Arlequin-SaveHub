@@ -13,7 +13,7 @@
   var DIRECTA = ['26.12.8.beta4', '2026-12-11', 19183229]
   // La versión de Linux del botón «Linux (beta)» (versión, día, bytes de la AppImage, que está en una release de GitHub):
   // la cambia publicar_linux_web.py de GameHub. null = aún no hay AppImage: el botón no sale.
-  var LINUX = ['26.12.0.beta11', '2026-12-09', 190200312]
+  var LINUX = ['26.12.0.beta13', '2026-12-11', 190392824]
   // [código, carpeta, abreviatura, nombre en su idioma, color del botón]
   var IDIOMAS = [
     ['es', '', 'ES', 'Español', 'linear-gradient(135deg, #ff3b3b, #ffd23f 140%)'],
