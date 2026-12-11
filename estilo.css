@@ -461,6 +461,12 @@ html[dir="rtl"] .est-detalle .est-fila.sangria.dos { padding-right: 54px; }
 .est-embudo { min-width: 1.2em; }
 span.est-modelos, span.est-embudo { visibility: hidden; }
 .est-embudo:hover { color: #fff; }
+/* Móvil: al abrir algo, sin barra, para que el nombre se lea entero (11-12-2026, el dueño: salía solo la primera letra). */
+@media (max-width: 640px) {
+  .est-detalle { width: 100%; min-width: 0; }
+  .est-detalle .est-fila .est-barra { display: none; }
+  .est-detalle .est-valor { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+}
 @media (max-width: 640px) {
   .est-linea { grid-template-columns: minmax(0, 1fr) auto; }
   .est-linea-cat { grid-column: 1 / -1; }

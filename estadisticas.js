@@ -307,6 +307,8 @@
 
   // ---- Pintar ----
   // «Sin marca conocida» no lleva barra ni cuenta para la más larga: así se ven las de las marcas.
+  // El embudo va dibujado: el símbolo de texto «⏷» no existe en muchos móviles (salía un cuadrado).
+  var EMBUDO = '<svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="M3 4h18l-7 8.5V20l-4-2v-5.5z"/></svg>'
   var SIN_BARRA = 'Sin marca conocida'
   function maxDe(filas, campo) { return Math.max.apply(null, filas.filter(function (f) { return f.valor !== SIN_BARRA }).map(function (f) { return f[campo || 'porcentaje'] }).concat([0])) }
   function barra(pct, color, max, valor) {
@@ -463,7 +465,7 @@
       function fila(c, f, mx, sangria, extra) {
         return '<div class="est-fila' + (sangria ? sangria > 1 ? ' sangria dos' : ' sangria' : '') + '"><span class="est-valor" title="' + esc(f.valor) + '">' + esc(soloModelo(c, f.valor)) + '</span>' +
           barra(f.porcentaje, colorMarca(c, f.valor) || s.color, mx, f.valor) + cifra(f) + (extra || (modelos ? '<span class="est-modelos"></span>' : '')) +
-          (filtrable && !sangria && c === detalle && f.valor !== 'Otros' ? '<button type="button" class="est-embudo" data-filtrar="' + esc(f.valor) + '" title="' + esc(t('Filtrar por esto')) + '">⏷</button>' : filtrable ? '<span class="est-embudo"></span>' : '') + '</div>'
+          (filtrable && !sangria && c === detalle && f.valor !== 'Otros' ? '<button type="button" class="est-embudo" data-filtrar="' + esc(f.valor) + '" title="' + esc(t('Filtrar por esto')) + '" aria-label="' + esc(t('Filtrar por esto')) + '">' + EMBUDO + '</button>' : filtrable ? '<span class="est-embudo"></span>' : '') + '</div>'
       }
       // Sistema operativo: cada fila lleva sus versiones (Linux: distros y, dentro de cada una, sus versiones).
       function filaSO(n, ruta, nivel) {
