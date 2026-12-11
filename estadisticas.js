@@ -522,12 +522,20 @@
   window.addEventListener('popstate', function () { if (detalle) quitarCapa() })
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && detalle) cerrar() })
 
+  // El número de cada fila: lo empatado lleva el mismo y no se salta ninguno (1, 2, 2, 3), como en GameHub.
+  function puestos(filas, valor) {
+    var n = []
+    filas.forEach(function (f, i) { n.push(i ? n[i - 1] + (valor(f) === valor(filas[i - 1]) ? 0 : 1) : 1) })
+    return n
+  }
   // Una tarjeta: las 5 primeras con su barra y «Ver todos».
   function categoria(c, todas, color) {
     var max = maxDe(todas)
+    // «Otros» y «Sin marca conocida» no empatan con nadie.
+    var num = puestos(todas, function (f) { return sinValor(f.valor) ? f.valor : f.equipos })
     return '<div class="cristal est-tarjeta" data-abrir="' + esc(c) + '" title="' + esc(t('Ver el detalle')) + '"><p class="est-tarjeta-titulo">' + esc(nombreCategoria(c)) + '</p>' +
       todas.slice(0, VISIBLES).map(function (f, k) {
-        return '<div class="est-fila"><span class="est-puesto">' + (k + 1) + '</span><span class="est-valor" title="' + esc(f.valor) + '">' + esc(soloModelo(c, f.valor)) + '</span>' +
+        return '<div class="est-fila"><span class="est-puesto">' + num[k] + '</span><span class="est-valor" title="' + esc(f.valor) + '">' + esc(soloModelo(c, f.valor)) + '</span>' +
           barra(f.porcentaje, colorMarca(c, f.valor) || color, max, f.valor) + cifra(f) + '</div>'
       }).join('') +
       (todas.length > VISIBLES ? '<span class="est-ver" style="color:' + color + '">' + esc(t('Ver todos ({n})', { n: todas.length })) + '</span>' : '') +
@@ -551,8 +559,9 @@
     if (!filas || !filas.length) return ''
     var max = Math.max.apply(null, filas.map(function (f) { return f.mejor }))
     var nf = new Intl.NumberFormat(lang)
+    var num = puestos(filas, function (f) { return f.normal })
     return '<div class="cristal est-tarjeta fija"><p class="est-tarjeta-titulo">' + esc(t(titulo)) + '</p>' + filas.map(function (f, k) {
-      return '<div class="est-fila"><span class="est-puesto">' + (k + 1) + '</span><span class="est-valor" title="' + esc(f.modelo) + '">' + esc(soloModelo(tipo, f.modelo)) + '</span>' +
+      return '<div class="est-fila"><span class="est-puesto">' + num[k] + '</span><span class="est-valor" title="' + esc(f.modelo) + '">' + esc(soloModelo(tipo, f.modelo)) + '</span>' +
         '<span class="est-barra"><span style="width:' + Math.max(3, f.normal / max * 100) + '%;background:' + color + '"></span>' +
         (f.mejor > f.normal ? '<i style="left:calc(' + (f.mejor / max * 100) + '% - 2px)" title="' + esc(t('El mejor')) + '"></i>' : '') + '</span>' +
         '<span class="est-cifra" title="' + esc(t('Lo normal · el mejor · PC')) + '"><b>' + nf.format(f.normal) + ' ' + esc(unidad || t('puntos')) + '</b> · ' + nf.format(f.mejor) + (f.info != null ? ' · ' + nf.format(f.info) + ' ns' : '') + ' · ' +
