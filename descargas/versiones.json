@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.8.beta4",
+  "tag_name": "v26.12.9-beta.4",
+  "published_at": "2026-12-11T08:17:10Z",
+  "body": "- Biblioteca: compatible con el launcher nuevo de Epic (juegos, horas, descargas y partidas), portada y fondo propios en los juegos sin imagen, y ya no pregunta «¿Es un juego?» por uno que ya tienes.\n- Poca memoria: modo ahorro en PCs justos, sin ventana negra ni cierres por falta de RAM, y las carátulas gastan menos.\n- Nube: lo jugado en Windows y Linux se suma, tienes más interruptores de lo que se sincroniza y avisa si cambias opciones en otro equipo.\n- Estadísticas: horas jugadas sin inflar, novedades en Tu año y el gráfico de temperaturas se ve bien en pantallas anchas.\n- SocialHub: los directos de tus juegos salen aunque falle la lista de los más vistos.\n- LootHub: reconoce como tuyo el juego de Epic regalado como «Deluxe Edition».\n- Arreglos: más de una docena de fallos pequeños en la ficha del juego, SaveHub, AimHub, el Tour y las portadas."
+ },
+ {
   "name": "Arlequin GameHub 26.12.8.beta3",
   "tag_name": "v26.12.9-beta.3",
   "published_at": "2026-12-09T02:46:26Z",
