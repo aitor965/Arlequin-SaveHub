@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta14",
+  "version": "26.12.0-beta.14",
+  "base_windows": "26.12.8.beta4",
+  "published_at": "2026-12-11T12:05:54Z",
+  "body": "- Biblioteca: ya no salen DLC ni extras de Epic entre los juegos sin instalar.\n- Mi resumen: la app de Epic ya no sale como si fuera un juego, y los juegos empatados llevan el mismo número.\n- Estadísticas: lo que está empatado lleva el mismo número.\n- Opciones: el apartado Avisos ya no sale vacío.\n- FPS: en Counter-Strike 2, los ratos en el menú ya no cuentan."
+ },
+ {
   "visible": "26.12.0.beta13",
   "version": "26.12.0-beta.13",
   "base_windows": "26.12.8.beta4",
