@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.9",
+  "tag_name": "v26.12.9",
+  "published_at": "2026-12-12T21:07:49Z",
+  "body": "- 🌐 Idioma nuevo: tailandés (ไทย).\n- Biblioteca: compatible con el launcher nuevo de Epic, horas de Windows y Linux por separado, portada y fondo propios, y sin extras que salían como juegos.\n- Estadísticas: «Tu año» con muchas novedades y sumando Windows y Linux; horas sin inflar y empates con el mismo número.\n- AimHub: sala reordenada junto al botón Empezar y copiar tu propia configuración.\n- ReplayHub: ajustes de grabación y de clips juntos, en dos columnas.\n- FPS: puedes borrar el informe de una partida y la prioridad alta avisa antes.\n- Nube: lo jugado en Windows y Linux se suma, más interruptores y aviso si cambias opciones en otro equipo.\n- LootHub: avisa de que la app de la tienda debe estar abierta y reconoce el regalo «Deluxe Edition» de Epic.\n- ShopHub: las ediciones especiales ya muestran requisitos e idiomas.\n- DiskHub: nombre propio para cada disco.\n- SocialHub: los directos de tus juegos salen aunque falle la lista de los más vistos.\n- Poca memoria: modo ahorro en PCs justos, sin ventana negra y con carátulas que gastan menos.\n- Opciones: Aspecto, Menú lateral, Mando y Play Hub tienen página propia.\n- Privacidad: las horas jugadas que se envían dicen a qué juego y con qué .exe.\n- General: arreglos en fichas, SaveHub, el Tour y las portadas; apagar Windows ya no se apunta como fallo."
+ },
+ {
   "name": "Arlequin GameHub 26.12.8.beta6",
   "tag_name": "v26.12.9-beta.6",
   "published_at": "2026-12-12T00:42:55Z",
