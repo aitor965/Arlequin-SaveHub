@@ -399,8 +399,11 @@
       conDatos(DIRECTA[0], DIRECTA[1], DIRECTA[2])
     }
   }
-  // Las capturas se amplían al pulsarlas (y se cierran con otro clic o Esc).
+  // Las capturas se amplían al pulsarlas (y se cierran con otro clic, Esc o «atrás»).
   function zoom() {
+    var cierra = null // quita la captura ampliada, si la hay
+    // En el móvil, «atrás» cierra la imagen en vez de irse a la página anterior: al abrirla se apunta un paso en el historial.
+    window.addEventListener('popstate', function () { if (cierra) cierra() })
     document.querySelectorAll('.captura img').forEach(function (img) {
       // También con teclado: la captura se puede enfocar y se abre con Intro o Espacio.
       img.tabIndex = 0
@@ -409,16 +412,25 @@
         if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); img.click() }
       })
       img.addEventListener('click', function () {
+        if (cierra) return
         var capa = document.createElement('div')
         capa.className = 'zoom'
         capa.innerHTML = '<img alt="">'
         capa.firstChild.src = img.currentSrc || img.src
         capa.firstChild.alt = img.alt
-        function cerrar() { capa.remove(); document.removeEventListener('keydown', tecla); img.focus() }
-        function tecla(e) { if (e.key === 'Escape') cerrar() }
-        capa.addEventListener('click', cerrar)
+        cierra = function () { cierra = null; capa.remove(); document.removeEventListener('keydown', tecla); img.focus({ preventScroll: true }) }
+        function salir() {
+          if (!cierra) return
+          cierra()
+          if (history.state && history.state.zoomWeb) history.back()
+        }
+        function tecla(e) { if (e.key === 'Escape') salir() }
+        capa.addEventListener('click', salir)
         document.addEventListener('keydown', tecla)
         document.body.appendChild(capa)
+        // Con el menú ☰ abierto, su paso del historial pasa a ser el de la imagen.
+        if (history.state && history.state.menuWeb) history.replaceState({ zoomWeb: 1 }, '')
+        else if (!(history.state && history.state.zoomWeb)) history.pushState({ zoomWeb: 1 }, '')
       })
     })
   }
