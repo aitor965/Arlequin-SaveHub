@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta18",
+  "version": "26.12.0-beta.18",
+  "base_windows": "26.12.8.beta6",
+  "published_at": "2026-12-12T07:01:29Z",
+  "body": "- FPS: papelera nueva para borrar el informe de una partida; el borrado llega también a tus otros equipos por la nube.\n- Opciones del juego: al elegir prioridad «Alta» o «Por encima de lo normal» sale ahora un aviso que hay que aceptar, y en Linux ya se pueden elegir las dos.\n- Biblioteca: en Linux, la ficha de un juego de Steam o de Heroic enseña su Proton y lo cambia, y la cabecera «Continuar jugando» ya no deja un cuadrado claro al pasar por «Más jugados».\n- DiskHub: puedes poner nombre propio a cada disco (solo vive en GameHub y no toca el disco).\n- AimHub: tu apodo del Hall of Fame sale en la sala, debajo de la línea de Esc para pausar; «Copiar su configuración» sale también en tu propia fila y el Hall lleva un punto entre el juego y la sensibilidad.\n- LootHub: un aviso dice que el launcher (Steam, Epic, GOG o Ubisoft) tiene que estar abierto para detectar lo obtenido."
+ },
+ {
   "visible": "26.12.0.beta17",
   "version": "26.12.0-beta.17",
   "base_windows": "26.12.8.beta6",
