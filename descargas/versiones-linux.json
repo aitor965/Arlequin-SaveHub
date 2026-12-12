@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta19",
+  "version": "26.12.0-beta.19",
+  "base_windows": "26.12.8.beta6",
+  "published_at": "2026-12-12T14:23:57Z",
+  "body": "- Biblioteca: en Linux, al pasar el ratón por una portada ya no sale un cuadrado negro en la portada de al lado."
+ },
+ {
   "visible": "26.12.0.beta18",
   "version": "26.12.0-beta.18",
   "base_windows": "26.12.8.beta6",
