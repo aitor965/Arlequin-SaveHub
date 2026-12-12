@@ -1,11 +1,11 @@
 {
-  "file": "BD-26.12.399.db",
-  "firma": "untrusted comment: signature from rsign secret key\nRUSMQiJ48X8PnSae1hzyrUw4zbh5RfieJ3VbIfec8kY94UCEre3ApdsjdCCs2EufPZRuPZRctzHWxykM42t9Oba9dZ2VC4TmXQ8=\ntrusted comment: arlequin-bd\nRP81SYnVBcQXeMHu8kjpYlgQkKu2DFpuDlylL5j40uLHTbIacPcRLTYUiQHZqiuajT9Ili/dzFIMzKeSce+6DQ==\n",
-  "nombre": "BD-26.12.399",
-  "published_at": "2026-12-12T18:19:54Z",
+  "file": "BD-26.12.400.db",
+  "firma": "untrusted comment: signature from rsign secret key\nRUSMQiJ48X8Pnc6/CFUyhm68bJF5Q7BJV/Pkckh9GK7y6wr3wWXra0xTBBO0dm05fMA6+nwqLwZcWuWMko1mM0ZljCt6iGXZkgE=\ntrusted comment: arlequin-bd\nuQvC0nyalURXAQnivW5iJ3gRCLqQeYOA7v5ajEmafJpcgn1wSvMSc8AAMyYDmRcCJB8qMTROiabp6DeuUHQJAQ==\n",
+  "nombre": "BD-26.12.400",
+  "published_at": "2026-12-12T18:30:00Z",
   "schema_version": 1,
-  "sha256": "03595581e7ecc8db9747710405e0a287e3549176abe20744e632d362e34a4ea3",
+  "sha256": "3cc4baf8efa30afa396478c428100ba7c96b6b38f4f8f8ffe7fb7a8c1abd62b2",
   "size": 3624960,
-  "url": "https://raw.githubusercontent.com/aitor965/Arlequin-SaveHub/main/bd/BD-26.12.399.db",
-  "version": 953
+  "url": "https://raw.githubusercontent.com/aitor965/Arlequin-SaveHub/main/bd/BD-26.12.400.db",
+  "version": 954
 }
