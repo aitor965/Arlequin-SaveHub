@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta21",
+  "version": "26.12.0-beta.21",
+  "base_windows": "26.12.8.beta6",
+  "published_at": "2026-12-12T19:28:14Z",
+  "body": "- 🌐 Idioma nuevo: tailandés (ไทย).\n- Biblioteca: en la ficha, el desplegable de Proton va siempre en su fila, debajo de Jugar.\n- Pide tu idioma: la ventana enseña arriba los idiomas que GameHub ya tiene y con un clic se usan."
+ },
+ {
   "visible": "26.12.0.beta20",
   "version": "26.12.0-beta.20",
   "base_windows": "26.12.8.beta6",
