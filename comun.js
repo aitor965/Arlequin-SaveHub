@@ -32,6 +32,7 @@
     ['ko', 'ko/', '한국어', '한국어', 'linear-gradient(135deg, #3d9bff, #b06bff 140%)'],
     ['uk', 'uk/', 'UK', 'Українська', 'linear-gradient(135deg, #3d9bff, #ffd23f 140%)'],
     ['hi', 'hi/', 'हि', 'हिन्दी', 'linear-gradient(135deg, #ff9000, #2ee6a0 140%)'],
+    ['th', 'th/', 'ไท', 'ไทย', 'linear-gradient(135deg, #ff4d5e, #3d9bff 140%)'],
   ]
   // Bandera de cada idioma, dibujada aquí (en Windows los emojis de banderas salen como letras).
   var BANDERAS = {
@@ -51,6 +52,7 @@
     'ko': "<rect width='30' height='20' fill='#fff'/><path d='M10.5,10A4.5,4.5 0 0 1 19.5,10Z' fill='#cd2e3a'/><path d='M10.5,10A4.5,4.5 0 0 0 19.5,10Z' fill='#0047a0'/><g stroke='#000' stroke-width='1' fill='none'><path d='M3.5,3.2L6.5,2M4.2,5L7.2,3.8M5,6.7L8,5.5'/><path d='M22.8,14.5L25.8,13.3M23.6,16.3L26.6,15.1M21.9,12.8L24.9,11.6'/><path d='M22.5,3.5L25.5,4.7M21.8,5.3L24.8,6.5M21,7L24,8.2'/><path d='M4.5,13.3L7.5,14.5M3.7,15.1L6.7,16.3M5.3,11.6L8.3,12.8'/></g>",
     'uk': "<rect width='30' height='10' fill='#0057b7'/><rect y='10' width='30' height='10' fill='#ffd700'/>",
     'hi': "<rect width='30' height='6.7' fill='#ff9933'/><rect y='6.7' width='30' height='6.7' fill='#fff'/><rect y='13.3' width='30' height='6.7' fill='#138808'/><circle cx='15' cy='10' r='3' fill='none' stroke='#000080' stroke-width='.6'/><path d='M15,7V13M12,10H18M12.9,7.9 17.1,12.1M17.1,7.9 12.9,12.1M13.85,7.2 16.15,12.8M16.15,7.2 13.85,12.8M12.2,8.85 17.8,11.15M17.8,8.85 12.2,11.15' stroke='#000080' stroke-width='.25'/>",
+    'th': "<rect width='30' height='20' fill='#a51931'/><rect y='3.33' width='30' height='13.34' fill='#f4f5f8'/><rect y='6.67' width='30' height='6.66' fill='#2d2a4a'/>",
   }
   function bandera(codigo) {
     return '<svg class="bandera" viewBox="0 0 30 20" aria-hidden="true">' + BANDERAS[codigo] + '</svg>'
@@ -104,6 +106,9 @@
     hi: { soloDirecta: "सिर्फ़ सीधे डाउनलोड में", general: 'सामान्य', hubs: 'Hubs', estadisticas: 'आँकड़े', inicio: 'होम', funciones: 'फ़ीचर', hud: 'HUD और क्रॉसहेयर', comunidad: 'कम्युनिटी', pro: 'Free और Pro', novedades: 'नया क्या है',
       soporte: 'सहायता', descargar: '⬇ डाउनलोड', menu: 'मेनू', paginas: 'पेज', logoInicio: 'Arlequin GameHub: होम',
       privacidad: 'गोपनीयता नीति', condiciones: 'सेवा की शर्तें', contacto: 'संपर्क', idioma: 'भाषा', version: 'वर्शन' },
+    th: { soloDirecta: 'เฉพาะดาวน์โหลดตรง', general: 'ทั่วไป', hubs: 'Hubs', estadisticas: 'สถิติ', inicio: 'หน้าแรก', funciones: 'ฟีเจอร์', hud: 'HUD และ crosshair', comunidad: 'ชุมชน', pro: 'Free และ Pro', novedades: 'มีอะไรใหม่',
+      soporte: 'ช่วยเหลือ', descargar: '⬇ ดาวน์โหลด', menu: 'เมนู', paginas: 'หน้า', logoInicio: 'Arlequin GameHub: หน้าแรก',
+      privacidad: 'นโยบายความเป็นส่วนตัว', condiciones: 'ข้อกำหนดการให้บริการ', contacto: 'ติดต่อ', idioma: 'ภาษา', version: 'เวอร์ชัน' },
   }
   // Menú «Funciones»: [página, icono, color, beta (true), «directa» (solo en la descarga directa) o etiqueta] y, por idioma, «todas» y el nombre de cada una (null = el de HUD).
   var FUNCIONES = [
@@ -149,6 +154,7 @@
     "ko": ["모든 기능", "라이브러리", "SaveHub", "LootHub", "ShopHub", "SocialHub", "FixHub", "EmuHub", "ReplayHub", "BenchHub", "AimHub", "DiskHub", "ProtonHub", "Play Hub", "TVHub", "RemoteHub", "게임별 상세 페이지", "그래픽 설정", "내 FPS", "내 PC", null, "채팅", "행운 상자", "POTATO MODE", "내 취향대로"],
     "uk": ["Усі функції", "Бібліотека", "SaveHub", "LootHub", "ShopHub", "SocialHub", "FixHub", "EmuHub", "ReplayHub", "BenchHub", "AimHub", "DiskHub", "ProtonHub", "Play Hub", "TVHub", "RemoteHub", "Сторінка кожної гри", "Графічні налаштування", "Ваш FPS", "Ваш ПК", null, "Чат", "Скриня удачі", "POTATO MODE", "На ваш смак"],
     "hi": ["सभी फ़ीचर", "लाइब्रेरी", "SaveHub", "LootHub", "ShopHub", "SocialHub", "FixHub", "EmuHub", "ReplayHub", "BenchHub", "AimHub", "DiskHub", "ProtonHub", "Play Hub", "TVHub", "RemoteHub", "हर गेम का पेज", "ग्राफ़िक्स सेटिंग्स", "आपके FPS", "आपका PC", null, "चैट", "लकी बॉक्स", "POTATO MODE", "आपके अंदाज़ में"],
+    "th": ["ฟีเจอร์ทั้งหมด", "คลังเกม", "SaveHub", "LootHub", "ShopHub", "SocialHub", "FixHub", "EmuHub", "ReplayHub", "BenchHub", "AimHub", "DiskHub", "ProtonHub", "Play Hub", "TVHub", "RemoteHub", "หน้าของแต่ละเกม", "การตั้งค่ากราฟิก", "FPS ของคุณ", "พีซีของคุณ", null, "แชท", "กล่องสุ่มโชค", "POTATO MODE", "ตามใจคุณ"],
   }
   var lang = document.documentElement.lang
   var este = IDIOMAS.filter(function (i) { return i[0] === lang })[0] || IDIOMAS[0]
@@ -167,7 +173,7 @@
   if (!robot) {
     var navegador = String((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase()
     // Los de la web por su prefijo (pt = Brasil); si no, inglés.
-    var prefijos = { es: 'es', zh: 'zh-CN', ru: 'ru', pt: 'pt-BR', de: 'de', fr: 'fr', it: 'it', ja: 'ja', pl: 'pl', ar: 'ar', ca: 'ca', tr: 'tr', ko: 'ko', uk: 'uk', hi: 'hi' }
+    var prefijos = { es: 'es', zh: 'zh-CN', ru: 'ru', pt: 'pt-BR', de: 'de', fr: 'fr', it: 'it', ja: 'ja', pl: 'pl', ar: 'ar', ca: 'ca', tr: 'tr', ko: 'ko', uk: 'uk', hi: 'hi', th: 'th' }
     var porNavegador = prefijos[navegador.slice(0, 2)] || 'en'
     var quiere = buscar(elegido) || (este[0] === 'es' ? buscar(porNavegador) : este)
     if (quiere[0] !== este[0]) { location.replace(raiz + quiere[1] + archivo + location.hash); return }
@@ -433,6 +439,7 @@
     ko: ['Arlequin 총 설치 수 {n}', '최근 30일 신규 설치 {n}', '최근 30일 활성 사용자 {n}', 'Arlequin으로 {n}시간 플레이', '데이터베이스에 게임 {n}개'],
     uk: ['Усього встановлень Arlequin {n}', 'Нових встановлень за 30 днів {n}', 'Активних користувачів за 30 днів {n}', '{n} год гри з Arlequin', '{n} ігор у базі даних'],
     hi: ['Arlequin के कुल इंस्टॉल {n}', 'पिछले 30 दिनों में नए इंस्टॉल {n}', 'पिछले 30 दिनों में सक्रिय यूज़र {n}', 'Arlequin के साथ {n} घंटे खेले गए', 'डेटाबेस में {n} गेम'],
+    th: ['ติดตั้ง Arlequin ทั้งหมด {n} ครั้ง', 'ติดตั้งใหม่ใน 30 วันล่าสุด {n} ครั้ง', 'ผู้ใช้งานใน 30 วันล่าสุด {n} คน', 'เล่นผ่าน Arlequin แล้ว {n} ชม.', '{n} เกมในฐานข้อมูล'],
   }
   function cifras() {
     var caja = document.querySelector('[data-cifras]')

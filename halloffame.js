@@ -278,6 +278,23 @@
       conApodo: 'निकनेम वाले', sinOc: 'बिना OC', ventiladores: 'पंखे', apodoInfo: 'निकनेम वाले: सिर्फ़ वे लोग जिन्होंने निकनेम रखा है। सभी: गुमनाम लोग भी।',
       actualizado: function (f) { return f + ' को अपडेट किया गया' },
     },
+    th: {
+      cargando: 'กำลังโหลดผลจากชุมชน…', error: 'โหลดผลไม่ได้ ลองรีโหลดหน้าดู',
+      vacio: 'ยังไม่มีการทดสอบที่เผยแพร่', nadie: 'ไม่มีใครตรงกับตัวกรองนี้',
+      pestanas: { total: 'รวม', cpu: 'โปรเซสเซอร์', ram: 'แรม', gpu: 'กราฟิก' },
+      modos: { hub: 'BenchHub', lab: 'BenchHub' },
+      hubInfo: 'BenchHub: การทดสอบโปรเซสเซอร์ แรม และกราฟิกแบบเร็ว แต่ละพีซีแสดงผลที่ดีที่สุดของแต่ละส่วน',
+      labInfo: 'BenchHub: แต่ละพีซีแสดงคะแนนรวมที่ดีที่สุด',
+      antiguas: 'เวอร์ชันเก่า', antiguasInfo: 'การทดสอบด้วยเวอร์ชันก่อนหน้า พร้อมคะแนนของตอนนั้น: เทียบกับคะแนนปัจจุบันไม่ได้',
+      version: function (a, g, lab) { return [a && (lab ? 'BenchHub' : 'โปรเซสเซอร์และแรม') + ' v' + a, g && 'กราฟิก v' + g].filter(Boolean).join(' · ') },
+      partes: function (c, r, g) { return 'โปรเซสเซอร์ ' + c + ' · แรม ' + r + ' · กราฟิก ' + g },
+      tipos: { todos: 'ทั้งหมด', sobremesa: 'เดสก์ท็อป', portatil: 'โน้ตบุ๊ก' },
+      marcaCpu: 'ยี่ห้อโปรเซสเซอร์', modeloCpu: 'รุ่นโปรเซสเซอร์', marcaGpu: 'ยี่ห้อกราฟิก', modeloGpu: 'รุ่นกราฟิก',
+      todas: 'ทั้งหมด', todos: 'ทั้งหมด', quitar: 'ล้างตัวกรอง', anonimo: 'ไม่ระบุชื่อ', creador: 'ผู้สร้าง Arlequin GameHub',
+      portatil: 'โน้ตบุ๊ก', sistema: 'ระบบ', puestos: function (n) { return n + ' เครื่อง' },
+      conApodo: 'มีชื่อเล่น', sinOc: 'ไม่ OC', ventiladores: 'พัดลม', apodoInfo: 'มีชื่อเล่น: เฉพาะคนที่ตั้งชื่อเล่น ทั้งหมด: รวมคนไม่ระบุชื่อด้วย',
+      actualizado: function (f) { return 'อัปเดตเมื่อ ' + f },
+    },
   }
   var lang = document.documentElement.lang
   var T = TEXTOS[lang] || TEXTOS.en
@@ -416,6 +433,14 @@
       info: 'हर रन के साथ दिखता है कि उसे किस सेटअप पर खेला गया: गेम और सेंसिटिविटी, DPI, FOV और स्क्रीन के Hz। रिएक्शन: 5 राउंड का औसत (कम होना बेहतर है)।',
       nadie: 'इस मोड में अभी कोई नहीं है।', precision: 'सटीकता', porDiana: 'प्रति टारगेट', enDiana: 'टारगेट पर', mejor: 'सर्वश्रेष्ठ', vertical: 'वर्टिकल',
       jugadores: function (n) { return n + ' खिलाड़ी' },
+    },
+    th: {
+      titulo: 'คนเล็งแม่นที่สุดในชุมชน',
+      lema: 'ผลที่ดีที่สุดของ <b>AimHub</b> (Hubs → AimHub ใน GameHub): ผลดีที่สุดของผู้เล่นแต่ละคนในทุกโหมดและความยาว ตรวจก่อนขึ้นตาราง',
+      beta: 'beta', modos: { rejilla: 'Grid', flick: 'Flick', micro: 'ปรับเล็งละเอียด', orden: 'ตามลำดับ', seguimiento: 'Tracking', reaccion: 'ปฏิกิริยา' },
+      info: 'แต่ละรอบบอกว่าเล่นด้วยอะไร: เกมและความไว, DPI, FOV และ Hz ของจอ ปฏิกิริยา: ค่าเฉลี่ย 5 รอบ (ยิ่งน้อยยิ่งดี)',
+      nadie: 'ยังไม่มีใครในโหมดนี้', precision: 'ความแม่นยำ', porDiana: 'ต่อเป้า', enDiana: 'อยู่บนเป้า', mejor: 'ดีที่สุด', vertical: 'แนวตั้ง',
+      jugadores: function (n) { return n + ' คน' },
     },
   }
   var A = AIM[lang] || AIM.en
@@ -874,6 +899,27 @@
         fps: 'FPS', fps_1: '1% low', fps_01: '0.1% low', fps_vatio: 'प्रति वाट FPS', mhz: 'MHz', temp: 'अधिकतम तापमान', vatios: 'अधिकतम पावर खपत',
         hotspot: 'हॉटस्पॉट', vram_temp: 'मेमोरी का तापमान', voltaje: 'अधिकतम वोल्टेज' },
     },
+    th: {
+      ver: 'ดูการทดสอบและเปรียบเทียบ', titulo: 'การทดสอบใน Hall of Fame', anadir: '+ เพิ่มอีกรายการเพื่อเปรียบเทียบ', max: 'ได้สูงสุดครั้งละ 4',
+      buscar: 'ค้นตามชื่อเล่น โปรเซสเซอร์ หรือการ์ดจอ', quitar: 'เอาออก', cerrar: 'ปิด',
+      ayuda: 'สีเขียวคือค่าที่ดีที่สุดของแต่ละรายการ % เทียบกับอันแรก สีเหลืองคือสิ่งที่ต่างกัน',
+      g: { puntos: 'คะแนน', piezas: 'ชิ้นส่วน', cpu: 'โปรเซสเซอร์', ram: 'แรม', gpu: 'กราฟิก', ajustes: 'การตั้งค่า' },
+      f: { total: 'รวม', cpu: 'โปรเซสเซอร์', ram: 'แรม', gpu: 'กราฟิก', nucleos: 'core / thread', vram: 'VRAM', ramTxt: 'แรม', fabrica: 'ความเร็วแรมจากโรงงาน',
+        portatil: 'โน้ตบุ๊ก', si: 'ใช่', no: 'ไม่', fecha: 'วันที่', version: 'เวอร์ชัน', isa: 'ชุดคำสั่ง', driver: 'ไดรเวอร์',
+        uno: '1 core', todos: 'ทุก core', mhz1: 'MHz เมื่อใช้ 1 core', mhzN: 'MHz เมื่อใช้ทุก core', limite: 'ลดความเร็วเพราะความร้อนหรือพลังงาน', temp: 'อุณหภูมิสูงสุด',
+        vatios: 'การกินไฟสูงสุด', lectura: 'อ่าน', escritura: 'เขียน', copia: 'คัดลอก', latencia: 'latency', cache: 'latency ที่', fps: 'FPS',
+        fps1: '1% low', fps01: '0.1% low', mhz: 'MHz', mhzMem: 'MHz ของหน่วยความจำ', consumoPct: 'การกินไฟ (% ของสูงสุด)', uso: 'การใช้งาน',
+        hilo1: '1 thread', hilosN: 'ทุก thread', hilos: 'thread', escalado: 'การขยายตาม core', nucleo: 'Core', ancho: 'อ่านด้วย' },
+      pruebas: { comprimir: 'บีบอัด', resumenes: 'เข้ารหัสและแฮช', fisica: 'ฟิสิกส์', logica: 'ตรรกะ', juego: 'เกม', vectorial: 'เวกเตอร์' },
+      datos: { un_nucleo: '1 core (ครบ 5 การทดสอบ)', todos: 'ทุก core (ครบ 5 การทดสอบ)', mhz_1: 'MHz บน 1 thread', entre_nucleos: 'latency ระหว่าง core (เฉลี่ย)',
+        entre_nucleos_max: 'latency ระหว่าง core (แย่สุด)', entre_nucleos_ccd: 'latency ระหว่าง core ภายใน CCD', pts_vatio: 'คะแนนต่อวัตต์',
+        lectura: 'อ่าน', escritura: 'เขียน', copia: 'คัดลอก', latencia: 'latency (1 GB)', latencia_carga: 'latency ขณะมีโหลด', l1: 'แคช L1', l2: 'แคช L2', l3: 'แคช L3',
+        lectura_1ccd: 'อ่านบน CCD เดียว', escritura_1ccd: 'เขียนบน CCD เดียว', copia_1ccd: 'คัดลอกบน CCD เดียว',
+        'vram.lectura': 'VRAM: อ่าน', 'vram.escritura': 'VRAM: เขียน', 'vram.copia': 'VRAM: คัดลอก', 'vram.latencia': 'VRAM: latency', 'vram.errores': 'VRAM: ข้อผิดพลาด',
+        tflops: 'กำลังคำนวณ (FP32)', 'pcie.subida': 'PCIe: พีซีไปการ์ดจอ', 'pcie.bajada': 'PCIe: การ์ดจอไปพีซี',
+        fps: 'FPS', fps_1: '1% low', fps_01: '0.1% low', fps_vatio: 'FPS ต่อวัตต์', mhz: 'MHz', temp: 'อุณหภูมิสูงสุด', vatios: 'การกินไฟสูงสุด',
+        hotspot: 'hotspot', vram_temp: 'อุณหภูมิหน่วยความจำ', voltaje: 'แรงดันสูงสุด' },
+    },
   }
   var N = NOMBRES[lang] || NOMBRES.en
   var ISA = { avx512: 'AVX-512', avx2: 'AVX2', sse2: 'SSE2' }
@@ -894,6 +940,13 @@
       'Gráfica frenada por': '显卡受限于', 'Límite de consumo de la gráfica': '显卡功耗上限', 'Gráfica temp. máx.': '显卡最高温度',
       'Gráfica punto caliente máx.': '显卡最高热点温度', 'Gráfica temp. memoria máx.': '显存最高温度', 'Gráfica voltaje máx.': '显卡最高电压',
       'Gráfica consumo máx.': '显卡最大功耗', 'Gráfica ventilador máx.': '显卡最高风扇转速', 'Ventiladores de la placa': '主板风扇' },
+    th: { 'Plan de energía': 'แผนการใช้พลังงาน', 'Integridad de memoria': 'ความสมบูรณ์ของหน่วยความจำ', 'Modo de juego': 'โหมดเกม', 'Programación de GPU por hardware': 'การจัดตาราง GPU ด้วยฮาร์ดแวร์',
+      'Núcleos / hilos': 'core / thread', 'Instrucciones': 'ชุดคำสั่ง', 'Capacidad': 'ความจุ', 'Módulos': 'จำนวนแถว', 'RAM de fábrica': 'ความเร็วแรมจากโรงงาน',
+      'MHz todos': 'MHz ทุก core', 'Vcore máx.': 'Vcore สูงสุด', 'Temp. máx.': 'อุณหภูมิสูงสุด', 'Consumo máx.': 'กินไฟสูงสุด', 'Temp. VRM máx.': 'อุณหภูมิ VRM สูงสุด',
+      'PPT usado': 'PPT ที่ใช้', 'TDC usado': 'TDC ที่ใช้', 'EDC usado': 'EDC ที่ใช้', 'Temp. RAM máx.': 'อุณหภูมิแรมสูงสุด', 'Gráfica MHz': 'MHz ของ GPU',
+      'Gráfica frenada por': 'GPU ถูกจำกัดโดย', 'Límite de consumo de la gráfica': 'ขีดจำกัดพลังงาน GPU', 'Gráfica temp. máx.': 'อุณหภูมิ GPU สูงสุด',
+      'Gráfica punto caliente máx.': 'hotspot GPU สูงสุด', 'Gráfica temp. memoria máx.': 'อุณหภูมิหน่วยความจำ GPU สูงสุด', 'Gráfica voltaje máx.': 'แรงดัน GPU สูงสุด',
+      'Gráfica consumo máx.': 'GPU กินไฟสูงสุด', 'Gráfica ventilador máx.': 'พัดลม GPU สูงสุด', 'Ventiladores de la placa': 'พัดลมเมนบอร์ด' },
   }
   function nombreAjuste(n) { return (AJ[lang] || (lang === 'es' ? {} : AJ.en))[n] || n }
   function json(t) { if (t == null || typeof t !== 'string') return t; try { return JSON.parse(t) } catch (e) { return null } }
