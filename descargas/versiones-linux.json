@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta16",
+  "version": "26.12.0-beta.16",
+  "base_windows": "26.12.8.beta6",
+  "published_at": "2026-12-12T01:12:52Z",
+  "body": "- Privacidad: las horas jugadas que se envían ahora dicen también a qué juego y con qué .exe, para que cuenten bien y no sumen lo que no es un juego."
+ },
+ {
   "visible": "26.12.0.beta15",
   "version": "26.12.0-beta.15",
   "base_windows": "26.12.8.beta4",
