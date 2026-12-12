@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta17",
+  "version": "26.12.0-beta.17",
+  "base_windows": "26.12.8.beta6",
+  "published_at": "2026-12-12T05:02:30Z",
+  "body": "- AimHub: los ajustes de pantalla, FPS, duración, volumen y HUD salen ahora en la sala, alrededor del botón Empezar; sin juego, el FOV va siempre en 16:9.\n- ReplayHub: «Cuánto guarda» pasa a Ajustes generales, los ajustes de grabación y clips van juntos en dos columnas parejas, y la grabación en AV1 en Linux ya no da tirones.\n- DiskHub: en Linux, la tarjeta de disco ya no sale cortada.\n- Avisos: el aviso para todos se cierra con la X hasta que reabras GameHub y tiene un botón nuevo, «No volver a mostrar nunca»."
+ },
+ {
   "visible": "26.12.0.beta16",
   "version": "26.12.0-beta.16",
   "base_windows": "26.12.8.beta6",
