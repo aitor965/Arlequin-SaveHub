@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta20",
+  "version": "26.12.0-beta.20",
+  "base_windows": "26.12.8.beta6",
+  "published_at": "2026-12-12T14:58:41Z",
+  "body": "- FPS: el informe de cada partida apunta ahora el sistema (Linux) y el Proton usado, y dice «Windows» en las de Windows solo si hay también de Linux.\n- Opciones de lanzamiento: papelera roja en vez de la X, flechas siempre visibles, el cuadrado se ajusta al texto y las opciones apagadas ya no salen tachadas."
+ },
+ {
   "visible": "26.12.0.beta19",
   "version": "26.12.0-beta.19",
   "base_windows": "26.12.8.beta6",
