@@ -14,6 +14,9 @@
   // La versión de Linux del botón «Linux (beta)» (versión, día, bytes de la AppImage, que está en una release de GitHub):
   // la cambia publicar_linux_web.py de GameHub. null = aún no hay AppImage: el botón no sale.
   var LINUX = ['26.12.0.beta21', '2026-12-12', 190855672]
+  var APPIMAGE = 'https://arlequinsavehub.com/descargas/Arlequin-GameHub-Linux.AppImage'
+  // ¿Entra desde Linux de escritorio o Steam Deck? (Android y ChromeOS también dicen «Linux»).
+  var ES_LINUX = /Linux|X11/.test(navigator.userAgent) && !/Android|CrOS/.test(navigator.userAgent)
   // [código, carpeta, abreviatura, nombre en su idioma, color del botón]
   var IDIOMAS = [
     ['es', '', 'ES', 'Español', 'linear-gradient(135deg, #ff3b3b, #ffd23f 140%)'],
@@ -58,55 +61,55 @@
     return '<svg class="bandera" viewBox="0 0 30 20" aria-hidden="true">' + BANDERAS[codigo] + '</svg>'
   }
   var TEXTOS = {
-    es: { soloDirecta: "Solo en la descarga directa", general: 'General', hubs: 'Hubs', estadisticas: 'Estadísticas', inicio: 'Inicio', funciones: 'Funciones', hud: 'HUD y mirilla', comunidad: 'Comunidad', pro: 'Free y Pro', novedades: 'Novedades',
+    es: { linux: '🐧 Descargar para Linux (beta)', soloDirecta: "Solo en la descarga directa", general: 'General', hubs: 'Hubs', estadisticas: 'Estadísticas', inicio: 'Inicio', funciones: 'Funciones', hud: 'HUD y mirilla', comunidad: 'Comunidad', pro: 'Free y Pro', novedades: 'Novedades',
       soporte: 'Soporte', descargar: '⬇ Descargar', menu: 'Menú', paginas: 'Páginas', logoInicio: 'Arlequin GameHub: inicio',
       privacidad: 'Política de privacidad', condiciones: 'Condiciones del servicio', contacto: 'Contacto', idioma: 'Idioma', version: 'Versión' },
-    en: { soloDirecta: "Direct download only", general: 'General', hubs: 'Hubs', estadisticas: 'Statistics', inicio: 'Home', funciones: 'Features', hud: 'HUD & crosshair', comunidad: 'Community', pro: 'Free & Pro', novedades: "What's new",
+    en: { linux: '🐧 Download for Linux (beta)', soloDirecta: "Direct download only", general: 'General', hubs: 'Hubs', estadisticas: 'Statistics', inicio: 'Home', funciones: 'Features', hud: 'HUD & crosshair', comunidad: 'Community', pro: 'Free & Pro', novedades: "What's new",
       soporte: 'Support', descargar: '⬇ Download', menu: 'Menu', paginas: 'Pages', logoInicio: 'Arlequin GameHub: home',
       privacidad: 'Privacy policy', condiciones: 'Terms of service', contacto: 'Contact', idioma: 'Language', version: 'Version' },
-    'zh-CN': { soloDirecta: "仅限直接下载版", general: '通用', hubs: 'Hubs', estadisticas: '统计', inicio: '首页', funciones: '功能', hud: 'HUD 和准星', comunidad: '社区', pro: 'Free 和 Pro', novedades: '更新内容',
+    'zh-CN': { linux: '🐧 下载 Linux 版（Beta）', soloDirecta: "仅限直接下载版", general: '通用', hubs: 'Hubs', estadisticas: '统计', inicio: '首页', funciones: '功能', hud: 'HUD 和准星', comunidad: '社区', pro: 'Free 和 Pro', novedades: '更新内容',
       soporte: '支持', descargar: '⬇ 下载', menu: '菜单', paginas: '页面', logoInicio: 'Arlequin GameHub：首页',
       privacidad: '隐私政策', condiciones: '服务条款', contacto: '联系', idioma: '语言', version: '版本' },
-    ru: { soloDirecta: "Только при прямой загрузке", general: 'Общее', hubs: 'Hubs', estadisticas: 'Статистика', inicio: 'Главная', funciones: 'Функции', hud: 'HUD и прицел', comunidad: 'Сообщество', pro: 'Free и Pro', novedades: 'Новости',
+    ru: { linux: '🐧 Скачать для Linux (beta)', soloDirecta: "Только при прямой загрузке", general: 'Общее', hubs: 'Hubs', estadisticas: 'Статистика', inicio: 'Главная', funciones: 'Функции', hud: 'HUD и прицел', comunidad: 'Сообщество', pro: 'Free и Pro', novedades: 'Новости',
       soporte: 'Поддержка', descargar: '⬇ Скачать', menu: 'Меню', paginas: 'Страницы', logoInicio: 'Arlequin GameHub: главная',
       privacidad: 'Политика конфиденциальности', condiciones: 'Условия использования', contacto: 'Контакты', idioma: 'Язык', version: 'Версия' },
-    'pt-BR': { soloDirecta: "Só no download direto", general: 'Geral', hubs: 'Hubs', estadisticas: 'Estatísticas', inicio: 'Início', funciones: 'Recursos', hud: 'HUD e mira', comunidad: 'Comunidade', pro: 'Free e Pro', novedades: 'Novidades',
+    'pt-BR': { linux: '🐧 Baixar para Linux (beta)', soloDirecta: "Só no download direto", general: 'Geral', hubs: 'Hubs', estadisticas: 'Estatísticas', inicio: 'Início', funciones: 'Recursos', hud: 'HUD e mira', comunidad: 'Comunidade', pro: 'Free e Pro', novedades: 'Novidades',
       soporte: 'Suporte', descargar: '⬇ Baixar', menu: 'Menu', paginas: 'Páginas', logoInicio: 'Arlequin GameHub: início',
       privacidad: 'Política de privacidade', condiciones: 'Termos de serviço', contacto: 'Contato', idioma: 'Idioma', version: 'Versão' },
-    de: { soloDirecta: "Nur im Direktdownload", general: 'Allgemein', hubs: 'Hubs', estadisticas: 'Statistiken', inicio: 'Start', funciones: 'Funktionen', hud: 'HUD und Fadenkreuz', comunidad: 'Community', pro: 'Free und Pro', novedades: 'Neuigkeiten',
+    de: { linux: '🐧 Für Linux herunterladen (Beta)', soloDirecta: "Nur im Direktdownload", general: 'Allgemein', hubs: 'Hubs', estadisticas: 'Statistiken', inicio: 'Start', funciones: 'Funktionen', hud: 'HUD und Fadenkreuz', comunidad: 'Community', pro: 'Free und Pro', novedades: 'Neuigkeiten',
       soporte: 'Support', descargar: '⬇ Herunterladen', menu: 'Menü', paginas: 'Seiten', logoInicio: 'Arlequin GameHub: Start',
       privacidad: 'Datenschutzerklärung', condiciones: 'Nutzungsbedingungen', contacto: 'Kontakt', idioma: 'Sprache', version: 'Version' },
-    fr: { soloDirecta: "Téléchargement direct uniquement", general: 'Général', hubs: 'Hubs', estadisticas: 'Statistiques', inicio: 'Accueil', funciones: 'Fonctionnalités', hud: 'HUD et réticule', comunidad: 'Communauté', pro: 'Free et Pro', novedades: 'Nouveautés',
+    fr: { linux: '🐧 Télécharger pour Linux (bêta)', soloDirecta: "Téléchargement direct uniquement", general: 'Général', hubs: 'Hubs', estadisticas: 'Statistiques', inicio: 'Accueil', funciones: 'Fonctionnalités', hud: 'HUD et réticule', comunidad: 'Communauté', pro: 'Free et Pro', novedades: 'Nouveautés',
       soporte: 'Assistance', descargar: '⬇ Télécharger', menu: 'Menu', paginas: 'Pages', logoInicio: 'Arlequin GameHub : accueil',
       privacidad: 'Politique de confidentialité', condiciones: 'Conditions d’utilisation', contacto: 'Contact', idioma: 'Langue', version: 'Version' },
-    it: { soloDirecta: "Solo con il download diretto", general: 'Generale', hubs: 'Hubs', estadisticas: 'Statistiche', inicio: 'Home', funciones: 'Funzioni', hud: 'HUD e mirino', comunidad: 'Community', pro: 'Free e Pro', novedades: 'Novità',
+    it: { linux: '🐧 Scarica per Linux (beta)', soloDirecta: "Solo con il download diretto", general: 'Generale', hubs: 'Hubs', estadisticas: 'Statistiche', inicio: 'Home', funciones: 'Funzioni', hud: 'HUD e mirino', comunidad: 'Community', pro: 'Free e Pro', novedades: 'Novità',
       soporte: 'Supporto', descargar: '⬇ Scarica', menu: 'Menu', paginas: 'Pagine', logoInicio: 'Arlequin GameHub: home',
       privacidad: 'Informativa sulla privacy', condiciones: 'Termini di servizio', contacto: 'Contatti', idioma: 'Lingua', version: 'Versione' },
-    ja: { soloDirecta: "直接ダウンロード版のみ", general: '一般', hubs: 'Hubs', estadisticas: '統計', inicio: 'ホーム', funciones: '機能', hud: 'HUDとクロスヘア', comunidad: 'コミュニティ', pro: 'Free と Pro', novedades: '新着情報',
+    ja: { linux: '🐧 Linux版をダウンロード(ベータ)', soloDirecta: "直接ダウンロード版のみ", general: '一般', hubs: 'Hubs', estadisticas: '統計', inicio: 'ホーム', funciones: '機能', hud: 'HUDとクロスヘア', comunidad: 'コミュニティ', pro: 'Free と Pro', novedades: '新着情報',
       soporte: 'サポート', descargar: '⬇ ダウンロード', menu: 'メニュー', paginas: 'ページ', logoInicio: 'Arlequin GameHub：ホーム',
       privacidad: 'プライバシーポリシー', condiciones: '利用規約', contacto: 'お問い合わせ', idioma: '言語', version: 'バージョン' },
-    pl: { soloDirecta: "Tylko w pobieraniu bezpośrednim", general: 'Ogólne', hubs: 'Hubs', estadisticas: 'Statystyki', inicio: 'Strona główna', funciones: 'Funkcje', hud: 'HUD i celownik', comunidad: 'Społeczność', pro: 'Free i Pro', novedades: 'Nowości',
+    pl: { linux: '🐧 Pobierz na Linuksa (beta)', soloDirecta: "Tylko w pobieraniu bezpośrednim", general: 'Ogólne', hubs: 'Hubs', estadisticas: 'Statystyki', inicio: 'Strona główna', funciones: 'Funkcje', hud: 'HUD i celownik', comunidad: 'Społeczność', pro: 'Free i Pro', novedades: 'Nowości',
       soporte: 'Pomoc', descargar: '⬇ Pobierz', menu: 'Menu', paginas: 'Strony', logoInicio: 'Arlequin GameHub: strona główna',
       privacidad: 'Polityka prywatności', condiciones: 'Warunki korzystania', contacto: 'Kontakt', idioma: 'Język', version: 'Wersja' },
-    ar: { soloDirecta: "في التنزيل المباشر فقط", general: 'عام', hubs: 'Hubs', estadisticas: 'الإحصاءات', inicio: 'الرئيسية', funciones: 'الميزات', hud: 'HUD وعلامة التصويب', comunidad: 'المجتمع', pro: 'Free وPro', novedades: 'الجديد',
+    ar: { linux: '🐧 تنزيل لنظام Linux (تجريبي)', soloDirecta: "في التنزيل المباشر فقط", general: 'عام', hubs: 'Hubs', estadisticas: 'الإحصاءات', inicio: 'الرئيسية', funciones: 'الميزات', hud: 'HUD وعلامة التصويب', comunidad: 'المجتمع', pro: 'Free وPro', novedades: 'الجديد',
       soporte: 'الدعم', descargar: '⬇ تنزيل', menu: 'القائمة', paginas: 'الصفحات', logoInicio: 'Arlequin GameHub: الرئيسية',
       privacidad: 'سياسة الخصوصية', condiciones: 'شروط الخدمة', contacto: 'التواصل', idioma: 'اللغة', version: 'الإصدار' },
-    ca: { soloDirecta: "Només a la baixada directa", general: 'General', hubs: 'Hubs', estadisticas: 'Estadístiques', inicio: 'Inici', funciones: 'Funcions', hud: 'HUD i mira', comunidad: 'Comunitat', pro: 'Free i Pro', novedades: 'Novetats',
+    ca: { linux: '🐧 Baixa per a Linux (beta)', soloDirecta: "Només a la baixada directa", general: 'General', hubs: 'Hubs', estadisticas: 'Estadístiques', inicio: 'Inici', funciones: 'Funcions', hud: 'HUD i mira', comunidad: 'Comunitat', pro: 'Free i Pro', novedades: 'Novetats',
       soporte: 'Suport', descargar: '⬇ Baixa', menu: 'Menú', paginas: 'Pàgines', logoInicio: 'Arlequin GameHub: inici',
       privacidad: 'Política de privadesa', condiciones: 'Condicions del servei', contacto: 'Contacte', idioma: 'Idioma', version: 'Versió' },
-    tr: { soloDirecta: "Yalnızca doğrudan indirmede", general: 'Genel', hubs: 'Hubs', estadisticas: 'İstatistikler', inicio: 'Ana sayfa', funciones: 'Özellikler', hud: 'HUD ve nişangâh', comunidad: 'Topluluk', pro: 'Free ve Pro', novedades: 'Yenilikler',
+    tr: { linux: '🐧 Linux için indir (beta)', soloDirecta: "Yalnızca doğrudan indirmede", general: 'Genel', hubs: 'Hubs', estadisticas: 'İstatistikler', inicio: 'Ana sayfa', funciones: 'Özellikler', hud: 'HUD ve nişangâh', comunidad: 'Topluluk', pro: 'Free ve Pro', novedades: 'Yenilikler',
       soporte: 'Destek', descargar: '⬇ İndir', menu: 'Menü', paginas: 'Sayfalar', logoInicio: 'Arlequin GameHub: ana sayfa',
       privacidad: 'Gizlilik politikası', condiciones: 'Hizmet şartları', contacto: 'İletişim', idioma: 'Dil', version: 'Sürüm' },
-    ko: { soloDirecta: "직접 다운로드 전용", general: '일반', hubs: 'Hubs', estadisticas: '통계', inicio: '홈', funciones: '기능', hud: 'HUD 및 조준선', comunidad: '커뮤니티', pro: 'Free 및 Pro', novedades: '새 소식',
+    ko: { linux: '🐧 Linux용 다운로드(베타)', soloDirecta: "직접 다운로드 전용", general: '일반', hubs: 'Hubs', estadisticas: '통계', inicio: '홈', funciones: '기능', hud: 'HUD 및 조준선', comunidad: '커뮤니티', pro: 'Free 및 Pro', novedades: '새 소식',
       soporte: '지원', descargar: '⬇ 다운로드', menu: '메뉴', paginas: '페이지', logoInicio: 'Arlequin GameHub: 홈',
       privacidad: '개인정보 처리방침', condiciones: '서비스 약관', contacto: '문의', idioma: '언어', version: '버전' },
-    uk: { soloDirecta: "Лише в прямому завантаженні", general: 'Загальне', hubs: 'Hubs', estadisticas: 'Статистика', inicio: 'Головна', funciones: 'Функції', hud: 'HUD і приціл', comunidad: 'Спільнота', pro: 'Free і Pro', novedades: 'Новини',
+    uk: { linux: '🐧 Завантажити для Linux (бета)', soloDirecta: "Лише в прямому завантаженні", general: 'Загальне', hubs: 'Hubs', estadisticas: 'Статистика', inicio: 'Головна', funciones: 'Функції', hud: 'HUD і приціл', comunidad: 'Спільнота', pro: 'Free і Pro', novedades: 'Новини',
       soporte: 'Підтримка', descargar: '⬇ Завантажити', menu: 'Меню', paginas: 'Сторінки', logoInicio: 'Arlequin GameHub: головна',
       privacidad: 'Політика конфіденційності', condiciones: 'Умови користування', contacto: 'Контакти', idioma: 'Мова', version: 'Версія' },
-    hi: { soloDirecta: "सिर्फ़ सीधे डाउनलोड में", general: 'सामान्य', hubs: 'Hubs', estadisticas: 'आँकड़े', inicio: 'होम', funciones: 'फ़ीचर', hud: 'HUD और क्रॉसहेयर', comunidad: 'कम्युनिटी', pro: 'Free और Pro', novedades: 'नया क्या है',
+    hi: { linux: '🐧 Linux के लिए डाउनलोड करें (बीटा)', soloDirecta: "सिर्फ़ सीधे डाउनलोड में", general: 'सामान्य', hubs: 'Hubs', estadisticas: 'आँकड़े', inicio: 'होम', funciones: 'फ़ीचर', hud: 'HUD और क्रॉसहेयर', comunidad: 'कम्युनिटी', pro: 'Free और Pro', novedades: 'नया क्या है',
       soporte: 'सहायता', descargar: '⬇ डाउनलोड', menu: 'मेनू', paginas: 'पेज', logoInicio: 'Arlequin GameHub: होम',
       privacidad: 'गोपनीयता नीति', condiciones: 'सेवा की शर्तें', contacto: 'संपर्क', idioma: 'भाषा', version: 'वर्शन' },
-    th: { soloDirecta: 'เฉพาะดาวน์โหลดตรง', general: 'ทั่วไป', hubs: 'Hubs', estadisticas: 'สถิติ', inicio: 'หน้าแรก', funciones: 'ฟีเจอร์', hud: 'HUD และ crosshair', comunidad: 'ชุมชน', pro: 'Free และ Pro', novedades: 'มีอะไรใหม่',
+    th: { linux: '🐧 ดาวน์โหลดสำหรับ Linux (เบต้า)', soloDirecta: 'เฉพาะดาวน์โหลดตรง', general: 'ทั่วไป', hubs: 'Hubs', estadisticas: 'สถิติ', inicio: 'หน้าแรก', funciones: 'ฟีเจอร์', hud: 'HUD และ crosshair', comunidad: 'ชุมชน', pro: 'Free และ Pro', novedades: 'มีอะไรใหม่',
       soporte: 'ช่วยเหลือ', descargar: '⬇ ดาวน์โหลด', menu: 'เมนู', paginas: 'หน้า', logoInicio: 'Arlequin GameHub: หน้าแรก',
       privacidad: 'นโยบายความเป็นส่วนตัว', condiciones: 'ข้อกำหนดการให้บริการ', contacto: 'ติดต่อ', idioma: 'ภาษา', version: 'เวอร์ชัน' },
   }
@@ -231,7 +234,9 @@
         '<nav class="menu" aria-label="' + T.paginas + '">' + enlaces + '</nav>' +
         '<button class="abrir-menu" type="button" aria-label="' + T.menu + '" aria-expanded="false">☰</button>' +
         idioma +
-        '<a class="boton neon" href="' + DESCARGA + '">' + T.descargar + '</a>' +
+        (ES_LINUX && LINUX
+          ? '<a class="boton neon" href="' + APPIMAGE + '" title="Linux (AppImage)">' + T.descargar + ' 🐧</a>'
+          : '<a class="boton neon" href="' + DESCARGA + '">' + T.descargar + '</a>') +
       '</div></header>'
     var cab = document.querySelector('.cabecera')
     var boton = cab.querySelector('.abrir-menu')
@@ -380,6 +385,35 @@
       t.slice(5).forEach(function (linea) { var p = document.createElement('p'); p.className = 'nota'; p.textContent = linea; d.appendChild(p) })
       tras.parentNode.insertBefore(d, tras.nextSibling)
     }
+    // Desde Linux (13-12-2026): la AppImage va primero y destacada en cada bloque de descarga; Windows y la Store
+    // siguen debajo. Soporte no: ya tiene su selector Windows / Linux.
+    function primeroLinux(win) {
+      var grupo = win.closest('.acciones') || win
+      var sitio = grupo.parentNode
+      var lin = sitio.querySelector('a.linux')
+      var cajaLin, nota
+      if (lin) {
+        cajaLin = lin.closest('.acciones')
+        nota = cajaLin.nextElementSibling
+      } else {
+        cajaLin = document.createElement('div')
+        cajaLin.className = 'acciones'
+        lin = cajaLin.appendChild(document.createElement('a'))
+        lin.className = 'boton fantasma linux'
+        lin.style.setProperty('--c', '#f6c344')
+        lin.href = APPIMAGE
+        lin.textContent = T.linux
+      }
+      sitio.insertBefore(cajaLin, grupo)
+      if (nota && nota.classList.contains('nota')) sitio.insertBefore(nota, grupo)
+      cajaLin.style.marginTop = '0'
+      grupo.style.marginTop = '18px'
+      lin.classList.replace('fantasma', 'neon')
+      win.classList.replace('neon', 'fantasma')
+      win.classList.add('directa') // para que siga midiendo lo mismo que los demás
+    }
+    if (ES_LINUX && LINUX && !document.querySelector('.selector-so'))
+      Array.prototype.forEach.call(document.querySelectorAll('main a.boton.neon[href$="Arlequin-GameHub-Setup.exe"]'), primeroLinux)
     var botones = function (sel) { return Array.prototype.filter.call(document.querySelectorAll(sel), function (a) { return !a.closest('header') }) }
     botones('a.tienda-ms').forEach(function (a) { detalle(a, TIENDA_MS[0], TIENDA_MS[1]) })
     botones('a.linux').forEach(function (a) {
@@ -414,9 +448,8 @@
       })
     }
     var deLaDireccion = function () { return location.hash === '#linux' ? 'lin' : location.hash === '#windows' ? 'win' : null }
-    var esLinux = /Linux|X11/.test(navigator.userAgent) && !/Android|CrOS/.test(navigator.userAgent)
     caja.hidden = false
-    pon(deLaDireccion() || (esLinux ? 'lin' : 'win'))
+    pon(deLaDireccion() || (ES_LINUX ? 'lin' : 'win'))
     caja.addEventListener('click', function (e) {
       var b = e.target.closest('button')
       if (!b) return

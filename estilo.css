@@ -281,9 +281,9 @@ details p { color: var(--tenue); margin: 10px 0 0; font-size: 14.5px; }
 .boton-dos { display: flex; flex-direction: column; align-items: center; line-height: 1.2; }
 .boton-dos .detalle { font-size: 11.5px; font-weight: 600; letter-spacing: 0; opacity: .78; margin-top: 2px; padding-top: 0; }
 /* Los botones de descarga, todos del mismo tamaño (Descarga directa, Microsoft Store y Linux). */
-.portada .acciones .neon, .portada .acciones .tienda-ms, .portada .acciones .linux, .final .neon, .final .tienda-ms, .final .linux {
+.portada .acciones .neon, .portada .acciones .tienda-ms, .portada .acciones .linux, .portada .acciones .directa, .final .directa, .final .neon, .final .tienda-ms, .final .linux {
   width: 330px; max-width: 100%; min-height: 64px; justify-content: center; padding: 10px 18px; font-size: 16px; box-sizing: border-box; }
-.final .tienda-ms, .final .neon { margin: 6px; }
+.final .tienda-ms, .final .neon, .final .directa { margin: 6px; }
 /* Los de encima (Ver qué hace, Discord), del mismo ancho, para que queden alineados con los de descarga. */
 .portada .ver-que-hace .boton { width: 330px; max-width: 100%; justify-content: center; box-sizing: border-box; }
 
