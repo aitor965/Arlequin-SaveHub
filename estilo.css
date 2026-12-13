@@ -249,6 +249,16 @@ details p { color: var(--tenue); margin: 10px 0 0; font-size: 14.5px; }
 .funcion-larga .uso ul { margin: 0; padding-left: 18px; color: var(--tenue); font-size: 14.5px; display: grid; gap: 6px; }
 .funcion-larga .uso + .uso { margin-top: 12px; }
 @media (max-width: 820px) { .funcion-larga .cuerpo { grid-template-columns: 1fr; } }
+/* AimHub en el PC: «Cómo se usa» arriba a la derecha, a la altura del título, y debajo el vídeo de la sala. */
+@media (min-width: 1100px) {
+  .funcion-larga.con-lado { display: grid; grid-template-columns: 1.2fr 1fr; grid-template-rows: auto 1fr auto; column-gap: 32px; }
+  .con-lado > .cabeza { grid-area: 1 / 1; }
+  .funcion-larga.con-lado > .cuerpo { display: contents; }
+  .con-lado .texto { grid-area: 2 / 1; margin-top: 16px; }
+  .con-lado .lado { grid-area: 1 / 2 / 3 / 3; }
+  .con-lado > .captura-funcion { grid-area: 3 / 1 / 4 / 3; width: 100%; }
+}
+.funcion-larga .lado .captura-funcion { margin: 16px auto 0; }
 
 /* ---- Novedades ----------------------------------------------------------------- */
 .version-publicada { padding: 22px 24px; margin-bottom: 12px; }
