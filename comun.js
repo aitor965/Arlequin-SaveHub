@@ -493,6 +493,33 @@
       })
     })
   }
+  // Clips cortos en bucle (13-12-2026): sobre la captura de `.captura[data-clip]` va su vídeo sin sonido, el del mismo
+  // idioma (img/clips/<clip>-<idioma>.mp4). La captura sigue debajo: es lo que se ve mientras carga, si falla, con
+  // «reducir movimiento» o con ahorro de datos, y lo que se amplía al pulsar. Solo se descarga y se mueve a la vista.
+  function clips() {
+    var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)')
+    if ((quieto && quieto.matches) || (navigator.connection && navigator.connection.saveData) || !window.IntersectionObserver) return
+    Array.prototype.forEach.call(document.querySelectorAll('.captura[data-clip]'), function (caja) {
+      var v = document.createElement('video')
+      v.muted = true
+      v.loop = true
+      v.preload = 'none'
+      v.setAttribute('muted', '')
+      v.setAttribute('playsinline', '')
+      v.setAttribute('aria-hidden', 'true')
+      v.addEventListener('playing', function () { v.classList.add('visto') })
+      new IntersectionObserver(function (vistas) {
+        if (vistas[vistas.length - 1].isIntersecting) {
+          if (!v.getAttribute('src')) v.src = raiz + 'img/clips/' + caja.getAttribute('data-clip') + (este[1] ? '-' + este[1].slice(0, -1) : '') + '.mp4'
+          var p = v.play()
+          if (p) p.catch(function () { /* el navegador no deja: se queda la captura */ })
+        } else v.pause()
+      }, { threshold: 0.25 }).observe(caja)
+      caja.appendChild(v)
+    })
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', clips)
+  else clips()
   // Cifras de la portada (10-11-2026): las publica Control Hub con cada BD en bd/cifras.json. Sin el archivo, no sale.
   var CIFRAS = {
     es: ['Instalaciones totales de Arlequin {n}', 'Instalaciones nuevas últimos 30 días {n}', 'Usuarios activos últimos 30 días {n}', '{n} H jugadas usando Arlequin', '{n} juegos en la base de datos'],
