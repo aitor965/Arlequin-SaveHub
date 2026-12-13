@@ -510,7 +510,7 @@
     })
   }
   // Clips cortos en bucle (13-12-2026): sobre la captura de `.captura[data-clip]` va su vídeo sin sonido, el del mismo
-  // idioma (img/clips/<clip>-<idioma>.mp4). La captura sigue debajo: es lo que se ve mientras carga, si falla, con
+  // idioma (img/clips/<clip>-<idioma>.mp4; con data-clip-unico, uno para todos). La captura sigue debajo: es lo que se ve mientras carga, si falla, con
   // «reducir movimiento» o con ahorro de datos, y lo que se amplía al pulsar. Solo se descarga y se mueve a la vista.
   // Se baja entero y se pone como blob: la web no sirve los vídeos por trozos y Safari (iPhone) los necesita así.
   function clips() {
@@ -535,7 +535,7 @@
       new IntersectionObserver(function (vistas) {
         aLaVista = vistas[vistas.length - 1].isIntersecting
         if (aLaVista && !bajada) {
-          bajada = fetch(raiz + 'img/clips/' + caja.getAttribute('data-clip') + (este[1] ? '-' + este[1].slice(0, -1) : '') + '.mp4')
+          bajada = fetch(raiz + 'img/clips/' + caja.getAttribute('data-clip') + (este[1] && !caja.hasAttribute('data-clip-unico') ? '-' + este[1].slice(0, -1) : '') + '.mp4')
             .then(function (r) { if (!r.ok) throw new Error(r.status); return r.blob() })
             .then(function (b) { v.src = URL.createObjectURL(b); mover() })
             .catch(function () { /* sin vídeo: se queda la captura */ })
