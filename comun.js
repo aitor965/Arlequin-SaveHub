@@ -582,12 +582,13 @@
       function num(n) { return Number(n).toLocaleString(lang) }
       function txt(i, n) { return T[i].replace('{n}', '<b>' + num(n) + '</b>') }
       var trozos = []
-      // Arriba las instalaciones; debajo, horas y juegos.
-      if (c.usuarios) trozos.push(['var(--azul)', '👥', txt(0, c.usuarios) + (c.nuevas_30 ? ' · ' + txt(1, c.nuevas_30) : '') + (c.usuarios_30 ? ' · ' + txt(2, c.usuarios_30) : ''), true])
+      // Arriba las instalaciones; debajo, horas y juegos. En el móvil, cada cifra de arriba va en su fila (estilo.css).
+      function parte(i, n) { return '<span class="parte">' + txt(i, n) + '</span>' }
+      if (c.usuarios) trozos.push(['var(--azul)', '', '<span class="parte">👥 ' + txt(0, c.usuarios) + '</span>' + (c.nuevas_30 ? '<span class="punto"> · </span>' + parte(1, c.nuevas_30) : '') + (c.usuarios_30 ? '<span class="punto"> · </span>' + parte(2, c.usuarios_30) : ''), true])
       if (c.horas) trozos.push(['var(--naranja)', '⏱️', txt(3, c.horas)])
       if (c.juegos) trozos.push(['var(--verde)', '🎮', txt(4, c.juegos)])
       if (!trozos.length) return
-      caja.innerHTML = trozos.map(function (t) { return '<span class="cifra" style="--c: ' + t[0] + '">' + t[1] + ' ' + t[2] + '</span>' + (t[3] ? '<span class="salto"></span>' : '') }).join('')
+      caja.innerHTML = trozos.map(function (t) { return '<span class="cifra" style="--c: ' + t[0] + '">' + (t[1] ? t[1] + ' ' : '') + t[2] + '</span>' + (t[3] ? '<span class="salto"></span>' : '') }).join('')
       caja.hidden = false
     }).catch(function () { /* sin cifras: no sale nada */ })
   }
