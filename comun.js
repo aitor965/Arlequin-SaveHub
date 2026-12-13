@@ -478,6 +478,21 @@
         capa.innerHTML = '<img alt="">'
         capa.firstChild.src = img.currentSrc || img.src
         capa.firstChild.alt = img.alt
+        // Si la captura tiene su clip en marcha, se amplía el vídeo (por donde iba), no la foto parada.
+        var clip = img.parentNode.querySelector('video.visto')
+        if (clip && clip.videoWidth) {
+          var v = document.createElement('video')
+          v.muted = v.loop = v.autoplay = true
+          v.setAttribute('muted', '')
+          v.setAttribute('playsinline', '')
+          v.setAttribute('aria-label', img.alt)
+          v.src = clip.src
+          v.addEventListener('loadedmetadata', function () { v.currentTime = clip.currentTime })
+          var forma = clip.videoWidth / clip.videoHeight
+          v.style.width = 'min(calc(100vw - 40px), calc((100vh - 40px) * ' + forma + '))'
+          v.style.aspectRatio = forma
+          capa.replaceChild(v, capa.firstChild)
+        }
         cierra = function () { cierra = null; capa.remove(); document.removeEventListener('keydown', tecla); img.focus({ preventScroll: true }) }
         function salir() {
           if (!cierra) return
