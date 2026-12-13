@@ -136,6 +136,8 @@ kbd { font-family: inherit; font-size: .85em; font-weight: 700; padding: 1px 7px
 .captura.captura-portada { margin: 0 auto 30px; max-width: clamp(520px, calc((100vh - 470px) * 1.83), 780px); }
 /* Al pulsar una captura se ve en grande. */
 .captura img { cursor: zoom-in; }
+.zoom:fullscreen { padding: 0; background: #000; }
+.zoom:fullscreen img, .zoom:fullscreen video { width: 100vw !important; height: 100vh !important; max-width: none; max-height: none; aspect-ratio: auto !important; object-fit: contain; border-radius: 0; box-shadow: none; }
 .zoom video { height: auto; border-radius: 12px; box-shadow: 0 0 0 1px rgb(255 255 255 / .12), 0 30px 80px -20px #000; }
 .zoom { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 20px; background: rgb(4 5 10 / .92); cursor: zoom-out;
   backdrop-filter: blur(6px); animation: aparecer .15s ease-out; }

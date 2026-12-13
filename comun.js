@@ -490,10 +490,19 @@
           v.addEventListener('loadedmetadata', function () { v.currentTime = clip.currentTime })
           var forma = clip.videoWidth / clip.videoHeight
           v.style.width = 'min(calc(100vw - 40px), calc((100vh - 40px) * ' + forma + '))'
+          // En el móvil, `vh` cuenta también las barras del navegador y el vídeo se cortaba: `dvh` donde exista.
+          v.style.width = 'min(calc(100vw - 40px), calc((100dvh - 40px) * ' + forma + '))'
           v.style.aspectRatio = forma
           capa.replaceChild(v, capa.firstChild)
         }
-        cierra = function () { cierra = null; capa.remove(); document.removeEventListener('keydown', tecla); img.focus({ preventScroll: true }) }
+        cierra = function () {
+          cierra = null
+          document.removeEventListener('fullscreenchange', fuera)
+          if (document.fullscreenElement === capa) document.exitFullscreen().catch(function () {})
+          capa.remove(); document.removeEventListener('keydown', tecla); img.focus({ preventScroll: true })
+        }
+        // Al salir de la pantalla completa (con «atrás» o el gesto del móvil) se cierra también la captura.
+        function fuera() { if (!document.fullscreenElement) salir() }
         function salir() {
           if (!cierra) return
           cierra()
@@ -503,6 +512,15 @@
         capa.addEventListener('click', salir)
         document.addEventListener('keydown', tecla)
         document.body.appendChild(capa)
+        // Con el dedo (móvil, tableta): a pantalla completa y, si la captura es apaisada, girada en horizontal.
+        // Donde no se pueda (iPhone), se queda en la capa de siempre.
+        if (window.matchMedia && window.matchMedia('(pointer: coarse)').matches && capa.requestFullscreen) {
+          document.addEventListener('fullscreenchange', fuera)
+          var apaisada = img.naturalWidth > img.naturalHeight
+          capa.requestFullscreen({ navigationUI: 'hide' }).then(function () {
+            if (apaisada && screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(function () {})
+          }).catch(function () {})
+        }
         // Con el menú ☰ abierto, su paso del historial pasa a ser el de la imagen.
         if (history.state && history.state.menuWeb) history.replaceState({ zoomWeb: 1 }, '')
         else if (!(history.state && history.state.zoomWeb)) history.pushState({ zoomWeb: 1 }, '')
