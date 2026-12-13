@@ -425,7 +425,8 @@
       caja.remove()
     })
     // La última versión publicada (numeración tipo AMD: 26.10.beta8, 26.10.1…).
-    var directas = botones('a[href$="Arlequin-GameHub-Setup.exe"]')
+    // Sin el enlace de dentro de la frase de Soporte: la versión la partía en dos.
+    var directas = Array.prototype.filter.call(botones('a[href$="Arlequin-GameHub-Setup.exe"]'), function (a) { return !a.closest('.paso') })
     if (document.querySelector('.version') || directas.length) {
       var conDatos = function (version, fecha, bytes) {
         document.querySelectorAll('.version').forEach(function (e) { e.textContent = version })
