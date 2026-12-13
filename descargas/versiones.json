@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.10",
+  "tag_name": "v26.12.10",
+  "published_at": "2026-12-13T04:39:48Z",
+  "body": "- LootHub: al cambiar de idioma, la descripción y los géneros de los juegos salen en el nuevo.\n- ShopHub: al cambiar de idioma con ShopHub abierto, los juegos se vuelven a cargar en el nuevo.\n- Opciones: en Rendimiento puedes activar «Ahorro de memoria», y si tu PC va justo de memoria GameHub lo usa y te avisa arriba."
+ },
+ {
   "name": "Arlequin GameHub 26.12.9",
   "tag_name": "v26.12.9",
   "published_at": "2026-12-12T21:07:49Z",
