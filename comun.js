@@ -486,8 +486,17 @@
           v.setAttribute('muted', '')
           v.setAttribute('playsinline', '')
           v.setAttribute('aria-label', img.alt)
+          var desde = clip.currentTime
+          v.addEventListener('loadedmetadata', function () { v.currentTime = desde })
           v.src = clip.src
-          v.addEventListener('loadedmetadata', function () { v.currentTime = clip.currentTime })
+          // Se abre al momento con el pequeño y, en cuanto llega el grande, sigue con él por donde iba.
+          if (clip.dataset.grande) {
+            clip.enGrande = clip.enGrande || fetch(clip.dataset.grande)
+              .then(function (r) { if (!r.ok) throw new Error(r.status); return r.blob() })
+              .then(function (b) { return URL.createObjectURL(b) })
+            clip.enGrande.then(function (url) { if (v.isConnected) { desde = v.currentTime; v.src = url } })
+              .catch(function () { clip.enGrande = null /* se queda el pequeño */ })
+          }
           var forma = clip.videoWidth / clip.videoHeight
           v.style.width = 'min(calc(100vw - 40px), calc((100vh - 40px) * ' + forma + '))'
           // En el móvil, `vh` cuenta también las barras del navegador y el vídeo se cortaba: `dvh` donde exista.
@@ -553,7 +562,10 @@
       new IntersectionObserver(function (vistas) {
         aLaVista = vistas[vistas.length - 1].isIntersecting
         if (aLaVista && !bajada) {
-          bajada = fetch(raiz + 'img/clips/' + caja.getAttribute('data-clip') + (este[1] && !caja.hasAttribute('data-clip-unico') ? '-' + este[1].slice(0, -1) : '') + '.mp4')
+          var ruta = raiz + 'img/clips/' + caja.getAttribute('data-clip') + (este[1] && !caja.hasAttribute('data-clip-unico') ? '-' + este[1].slice(0, -1) : '')
+          // La versión en 2K (<clip>-grande.mp4) solo se baja al ampliar; los de uno para todos ya van grandes.
+          if (!caja.hasAttribute('data-clip-unico')) v.dataset.grande = ruta + '-grande.mp4'
+          bajada = fetch(ruta + '.mp4')
             .then(function (r) { if (!r.ok) throw new Error(r.status); return r.blob() })
             .then(function (b) { v.src = URL.createObjectURL(b); mover() })
             .catch(function () { /* sin vídeo: se queda la captura */ })
