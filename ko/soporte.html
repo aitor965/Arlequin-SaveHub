@@ -51,17 +51,24 @@
       <a class="chip-indice" style="--c: var(--morado)" href="#preguntas">❓ FAQ</a>
       <a class="chip-indice" style="--c: var(--azul)" href="#contacto">✉️ 문의 및 버그</a>
     </div>
+    <div class="selector-so" hidden>
+      <button type="button" data-elige="win">💻 Windows</button>
+      <button type="button" data-elige="lin">🐧 Linux · Steam Deck</button>
+    </div>
   </section>
   <section id="instalar" class="detalle">
     <div class="titulo-seccion" style="--c: var(--verde)">✦ 설치</div>
     <h2>1분이면 준비 끝</h2>
     <div class="pasos">
-      <div class="cristal paso"><h3>다운로드</h3><p>이 웹사이트의 <a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">Arlequin-GameHub-Setup.exe</a>를 받거나 <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">Microsoft Store</a>에서 설치하세요.</p></div>
-      <div class="cristal paso"><h3>실행</h3><p>아직 서명되지 않았기 때문에 Windows가 경고를 표시할 수 있습니다. <b>추가 정보 → 실행</b>을 클릭하세요.</p></div>
+      <div data-so="win" class="cristal paso"><h3>다운로드</h3><p>이 웹사이트의 <a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">Arlequin-GameHub-Setup.exe</a>를 받거나 <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">Microsoft Store</a>에서 설치하세요.</p></div>
+      <div class="cristal paso" data-so="lin"><h3>다운로드</h3><p><a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Linux.AppImage">Arlequin-GameHub-Linux.AppImage</a><br>64비트 AppImage, 어떤 배포판이든 파일 하나 · 열면 스스로 설치되고 스스로 업데이트 · 무료</p></div>
+      <div data-so="win" class="cristal paso"><h3>실행</h3><p>아직 서명되지 않았기 때문에 Windows가 경고를 표시할 수 있습니다. <b>추가 정보 → 실행</b>을 클릭하세요.</p></div>
+      <div class="cristal paso" data-so="lin"><h3>실행</h3><p>실행을 허용합니다. KDE와 Steam Deck에서는 더블 클릭하면 물어봅니다. GNOME에서는 마우스 오른쪽 클릭 → 속성 → ‘프로그램으로 실행 허용’. 더블 클릭으로 엽니다. GameHub가 개인 폴더에 스스로 설치되고 메뉴와 바탕화면에 아이콘을 추가합니다. Steam Deck에서는 이 모든 과정을 데스크톱 모드에서 하세요(STEAM 버튼 → 전원 → 데스크톱 모드로 전환).</p></div>
       <div class="cristal paso"><h3>목록 확인</h3><p>처음 실행하면 찾은 게임이 스토어별로 표시되므로, 게임이 아닌 항목은 제거할 수 있습니다.</p></div>
       <div class="cristal paso"><h3>플레이</h3><p>세이브 백업을 보관할 위치를 선택하고, 원하면 클라우드를 연결하세요. 그 후에는 알아서 업데이트됩니다.</p></div>
     </div>
-    <p class="nota">요구 사항: 64비트 Windows 10 또는 11. 제거하려면 Windows 설정 → 앱 → Arlequin GameHub로 이동하세요. 세이브 백업은 해당 폴더에 그대로 남습니다.</p>
+    <p data-so="win" class="nota">요구 사항: 64비트 Windows 10 또는 11. 제거하려면 Windows 설정 → 앱 → Arlequin GameHub로 이동하세요. 세이브 백업은 해당 폴더에 그대로 남습니다.</p>
+    <p class="nota" data-so="lin"><b>베타입니다.</b> Nobara(KDE, Wayland, AMD 그래픽)와 Ubuntu 24.04, Arch, Fedora 43에서 확인했습니다. 2024년 이후의 배포판이 필요합니다(Ubuntu 22.04, Debian 12, Mint 21에서는 작동하지 않습니다). 다른 데스크톱이나 그래픽카드에서는 문제가 생길 수 있습니다: 그럴 때는 <a href='soporte.html#contacto'>알려 주세요</a>. 삭제 방법: 옵션 → 일반 → 삭제.</p>
   </section>
 
   <section id="preguntas" class="detalle">
@@ -69,16 +76,21 @@
     <h2>자주 묻는 질문</h2>
     <details class="cristal"><summary>정말 무료인가요?</summary><p>네. ArlequinFree는 광고 없이 영원히 무료입니다. ArlequinPro는 출시되더라도 선택 사항입니다. 차이는 <a href="pro.html">Free와 Pro</a>에서 확인하세요.</p></details>
     <details class="cristal"><summary>Steam, Epic 등의 비밀번호를 요구하나요?</summary><p>아니요, 절대 요구하지 않습니다. GameHub는 이미 PC에 있는 게임을 읽고 각 게임을 해당 런처로 실행합니다. 클라우드는 Google, Microsoft, Dropbox의 공식 페이지에서 로그인하며, GameHub는 비밀번호를 볼 수 없습니다.</p></details>
-    <details class="cristal"><summary>Windows에서 프로그램을 인식할 수 없다고 합니다</summary><p>GameHub가 아직 서명되지 않은 동안에는 정상입니다. <b>추가 정보 → 실행</b>을 클릭하세요.</p></details>
+    <details data-so="win" class="cristal"><summary>Windows에서 프로그램을 인식할 수 없다고 합니다</summary><p>GameHub가 아직 서명되지 않은 동안에는 정상입니다. <b>추가 정보 → 실행</b>을 클릭하세요.</p></details>
     <details class="cristal"><summary>게임을 찾지 못하는 이유는 무엇인가요?</summary><p>“게임 찾기”를 클릭하면 스토어를 다시 확인합니다. 런처가 없는 게임이라면 “게임 추가”로 추가하거나, 옵션 → 라이브러리에서 개별 게임이 들어 있는 폴더를 알려 주세요.</p></details>
     <details class="cristal"><summary>게임의 세이브를 찾지 못하는 이유는 무엇인가요?</summary><p>데이터베이스가 이제 막 시작 단계입니다. 게임 페이지에서 폴더를 직접 추가하거나 그냥 플레이하세요. GameHub가 세이브 위치를 배우고, 공유를 켜 두면 그 게임을 다른 사람의 PC에서도 자동으로 찾을 수 있게 됩니다.</p></details>
     <details class="cristal"><summary>어떤 데이터를 수집하나요?</summary><p>“Arlequin 개선에 참여”를 켜 둔 경우에만 세이브 경로, PC 하드웨어, 그리고 FPS를 측정한다면 세션 요약을 수집하며, 항상 익명입니다. 옵션 → 개인정보 및 데이터에서 공유할 항목을 선택합니다. 모든 내용은 <a href="privacy-policy.html">개인정보 처리방침</a>에 있습니다.</p></details>
-    <details class="cristal"><summary>게임에서 HUD나 크로스헤어가 표시되지 않습니다</summary><p>게임을 테두리 없는 전체 화면/창 모드 또는 테두리 없는 창으로 설정하세요(독점 전체 화면에서는 표시되지 않습니다). 해당 게임에서 켜져 있는지, 그리고 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> 또는 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd>로 숨기지 않았는지 확인하세요.</p></details>
-    <details class="cristal"><summary>HUD에 온도가 “—”로 표시됩니다</summary><p>이 데이터는 센서 프로그램이 열려 있어야 합니다. HWiNFO(“공유 메모리 지원” 사용, 무료 버전에서는 12시간마다 꺼짐), LibreHardwareMonitor(원격 웹 서버 사용), MSI Afterburner 중 하나입니다. HWMonitor는 데이터를 공유하지 않으므로 작동하지 않습니다. 자세한 내용은 <a href="hud.html#datos">HUD와 크로스헤어</a>를 참고하세요.</p></details>
-    <details class="cristal"><summary>FPS가 표시되지 않습니다</summary><p>옵션 → 내 PC에서 측정을 켜세요. 처음에는 GameHub가 PresentMon을 내려받고 Windows 성능 데이터를 읽을 권한을 요청할 수 있습니다(한 번 로그아웃했다가 다시 로그인해야 합니다).</p></details>
-    <details class="cristal"><summary>안티치트와 문제를 일으키나요?</summary><p>GameHub는 어떤 게임에도 들어가지 않습니다. FPS는 외부에서 측정하며, HUD와 크로스헤어는 게임 위에 올라가는 투명한 창입니다. 그래도 대회나 일부 경쟁 매치에서는 규정에 따라 외부 크로스헤어가 금지될 수 있습니다.</p></details>
-    <details class="cristal"><summary>Microsoft Store에 있나요?</summary><p>네. <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">이제 Microsoft Store에서 받을 수 있습니다</a>. 같은 프로그램이지만 이 웹사이트의 버전이 새 기능과 개선 사항을 먼저 받습니다. Microsoft가 각 버전을 검토한 뒤 배포하므로 Store 버전은 조금 늦을 수 있습니다. Store 버전은 Store가 업데이트하고, 이 웹사이트의 버전은 스스로 업데이트합니다.</p></details>
-    <details class="cristal"><summary>Steam Deck이나 Linux에서 작동하나요?</summary><p><a href="index.html">홈페이지</a>에 Linux용 테스트 버전(64비트 AppImage)이 있습니다. Nobara, Ubuntu 24.04, Arch, Fedora 43에서 테스트했고 Steam Deck에서도 기본 기능(설치, 자동 업데이트, Steam 게임 실행)을 확인했습니다. 2024년 이후의 배포판이 필요합니다(Ubuntu 22.04, Debian 12, Mint 21에서는 작동하지 않습니다). 되는 것과 아직 안 되는 것: <a href='linux.html'>Linux와 Steam Deck의 GameHub</a>.</p></details>
+    <details data-so="win" class="cristal"><summary>게임에서 HUD나 크로스헤어가 표시되지 않습니다</summary><p>게임을 테두리 없는 전체 화면/창 모드 또는 테두리 없는 창으로 설정하세요(독점 전체 화면에서는 표시되지 않습니다). 해당 게임에서 켜져 있는지, 그리고 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> 또는 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd>로 숨기지 않았는지 확인하세요.</p></details>
+    <details class="cristal" data-so="lin"><summary>게임에서 HUD나 크로스헤어가 표시되지 않습니다</summary><p>KDE, Hyprland, Sway에서 작동하며 GNOME과 X11에서는 표시되지 않습니다. 해당 게임에서 켜져 있는지, <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> 또는 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd>로 숨기지 않았는지 확인하세요(처음에는 데스크톱이 이 단축키의 권한을 요청합니다).</p></details>
+    <details data-so="win" class="cristal"><summary>HUD에 온도가 “—”로 표시됩니다</summary><p>이 데이터는 센서 프로그램이 열려 있어야 합니다. HWiNFO(“공유 메모리 지원” 사용, 무료 버전에서는 12시간마다 꺼짐), LibreHardwareMonitor(원격 웹 서버 사용), MSI Afterburner 중 하나입니다. HWMonitor는 데이터를 공유하지 않으므로 작동하지 않습니다. 자세한 내용은 <a href="hud.html#datos">HUD와 크로스헤어</a>를 참고하세요.</p></details>
+    <details class="cristal" data-so="lin"><summary>HUD에 온도가 “—”로 표시됩니다</summary><p>Linux에서는 다른 프로그램이 필요 없습니다. GameHub가 시스템 센서를 직접 읽습니다. 빠진 값이 있다면 하드웨어나 배포판에서 제공하지 않는 것입니다. Ryzen에서 Fedora나 Nobara를 쓰면 ‘고급 센서’가 RAM 정보와 전력 제한을 추가로 보여 줍니다.</p></details>
+    <details data-so="win" class="cristal"><summary>FPS가 표시되지 않습니다</summary><p>옵션 → 내 PC에서 측정을 켜세요. 처음에는 GameHub가 PresentMon을 내려받고 Windows 성능 데이터를 읽을 권한을 요청할 수 있습니다(한 번 로그아웃했다가 다시 로그인해야 합니다).</p></details>
+    <details class="cristal" data-so="lin"><summary>FPS가 표시되지 않습니다</summary><p>옵션 → 내 PC에서 ‘플레이 중 FPS 측정’을 켜고 게임을 다시 실행하세요. OpenGL을 쓰는 Steam 게임은 Steam을 종료한 상태에서 게임 페이지의 ‘실행 옵션’ 카드에 있는 ‘OpenGL FPS’도 켜세요.</p></details>
+    <details data-so="win" class="cristal"><summary>안티치트와 문제를 일으키나요?</summary><p>GameHub는 어떤 게임에도 들어가지 않습니다. FPS는 외부에서 측정하며, HUD와 크로스헤어는 게임 위에 올라가는 투명한 창입니다. 그래도 대회나 일부 경쟁 매치에서는 규정에 따라 외부 크로스헤어가 금지될 수 있습니다.</p></details>
+    <details class="cristal" data-so="lin"><summary>안티치트와 문제를 일으키나요?</summary><p>Linux에서는 FPS를 측정하기 위해 GameHub가 게임 안에 작은 레이어를 불러옵니다(MangoHud처럼). HUD와 조준점은 게임 바깥에 있습니다. Counter-Strike 2에서 VAC 경고 없이 시험했지만, 무엇을 허용할지는 안티치트마다 다릅니다. 걱정되면 ‘플레이 중 FPS 측정’을 끄세요.</p></details>
+    <details data-so="win" class="cristal"><summary>Microsoft Store에 있나요?</summary><p>네. <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">이제 Microsoft Store에서 받을 수 있습니다</a>. 같은 프로그램이지만 이 웹사이트의 버전이 새 기능과 개선 사항을 먼저 받습니다. Microsoft가 각 버전을 검토한 뒤 배포하므로 Store 버전은 조금 늦을 수 있습니다. Store 버전은 Store가 업데이트하고, 이 웹사이트의 버전은 스스로 업데이트합니다.</p></details>
+    <details data-so="win" class="cristal"><summary>Steam Deck이나 Linux에서 작동하나요?</summary><p><a href="index.html">홈페이지</a>에 Linux용 테스트 버전(64비트 AppImage)이 있습니다. Nobara, Ubuntu 24.04, Arch, Fedora 43에서 테스트했고 Steam Deck에서도 기본 기능(설치, 자동 업데이트, Steam 게임 실행)을 확인했습니다. 2024년 이후의 배포판이 필요합니다(Ubuntu 22.04, Debian 12, Mint 21에서는 작동하지 않습니다). 되는 것과 아직 안 되는 것: <a href='linux.html'>Linux와 Steam Deck의 GameHub</a>.</p></details>
+    <details class="cristal" data-so="lin"><summary>Steam Deck</summary><p>열리고, 설치되고, 스스로 업데이트되며, 터치 화면에서도 잘 돌아가고, Steam 게임을 찾아서 실행합니다. HUD, SaveHub, ReplayHub, EmuHub, BenchHub는 아직 그곳에서 시험하지 않았습니다. <a href='linux.html'>Linux와 Steam Deck의 GameHub</a></p></details>
     <details class="cristal"><summary>내 언어로 사용할 수 있나요?</summary><p>GameHub는 영어, 스페인어, 중국어 간체, 러시아어, 포르투갈어(브라질), 독일어, 프랑스어, 이탈리아어, 일본어, 폴란드어, 아랍어, 카탈루냐어, 튀르키예어, 한국어, 우크라이나어, 힌디어, 태국어로 제공됩니다. Windows의 언어를 따라가며 옵션에서 바꿀 수 있습니다. 더 많은 언어가 추가될 예정입니다.</p></details>
   </section>
 
@@ -104,9 +116,11 @@
 
   <div class="cristal final">
     <h2>한번 써 보시겠어요?</h2>
-    <a class="boton neon" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">⬇ 직접 다운로드</a>
-    <a class="boton fantasma tienda-ms" href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">🛍️ Microsoft Store에서 다운로드</a>
-    <p class="nota">Windows 10 및 11(64비트) · 무료 · 자동 업데이트</p>
+    <a data-so="win" class="boton neon" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">⬇ 직접 다운로드</a>
+    <a data-so="win" class="boton fantasma tienda-ms" href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">🛍️ Microsoft Store에서 다운로드</a>
+    <p data-so="win" class="nota">Windows 10 및 11(64비트) · 무료 · 자동 업데이트</p>
+    <a data-so="lin" class="boton fantasma linux" style="--c: #f6c344" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Linux.AppImage">🐧 Linux용 다운로드(베타)</a>
+    <p class="nota" data-so="lin">64비트 AppImage, 어떤 배포판이든 파일 하나 · 열면 스스로 설치되고 스스로 업데이트 · 무료</p>
   </div>
 <footer data-pie></footer>
 </main>

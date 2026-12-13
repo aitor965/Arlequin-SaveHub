@@ -51,17 +51,24 @@
       <a class="chip-indice" style="--c: var(--morado)" href="#preguntas">❓ FAQ</a>
       <a class="chip-indice" style="--c: var(--azul)" href="#contacto">✉️ संपर्क और बग</a>
     </div>
+    <div class="selector-so" hidden>
+      <button type="button" data-elige="win">💻 Windows</button>
+      <button type="button" data-elige="lin">🐧 Linux · Steam Deck</button>
+    </div>
   </section>
   <section id="instalar" class="detalle">
     <div class="titulo-seccion" style="--c: var(--verde)">✦ इंस्टॉल</div>
     <h2>एक मिनट में तैयार</h2>
     <div class="pasos">
-      <div class="cristal paso"><h3>डाउनलोड करें</h3><p><a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">Arlequin-GameHub-Setup.exe</a> इस वेबसाइट से लें, या इसे <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">Microsoft Store</a> से इंस्टॉल करें।</p></div>
-      <div class="cristal paso"><h3>इसे खोलें</h3><p>चूँकि इस पर अभी डिजिटल हस्ताक्षर नहीं है, Windows आपको चेतावनी दे सकता है: <b>अधिक जानकारी → फिर भी चलाएँ</b> पर क्लिक करें।</p></div>
+      <div data-so="win" class="cristal paso"><h3>डाउनलोड करें</h3><p><a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">Arlequin-GameHub-Setup.exe</a> इस वेबसाइट से लें, या इसे <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">Microsoft Store</a> से इंस्टॉल करें।</p></div>
+      <div class="cristal paso" data-so="lin"><h3>डाउनलोड करें</h3><p><a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Linux.AppImage">Arlequin-GameHub-Linux.AppImage</a><br>64-bit AppImage, हर डिस्ट्रीब्यूशन के लिए एक ही फ़ाइल · खोलते ही खुद इंस्टॉल होता है और खुद अपडेट होता है · मुफ़्त</p></div>
+      <div data-so="win" class="cristal paso"><h3>इसे खोलें</h3><p>चूँकि इस पर अभी डिजिटल हस्ताक्षर नहीं है, Windows आपको चेतावनी दे सकता है: <b>अधिक जानकारी → फिर भी चलाएँ</b> पर क्लिक करें।</p></div>
+      <div class="cristal paso" data-so="lin"><h3>इसे खोलें</h3><p>इसे चलने की अनुमति दें: KDE और Steam Deck पर डबल-क्लिक करने पर आपसे पूछा जाता है; GNOME में राइट-क्लिक → Properties → “Allow executing as program”। इस पर डबल-क्लिक करें: GameHub खुद को आपके होम फ़ोल्डर में इंस्टॉल करता है और मेनू व डेस्कटॉप पर अपना आइकन जोड़ता है। Steam Deck पर यह सब Desktop Mode में करें (STEAM बटन → Power → Switch to Desktop)।</p></div>
       <div class="cristal paso"><h3>अपनी सूची जाँचें</h3><p>पहली बार यह आपको स्टोर के हिसाब से वे गेम दिखाता है जो उसे मिले, ताकि आप वह सब हटा सकें जो गेम नहीं है।</p></div>
       <div class="cristal paso"><h3>खेलें</h3><p>चुनें कि आपकी सेव के बैकअप कहाँ रहें और चाहें तो अपना क्लाउड जोड़ें। उसके बाद यह अपने आप अपडेट होता रहता है।</p></div>
     </div>
-    <p class="nota">ज़रूरतें: 64-बिट Windows 10 या 11। अनइंस्टॉल करने के लिए, Windows सेटिंग → ऐप्स → Arlequin GameHub। आपके सेव बैकअप अपने फ़ोल्डर में बने रहते हैं।</p>
+    <p data-so="win" class="nota">ज़रूरतें: 64-बिट Windows 10 या 11। अनइंस्टॉल करने के लिए, Windows सेटिंग → ऐप्स → Arlequin GameHub। आपके सेव बैकअप अपने फ़ोल्डर में बने रहते हैं।</p>
+    <p class="nota" data-so="lin"><b>यह बीटा है।</b> Nobara (KDE, Wayland, AMD ग्राफ़िक्स) और Ubuntu 24.04, Arch और Fedora 43 पर आज़माया गया। 2024 या उसके बाद की डिस्ट्रीब्यूशन चाहिए (Ubuntu 22.04, Debian 12 और Mint 21 पर नहीं चलता)। दूसरे डेस्कटॉप या ग्राफ़िक्स कार्ड पर दिक्कत आ सकती है: ऐसा हो तो <a href='soporte.html#contacto'>मुझे बताएं</a>। अनइंस्टॉल करने के लिए: विकल्प → सामान्य → अनइंस्टॉल करें।</p>
   </section>
 
   <section id="preguntas" class="detalle">
@@ -69,16 +76,21 @@
     <h2>लोग आम तौर पर क्या पूछते हैं</h2>
     <details class="cristal"><summary>क्या यह सचमुच मुफ़्त है?</summary><p>हाँ। ArlequinFree हमेशा के लिए मुफ़्त है और इसमें कोई विज्ञापन नहीं। ArlequinPro, जब आएगा, वैकल्पिक होगा। अंतर <a href="pro.html">Free और Pro</a> में देखें।</p></details>
     <details class="cristal"><summary>क्या यह मेरे Steam, Epic… के पासवर्ड माँगता है?</summary><p>नहीं, कभी नहीं। GameHub आपके PC पर पहले से मौजूद गेम पढ़ता है और हर गेम को उसके अपने लॉन्चर से खोलता है। क्लाउड के लिए आप Google, Microsoft या Dropbox के आधिकारिक पेज पर साइन इन करते हैं और GameHub आपका पासवर्ड नहीं देखता।</p></details>
-    <details class="cristal"><summary>Windows कहता है कि प्रोग्राम पहचाना नहीं गया</summary><p>जब तक GameHub पर हस्ताक्षर नहीं हैं, यह सामान्य है। <b>अधिक जानकारी → फिर भी चलाएँ</b> पर क्लिक करें।</p></details>
+    <details data-so="win" class="cristal"><summary>Windows कहता है कि प्रोग्राम पहचाना नहीं गया</summary><p>जब तक GameHub पर हस्ताक्षर नहीं हैं, यह सामान्य है। <b>अधिक जानकारी → फिर भी चलाएँ</b> पर क्लिक करें।</p></details>
     <details class="cristal"><summary>इसे कोई गेम क्यों नहीं मिलता?</summary><p>“गेम खोजें” पर क्लिक करें ताकि यह आपके स्टोर दोबारा जाँचे। अगर गेम बिना लॉन्चर वाला है, तो उसे “गेम जोड़ें” से जोड़ें या विकल्प → लाइब्रेरी में बताएँ कि किस फ़ोल्डर में आपके अलग से रखे गेम हैं।</p></details>
     <details class="cristal"><summary>इसे किसी गेम की सेव क्यों नहीं मिलती?</summary><p>डेटाबेस अभी शुरुआत ही कर रहा है। आप गेम के पेज पर हाथ से फ़ोल्डर जोड़ सकते हैं, या बस खेलें: GameHub सीख लेता है कि वह कहाँ सेव करता है और अगर आप साझा करते हैं, तो वह गेम दूसरे लोगों के PC पर अपने आप मिल जाएगा।</p></details>
     <details class="cristal"><summary>यह कौन-सा डेटा इकट्ठा करता है?</summary><p>सिर्फ़ तब, जब आप “Arlequin को बेहतर बनाने में मदद करें” चालू रखें: सेव के पाथ, आपके PC का हार्डवेयर और, अगर आप FPS मापते हैं, तो आपके सेशन का सार, हमेशा गुमनाम रूप से। विकल्प → प्राइवेसी और डेटा में आप चुनते हैं कि क्या साझा करना है। सब कुछ <a href="privacy-policy.html">प्राइवेसी पॉलिसी</a> में है।</p></details>
-    <details class="cristal"><summary>किसी गेम में HUD या क्रॉसहेयर नहीं दिखता</summary><p>गेम को बॉर्डरलेस/विंडो वाले फ़ुलस्क्रीन या बॉर्डरलेस विंडो पर सेट करें (एक्सक्लूसिव फ़ुलस्क्रीन में ये नहीं दिखते), जाँचें कि वे उस गेम के लिए चालू हैं और आपने उन्हें <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> या <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd> से छिपाया न हो।</p></details>
-    <details class="cristal"><summary>HUD तापमान की जगह “—” दिखाता है</summary><p>इस डेटा के लिए एक सेंसर प्रोग्राम खुला होना चाहिए: HWiNFO (“Shared Memory Support” के साथ, जो मुफ़्त संस्करण में हर 12 घंटे में बंद हो जाता है), LibreHardwareMonitor (उसके Remote Web Server के साथ) या MSI Afterburner। HWMonitor काम नहीं करता, क्योंकि वह अपना डेटा साझा नहीं करता। और जानकारी <a href="hud.html#datos">HUD और क्रॉसहेयर</a> में।</p></details>
-    <details class="cristal"><summary>मेरे FPS नहीं दिखते</summary><p>विकल्प → आपका PC में मापना चालू करें। पहली बार GameHub PresentMon डाउनलोड करता है और Windows का परफ़ॉर्मेंस डेटा पढ़ने की अनुमति माँग सकता है (आपको एक बार साइन आउट करके फिर साइन इन करना होगा)।</p></details>
-    <details class="cristal"><summary>क्या इससे एंटी-चीट में दिक्कत होती है?</summary><p>GameHub किसी गेम के अंदर नहीं घुसता: वह FPS बाहर से मापता है और HUD व क्रॉसहेयर गेम के ऊपर पारदर्शी विंडो हैं। फिर भी, टूर्नामेंट और कुछ प्रतिस्पर्धी मैचों में उनके नियम बाहरी क्रॉसहेयर पर रोक लगा सकते हैं।</p></details>
-    <details class="cristal"><summary>क्या यह Microsoft Store पर है?</summary><p>हाँ: <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">यह अब Microsoft Store पर है</a>। यह वही प्रोग्राम है, पर इस वेबसाइट वाले संस्करण को नई सुविधाएँ और सुधार पहले मिलते हैं: Store वाले संस्करण को ये थोड़ी देर से मिल सकते हैं, क्योंकि Microsoft हर संस्करण को जारी करने से पहले उसकी समीक्षा करता है। Store वाला संस्करण Store से अपडेट होता है और इस वेबसाइट वाला अपने आप।</p></details>
-    <details class="cristal"><summary>क्या यह Steam Deck या Linux पर चलता है?</summary><p><a href="index.html">होम पेज</a> पर Linux के लिए एक टेस्ट संस्करण (64-बिट AppImage) है: Nobara, Ubuntu 24.04, Arch और Fedora 43 पर, और बुनियादी चीज़ें Steam Deck पर आज़माया गया (इंस्टॉल होता है, अपने आप अपडेट होता है और Steam गेम खोलता है)। 2024 या उसके बाद की डिस्ट्रीब्यूशन चाहिए: Ubuntu 22.04, Debian 12 और Mint 21 पर नहीं चलता। क्या चलता है और क्या अभी नहीं: <a href='linux.html'>Linux और Steam Deck पर GameHub</a>।</p></details>
+    <details data-so="win" class="cristal"><summary>किसी गेम में HUD या क्रॉसहेयर नहीं दिखता</summary><p>गेम को बॉर्डरलेस/विंडो वाले फ़ुलस्क्रीन या बॉर्डरलेस विंडो पर सेट करें (एक्सक्लूसिव फ़ुलस्क्रीन में ये नहीं दिखते), जाँचें कि वे उस गेम के लिए चालू हैं और आपने उन्हें <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> या <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd> से छिपाया न हो।</p></details>
+    <details class="cristal" data-so="lin"><summary>किसी गेम में HUD या क्रॉसहेयर नहीं दिखता</summary><p>ये KDE, Hyprland और Sway पर चलते हैं; GNOME और X11 पर नहीं दिखते। देखें कि ये उस गेम के लिए चालू हैं और आपने इन्हें <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> या <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd> से छिपाया नहीं है (पहली बार आपका डेस्कटॉप इन शॉर्टकट के लिए अनुमति माँगता है)।</p></details>
+    <details data-so="win" class="cristal"><summary>HUD तापमान की जगह “—” दिखाता है</summary><p>इस डेटा के लिए एक सेंसर प्रोग्राम खुला होना चाहिए: HWiNFO (“Shared Memory Support” के साथ, जो मुफ़्त संस्करण में हर 12 घंटे में बंद हो जाता है), LibreHardwareMonitor (उसके Remote Web Server के साथ) या MSI Afterburner। HWMonitor काम नहीं करता, क्योंकि वह अपना डेटा साझा नहीं करता। और जानकारी <a href="hud.html#datos">HUD और क्रॉसहेयर</a> में।</p></details>
+    <details class="cristal" data-so="lin"><summary>HUD तापमान की जगह “—” दिखाता है</summary><p>Linux पर किसी दूसरे प्रोग्राम की ज़रूरत नहीं: GameHub सिस्टम के सेंसर पढ़ता है। अगर कोई रीडिंग नहीं दिखती, तो आपका हार्डवेयर या डिस्ट्रिब्यूशन उसे नहीं देता। Ryzen पर Fedora या Nobara के साथ «एडवांस्ड सेंसर» RAM का ब्योरा और पावर सीमाएँ जोड़ता है।</p></details>
+    <details data-so="win" class="cristal"><summary>मेरे FPS नहीं दिखते</summary><p>विकल्प → आपका PC में मापना चालू करें। पहली बार GameHub PresentMon डाउनलोड करता है और Windows का परफ़ॉर्मेंस डेटा पढ़ने की अनुमति माँग सकता है (आपको एक बार साइन आउट करके फिर साइन इन करना होगा)।</p></details>
+    <details class="cristal" data-so="lin"><summary>मेरे FPS नहीं दिखते</summary><p>विकल्प → आपका PC में «खेलते समय FPS मापें» चालू करें और गेम दोबारा खोलें। OpenGL वाले Steam गेम के लिए, Steam बंद रखकर गेम के पेज के «लॉन्च विकल्प» कार्ड में «OpenGL में FPS» भी चालू करें।</p></details>
+    <details data-so="win" class="cristal"><summary>क्या इससे एंटी-चीट में दिक्कत होती है?</summary><p>GameHub किसी गेम के अंदर नहीं घुसता: वह FPS बाहर से मापता है और HUD व क्रॉसहेयर गेम के ऊपर पारदर्शी विंडो हैं। फिर भी, टूर्नामेंट और कुछ प्रतिस्पर्धी मैचों में उनके नियम बाहरी क्रॉसहेयर पर रोक लगा सकते हैं।</p></details>
+    <details class="cristal" data-so="lin"><summary>क्या इससे एंटी-चीट में दिक्कत होती है?</summary><p>Linux पर FPS मापने के लिए GameHub गेम के अंदर एक छोटी लेयर लोड करता है (MangoHud की तरह); HUD और क्रॉसहेयर बाहर ही रहते हैं। इसे Counter-Strike 2 में बिना किसी VAC चेतावनी के आज़माया गया है, पर हर एंटी-चीट खुद तय करता है कि क्या मान्य है: भरोसा न हो तो «खेलते समय FPS मापें» बंद करें।</p></details>
+    <details data-so="win" class="cristal"><summary>क्या यह Microsoft Store पर है?</summary><p>हाँ: <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">यह अब Microsoft Store पर है</a>। यह वही प्रोग्राम है, पर इस वेबसाइट वाले संस्करण को नई सुविधाएँ और सुधार पहले मिलते हैं: Store वाले संस्करण को ये थोड़ी देर से मिल सकते हैं, क्योंकि Microsoft हर संस्करण को जारी करने से पहले उसकी समीक्षा करता है। Store वाला संस्करण Store से अपडेट होता है और इस वेबसाइट वाला अपने आप।</p></details>
+    <details data-so="win" class="cristal"><summary>क्या यह Steam Deck या Linux पर चलता है?</summary><p><a href="index.html">होम पेज</a> पर Linux के लिए एक टेस्ट संस्करण (64-बिट AppImage) है: Nobara, Ubuntu 24.04, Arch और Fedora 43 पर, और बुनियादी चीज़ें Steam Deck पर आज़माया गया (इंस्टॉल होता है, अपने आप अपडेट होता है और Steam गेम खोलता है)। 2024 या उसके बाद की डिस्ट्रीब्यूशन चाहिए: Ubuntu 22.04, Debian 12 और Mint 21 पर नहीं चलता। क्या चलता है और क्या अभी नहीं: <a href='linux.html'>Linux और Steam Deck पर GameHub</a>।</p></details>
+    <details class="cristal" data-so="lin"><summary>Steam Deck</summary><p>खुलता है, इंस्टॉल होता है, खुद अपडेट होता है, टच स्क्रीन के साथ अच्छा चलता है और आपके Steam गेम ढूंढकर खोलता है। HUD, SaveHub, ReplayHub, EmuHub और BenchHub वहाँ अभी आज़माए नहीं गए हैं। <a href='linux.html'>Linux और Steam Deck पर GameHub</a></p></details>
     <details class="cristal"><summary>क्या यह मेरी भाषा में उपलब्ध है?</summary><p>GameHub अंग्रेज़ी, स्पेनिश, सरलीकृत चीनी, रूसी, पुर्तगाली (ब्राज़ील), जर्मन, फ़्रेंच, इतालवी, जापानी, पोलिश, अरबी, कातालान, तुर्की, कोरियाई, यूक्रेनी, हिन्दी और थाई में है; यह Windows वाली भाषा चुनता है और आप इसे विकल्प में बदल सकते हैं। और भाषाएँ आएँगी।</p></details>
   </section>
 
@@ -104,9 +116,11 @@
 
   <div class="cristal final">
     <h2>आज़माकर देखेंगे?</h2>
-    <a class="boton neon" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">⬇ सीधा डाउनलोड</a>
-    <a class="boton fantasma tienda-ms" href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">🛍️ Microsoft Store से डाउनलोड करें</a>
-    <p class="nota">Windows 10 और 11 (64-बिट) · मुफ़्त · अपने-आप अपडेट होता है</p>
+    <a data-so="win" class="boton neon" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">⬇ सीधा डाउनलोड</a>
+    <a data-so="win" class="boton fantasma tienda-ms" href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">🛍️ Microsoft Store से डाउनलोड करें</a>
+    <p data-so="win" class="nota">Windows 10 और 11 (64-बिट) · मुफ़्त · अपने-आप अपडेट होता है</p>
+    <a data-so="lin" class="boton fantasma linux" style="--c: #f6c344" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Linux.AppImage">🐧 Linux के लिए डाउनलोड करें (बीटा)</a>
+    <p class="nota" data-so="lin">64-bit AppImage, हर डिस्ट्रीब्यूशन के लिए एक ही फ़ाइल · खोलते ही खुद इंस्टॉल होता है और खुद अपडेट होता है · मुफ़्त</p>
   </div>
 <footer data-pie></footer>
 </main>

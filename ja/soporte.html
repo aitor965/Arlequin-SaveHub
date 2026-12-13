@@ -51,17 +51,24 @@
       <a class="chip-indice" style="--c: var(--morado)" href="#preguntas">❓ よくある質問</a>
       <a class="chip-indice" style="--c: var(--azul)" href="#contacto">✉️ お問い合わせと不具合報告</a>
     </div>
+    <div class="selector-so" hidden>
+      <button type="button" data-elige="win">💻 Windows</button>
+      <button type="button" data-elige="lin">🐧 Linux · Steam Deck</button>
+    </div>
   </section>
   <section id="instalar" class="detalle">
     <div class="titulo-seccion" style="--c: var(--verde)">✦ インストール</div>
     <h2>1分で準備完了</h2>
     <div class="pasos">
-      <div class="cristal paso"><h3>ダウンロード</h3><p>このウェブサイトから<a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">Arlequin-GameHub-Setup.exe</a>をダウンロードするか、<a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">Microsoft Store</a>からインストールしてください。</p></div>
-      <div class="cristal paso"><h3>開く</h3><p>まだ署名されていないため、Windowsが警告を表示する場合があります。<b>詳細情報 → 実行</b>をクリックしてください。</p></div>
+      <div data-so="win" class="cristal paso"><h3>ダウンロード</h3><p>このウェブサイトから<a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">Arlequin-GameHub-Setup.exe</a>をダウンロードするか、<a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">Microsoft Store</a>からインストールしてください。</p></div>
+      <div class="cristal paso" data-so="lin"><h3>ダウンロード</h3><p><a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Linux.AppImage">Arlequin-GameHub-Linux.AppImage</a><br>64ビット AppImage、どのディストリビューションでもファイルはひとつ · 開くと自動でインストールされ、自動で更新 · 無料</p></div>
+      <div data-so="win" class="cristal paso"><h3>開く</h3><p>まだ署名されていないため、Windowsが警告を表示する場合があります。<b>詳細情報 → 実行</b>をクリックしてください。</p></div>
+      <div class="cristal paso" data-so="lin"><h3>開く</h3><p>実行を許可します。KDE と Steam Deck ではダブルクリック時に確認されます。GNOME では右クリック → プロパティ → 「プログラムとして実行を許可」。 ダブルクリックで開くと、GameHub がホームフォルダーに自動でインストールされ、メニューとデスクトップにアイコンが追加されます。 Steam Deck では、すべてデスクトップモードで行います(STEAM ボタン → 電源 → デスクトップに切り替え)。</p></div>
       <div class="cristal paso"><h3>リストを確認</h3><p>初回は、見つかったゲームがストアごとに表示されるので、ゲームではないものがあれば削除できます。</p></div>
       <div class="cristal paso"><h3>プレイ</h3><p>セーブデータのバックアップ先を選び、必要ならクラウドを接続してください。それ以降は自動で更新されます。</p></div>
     </div>
-    <p class="nota">動作環境:64ビット版のWindows 10または11。アンインストールは、Windowsの設定 → アプリ → Arlequin GameHubから行えます。セーブデータのバックアップは、そのフォルダーに残ります。</p>
+    <p data-so="win" class="nota">動作環境:64ビット版のWindows 10または11。アンインストールは、Windowsの設定 → アプリ → Arlequin GameHubから行えます。セーブデータのバックアップは、そのフォルダーに残ります。</p>
+    <p class="nota" data-so="lin"><b>ベータ版です。</b> Nobara（KDE、Wayland、AMD のグラフィック）とUbuntu 24.04、Arch、Fedora 43で確認済み。2024年以降のディストリビューションが必要です(Ubuntu 22.04、Debian 12、Mint 21では動きません)。ほかのデスクトップやグラフィックカードでは不具合が起きるかもしれません。そのときは<a href='soporte.html#contacto'>教えてください</a>。 アンインストール方法: オプション → 一般 → アンインストール。</p>
   </section>
 
   <section id="preguntas" class="detalle">
@@ -69,16 +76,21 @@
     <h2>よく聞かれること</h2>
     <details class="cristal"><summary>本当に無料ですか?</summary><p>はい。ArlequinFreeはずっと無料で、広告もありません。ArlequinProは、公開されたあともオプションです。違いは<a href="pro.html">FreeとPro</a>をご覧ください。</p></details>
     <details class="cristal"><summary>SteamやEpicなどのパスワードを聞かれますか?</summary><p>いいえ、決して聞きません。GameHubは、PCにすでにあるゲームを読み取り、各ゲームをそれぞれのランチャーで起動します。クラウドについては、Google、Microsoft、Dropboxの公式ページでサインインするので、GameHubがパスワードを見ることはありません。</p></details>
-    <details class="cristal"><summary>Windowsに「認識されないプログラム」と表示されます</summary><p>GameHubがまだ署名されていない間は正常な動作です。<b>詳細情報 → 実行</b>をクリックしてください。</p></details>
+    <details data-so="win" class="cristal"><summary>Windowsに「認識されないプログラム」と表示されます</summary><p>GameHubがまだ署名されていない間は正常な動作です。<b>詳細情報 → 実行</b>をクリックしてください。</p></details>
     <details class="cristal"><summary>ゲームが見つからないのはなぜですか?</summary><p>「ゲームを検索」をクリックして、ストアをもう一度確認させてください。ランチャーのないゲームの場合は、「ゲームを追加」で追加するか、オプション → ライブラリで、バラバラのゲームが入っているフォルダーを指定してください。</p></details>
     <details class="cristal"><summary>ゲームのセーブデータが見つからないのはなぜですか?</summary><p>データベースはまだ始まったばかりです。ゲームのページでフォルダーを手動で追加するか、そのままプレイしてください。GameHubが保存場所を学習し、共有をオンにしていれば、そのゲームは他の人のPCでも自動で見つかるようになります。</p></details>
     <details class="cristal"><summary>どんなデータを収集しますか?</summary><p>「Arlequinの改善に協力」をオンにしている場合のみ、セーブの保存先、PCのハードウェア、FPSを測定している場合はセッションの概要を、常に匿名で収集します。オプション → プライバシーとデータで、共有する内容を選べます。すべて<a href="privacy-policy.html">プライバシーポリシー</a>に記載しています。</p></details>
-    <details class="cristal"><summary>ゲームでHUDやクロスヘアが表示されません</summary><p>ゲームをボーダーレス/ウィンドウ化フルスクリーン、またはボーダーレスウィンドウに設定してください(排他的フルスクリーンでは表示されません)。そのゲームでオンになっていることと、<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd>や<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd>で非表示にしていないことも確認してください。</p></details>
-    <details class="cristal"><summary>HUDの温度が「—」と表示されます</summary><p>このデータには、センサープログラムを開いておく必要があります。HWiNFO(「Shared Memory Support」付き。無料版では12時間ごとにオフになります)、LibreHardwareMonitor(Remote Web Server付き)、MSI Afterburnerが使えます。HWMonitorは、データを共有しないため使えません。詳しくは<a href="hud.html#datos">HUDとクロスヘア</a>をご覧ください。</p></details>
-    <details class="cristal"><summary>FPSが表示されません</summary><p>オプション → あなたのPCで測定をオンにしてください。初回は、GameHubがPresentMonをダウンロードし、Windowsのパフォーマンスデータを読み取る許可を求める場合があります(一度サインアウトして再度サインインが必要です)。</p></details>
-    <details class="cristal"><summary>アンチチートと問題を起こしませんか?</summary><p>GameHubはゲームの中には入り込みません。FPSは外部から測定し、HUDとクロスヘアはゲームの上に重ねる透明なウィンドウです。それでも、大会や一部の対戦では、ルールで外部クロスヘアが禁止されている場合があります。</p></details>
-    <details class="cristal"><summary>Microsoft Storeにありますか?</summary><p>はい。<a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">Microsoft Storeで配信中です</a>。同じプログラムですが、新機能や改善はこのウェブサイトの版が先に届きます。Microsoftが各バージョンを審査してから公開するため、Store版は少し遅れる場合があります。Store版はStoreが更新し、このウェブサイトの版は自動で更新されます。</p></details>
-    <details class="cristal"><summary>Steam DeckやLinuxで動きますか?</summary><p><a href="index.html">ホームページ</a>にLinux向けのテスト版(64ビットAppImage)があります。Nobara、Ubuntu 24.04、Arch、Fedora 43で動作確認し、Steam Deckでも基本(インストール、自動更新、Steamゲームの起動)を確認済みです。2024年以降のディストリビューションが必要です(Ubuntu 22.04、Debian 12、Mint 21では動きません)。 使えるものとまだ使えないものは<a href='linux.html'>Linux と Steam Deck の GameHub</a>で。</p></details>
+    <details data-so="win" class="cristal"><summary>ゲームでHUDやクロスヘアが表示されません</summary><p>ゲームをボーダーレス/ウィンドウ化フルスクリーン、またはボーダーレスウィンドウに設定してください(排他的フルスクリーンでは表示されません)。そのゲームでオンになっていることと、<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd>や<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd>で非表示にしていないことも確認してください。</p></details>
+    <details class="cristal" data-so="lin"><summary>ゲームでHUDやクロスヘアが表示されません</summary><p>KDE、Hyprland、Sway で動作します。GNOME と X11 では表示されません。そのゲームで有効になっているか、<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> や <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd> で非表示にしていないか確認してください(初回は、これらのショートカットの許可をデスクトップが求めます)。</p></details>
+    <details data-so="win" class="cristal"><summary>HUDの温度が「—」と表示されます</summary><p>このデータには、センサープログラムを開いておく必要があります。HWiNFO(「Shared Memory Support」付き。無料版では12時間ごとにオフになります)、LibreHardwareMonitor(Remote Web Server付き)、MSI Afterburnerが使えます。HWMonitorは、データを共有しないため使えません。詳しくは<a href="hud.html#datos">HUDとクロスヘア</a>をご覧ください。</p></details>
+    <details class="cristal" data-so="lin"><summary>HUDの温度が「—」と表示されます</summary><p>Linux では別のプログラムは不要です。GameHub がシステムのセンサーを読み取ります。表示されない項目は、お使いの機器やディストリビューションが提供していないものです。Ryzen で Fedora か Nobara を使っている場合は、「高度なセンサー」でメモリの詳細と電力制限も表示されます。</p></details>
+    <details data-so="win" class="cristal"><summary>FPSが表示されません</summary><p>オプション → あなたのPCで測定をオンにしてください。初回は、GameHubがPresentMonをダウンロードし、Windowsのパフォーマンスデータを読み取る許可を求める場合があります(一度サインアウトして再度サインインが必要です)。</p></details>
+    <details class="cristal" data-so="lin"><summary>FPSが表示されません</summary><p>オプション → あなたのPC で「プレイ中にFPSを計測」をオンにして、ゲームを起動し直してください。OpenGL を使う Steam のゲームは、Steam を終了した状態で、ゲームのページの「起動オプション」カードにある「OpenGLのFPS」もオンにします。</p></details>
+    <details data-so="win" class="cristal"><summary>アンチチートと問題を起こしませんか?</summary><p>GameHubはゲームの中には入り込みません。FPSは外部から測定し、HUDとクロスヘアはゲームの上に重ねる透明なウィンドウです。それでも、大会や一部の対戦では、ルールで外部クロスヘアが禁止されている場合があります。</p></details>
+    <details class="cristal" data-so="lin"><summary>アンチチートと問題を起こしませんか?</summary><p>Linux では FPS を測定するために、GameHub がゲーム内に小さなレイヤーを読み込みます(MangoHud と同様)。HUD と照準はゲームの外側にあります。Counter-Strike 2 では VAC の警告は出ませんでしたが、何を許可するかはアンチチートごとに異なります。不安な場合は「プレイ中にFPSを計測」をオフにしてください。</p></details>
+    <details data-so="win" class="cristal"><summary>Microsoft Storeにありますか?</summary><p>はい。<a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">Microsoft Storeで配信中です</a>。同じプログラムですが、新機能や改善はこのウェブサイトの版が先に届きます。Microsoftが各バージョンを審査してから公開するため、Store版は少し遅れる場合があります。Store版はStoreが更新し、このウェブサイトの版は自動で更新されます。</p></details>
+    <details data-so="win" class="cristal"><summary>Steam DeckやLinuxで動きますか?</summary><p><a href="index.html">ホームページ</a>にLinux向けのテスト版(64ビットAppImage)があります。Nobara、Ubuntu 24.04、Arch、Fedora 43で動作確認し、Steam Deckでも基本(インストール、自動更新、Steamゲームの起動)を確認済みです。2024年以降のディストリビューションが必要です(Ubuntu 22.04、Debian 12、Mint 21では動きません)。 使えるものとまだ使えないものは<a href='linux.html'>Linux と Steam Deck の GameHub</a>で。</p></details>
+    <details class="cristal" data-so="lin"><summary>Steam Deck</summary><p>起動、インストール、自動更新ができ、タッチ操作も快適で、Steam のゲームを見つけて起動できます。 HUD、SaveHub、ReplayHub、EmuHub、BenchHub はまだ試していません。 <a href='linux.html'>Linux と Steam Deck の GameHub</a></p></details>
     <details class="cristal"><summary>自分の言語で使えますか?</summary><p>GameHubは英語、スペイン語、簡体字中国語、ロシア語、ポルトガル語(ブラジル)、ドイツ語、フランス語、イタリア語、日本語、ポーランド語、アラビア語、カタルーニャ語、トルコ語、韓国語、ウクライナ語、ヒンディー語、タイ語に対応しています。言語はWindowsの設定から自動で選ばれ、オプションで変更できます。今後も言語を増やしていきます。</p></details>
   </section>
 
@@ -104,9 +116,11 @@
 
   <div class="cristal final">
     <h2>試してみませんか？</h2>
-    <a class="boton neon" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">⬇ 直接ダウンロード</a>
-    <a class="boton fantasma tienda-ms" href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">🛍️ Microsoft Storeからダウンロード</a>
-    <p class="nota">Windows 10・11（64ビット）· 無料 · 自動で更新</p>
+    <a data-so="win" class="boton neon" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">⬇ 直接ダウンロード</a>
+    <a data-so="win" class="boton fantasma tienda-ms" href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">🛍️ Microsoft Storeからダウンロード</a>
+    <p data-so="win" class="nota">Windows 10・11（64ビット）· 無料 · 自動で更新</p>
+    <a data-so="lin" class="boton fantasma linux" style="--c: #f6c344" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Linux.AppImage">🐧 Linux版をダウンロード(ベータ)</a>
+    <p class="nota" data-so="lin">64ビット AppImage、どのディストリビューションでもファイルはひとつ · 開くと自動でインストールされ、自動で更新 · 無料</p>
   </div>
 <footer data-pie></footer>
 </main>

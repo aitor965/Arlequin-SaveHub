@@ -51,17 +51,24 @@
       <a class="chip-indice" style="--c: var(--morado)" href="#preguntas">❓ Запитання</a>
       <a class="chip-indice" style="--c: var(--azul)" href="#contacto">✉️ Контакти й помилки</a>
     </div>
+    <div class="selector-so" hidden>
+      <button type="button" data-elige="win">💻 Windows</button>
+      <button type="button" data-elige="lin">🐧 Linux · Steam Deck</button>
+    </div>
   </section>
   <section id="instalar" class="detalle">
     <div class="titulo-seccion" style="--c: var(--verde)">✦ Встановлення</div>
     <h2>Готово за хвилину</h2>
     <div class="pasos">
-      <div class="cristal paso"><h3>Завантажте його</h3><p><a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">Arlequin-GameHub-Setup.exe</a> з цього сайту або встановіть його з <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">Microsoft Store</a>.</p></div>
-      <div class="cristal paso"><h3>Відкрийте його</h3><p>Оскільки його ще не підписано, Windows може попередити вас: натисніть <b>Докладніше → Усе одно виконати</b>.</p></div>
+      <div data-so="win" class="cristal paso"><h3>Завантажте його</h3><p><a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">Arlequin-GameHub-Setup.exe</a> з цього сайту або встановіть його з <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">Microsoft Store</a>.</p></div>
+      <div class="cristal paso" data-so="lin"><h3>Завантажте його</h3><p><a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Linux.AppImage">Arlequin-GameHub-Linux.AppImage</a><br>64-бітний AppImage, один файл для будь-якого дистрибутива · Сам встановлюється під час відкриття й сам оновлюється · Безкоштовно</p></div>
+      <div data-so="win" class="cristal paso"><h3>Відкрийте його</h3><p>Оскільки його ще не підписано, Windows може попередити вас: натисніть <b>Докладніше → Усе одно виконати</b>.</p></div>
+      <div class="cristal paso" data-so="lin"><h3>Відкрийте його</h3><p>Дозвольте запуск: у KDE і на Steam Deck про це запитають під час подвійного клацання; у GNOME — правий клац → Властивості → «Дозволити запуск як програми». Відкрийте подвійним клацанням: GameHub сам встановиться у вашу домашню теку й додасть значок у меню та на стільницю. На Steam Deck робіть усе це в режимі стільниці (кнопка STEAM → Живлення → Перейти до стільниці).</p></div>
       <div class="cristal paso"><h3>Перевірте свій список</h3><p>Вперше він покаже вам знайдені ігри за магазинами, щоб ви могли прибрати все, що не є грою.</p></div>
       <div class="cristal paso"><h3>Грайте</h3><p>Виберіть, де зберігати резервні копії ваших збережень, і, якщо хочете, підключіть свою хмару. Відтоді він оновлюється сам.</p></div>
     </div>
-    <p class="nota">Вимоги: 64-бітна Windows 10 або 11. Щоб видалити його: Параметри Windows → Застосунки → Arlequin GameHub. Резервні копії ваших збережень залишаються у своїй папці.</p>
+    <p data-so="win" class="nota">Вимоги: 64-бітна Windows 10 або 11. Щоб видалити його: Параметри Windows → Застосунки → Arlequin GameHub. Резервні копії ваших збережень залишаються у своїй папці.</p>
+    <p class="nota" data-so="lin"><b>Це бета.</b> Перевірено на Nobara (KDE, Wayland, відеокарта AMD), а також на Ubuntu 24.04, Arch і Fedora 43. Потрібен дистрибутив 2024 року або новіший (на Ubuntu 22.04, Debian 12 і Mint 21 не працює). З іншими середовищами чи відеокартами можливі збої: якщо так станеться, <a href='soporte.html#contacto'>напишіть мені</a>. Щоб видалити: Параметри → Загальні → Видалити.</p>
   </section>
 
   <section id="preguntas" class="detalle">
@@ -69,16 +76,21 @@
     <h2>Що зазвичай запитують</h2>
     <details class="cristal"><summary>Він справді безкоштовний?</summary><p>Так. ArlequinFree безкоштовний назавжди й без реклами. ArlequinPro, коли вийде, буде необов’язковим. Різницю дивіться в розділі <a href="pro.html">Free і Pro</a>.</p></details>
     <details class="cristal"><summary>Чи просить він мої паролі від Steam, Epic…?</summary><p>Ні, ніколи. GameHub читає ігри, які вже є на вашому ПК, і запускає кожну гру з її власного лаунчера. Для хмари ви входите на офіційній сторінці Google, Microsoft або Dropbox, а GameHub не бачить ваш пароль.</p></details>
-    <details class="cristal"><summary>Windows пише, що програму не розпізнано</summary><p>Це нормально, поки GameHub не підписано. Натисніть <b>Докладніше → Усе одно виконати</b>.</p></details>
+    <details data-so="win" class="cristal"><summary>Windows пише, що програму не розпізнано</summary><p>Це нормально, поки GameHub не підписано. Натисніть <b>Докладніше → Усе одно виконати</b>.</p></details>
     <details class="cristal"><summary>Чому він не знаходить гру?</summary><p>Натисніть «Знайти ігри», щоб він знову перевірив ваші магазини. Якщо це гра без лаунчера, додайте її через «Додати гру» або вкажіть у Параметри → Бібліотека, у якій папці лежать ваші окремі ігри.</p></details>
     <details class="cristal"><summary>Чому він не знаходить збереження гри?</summary><p>База даних тільки починає наповнюватися. Ви можете додати папку вручну на сторінці гри або просто пограти: GameHub дізнається, де гра зберігається, і, якщо ви ділитеся даними, цю гру самі знаходитимуть на ПК інших людей.</p></details>
     <details class="cristal"><summary>Які дані він збирає?</summary><p>Лише якщо ви залишите увімкненим «Допомогти покращити Arlequin»: шляхи збережень, обладнання вашого ПК і, якщо ви вимірюєте FPS, підсумок ваших сеансів — завжди анонімно. У Параметри → Приватність і дані ви вибираєте, чим ділитися. Усе це описано в <a href="privacy-policy.html">політиці конфіденційності</a>.</p></details>
-    <details class="cristal"><summary>HUD або приціл не відображається в грі</summary><p>Увімкніть у грі повноекранний режим без рамки/віконний або вікно без рамки (в ексклюзивному повноекранному режимі вони не відображаються), перевірте, що вони ввімкнені для цієї гри та що ви не сховали їх за допомогою <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> або <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd>.</p></details>
-    <details class="cristal"><summary>HUD показує «—» замість температур</summary><p>Для цих даних потрібна відкрита програма датчиків: HWiNFO (з «Shared Memory Support», який у безкоштовній версії вимикається кожні 12 годин), LibreHardwareMonitor (з його Remote Web Server) або MSI Afterburner. HWMonitor не підходить, бо не ділиться своїми даними. Докладніше — у розділі <a href="hud.html#datos">HUD і приціл</a>.</p></details>
-    <details class="cristal"><summary>Мої FPS не відображаються</summary><p>Увімкніть вимірювання в Параметри → Ваш ПК. Вперше GameHub завантажує PresentMon і може попросити дозвіл на читання даних про продуктивність Windows (потрібно один раз вийти з системи й увійти знову).</p></details>
-    <details class="cristal"><summary>Чи не створює він проблем з античітами?</summary><p>GameHub не втручається в жодну гру: він вимірює FPS ззовні, а HUD і приціл — це прозорі вікна поверх гри. Проте на турнірах і в деяких змагальних матчах зовнішні приціли можуть бути заборонені їхніми правилами.</p></details>
-    <details class="cristal"><summary>Чи є він у Microsoft Store?</summary><p>Так: <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">він уже є в Microsoft Store</a>. Це та сама програма, але версія з цього сайту отримує нові функції й покращення першою: версія зі Store може отримувати їх трохи довше, бо Microsoft перевіряє кожну версію перед випуском. Версію зі Store оновлює Store, а версія з цього сайту оновлюється сама.</p></details>
-    <details class="cristal"><summary>Чи працює він на Steam Deck або Linux?</summary><p>Для Linux є тестова версія (64-бітний AppImage) на <a href="index.html">головній сторінці</a>: перевірена на Nobara, Ubuntu 24.04, Arch і Fedora 43, а основне — на Steam Deck (встановлюється, оновлюється й запускає ігри Steam). Потрібен дистрибутив 2024 року або новіший: на Ubuntu 22.04, Debian 12 і Mint 21 не працює. Що працює, а що ще ні: <a href='linux.html'>GameHub на Linux і Steam Deck</a>.</p></details>
+    <details data-so="win" class="cristal"><summary>HUD або приціл не відображається в грі</summary><p>Увімкніть у грі повноекранний режим без рамки/віконний або вікно без рамки (в ексклюзивному повноекранному режимі вони не відображаються), перевірте, що вони ввімкнені для цієї гри та що ви не сховали їх за допомогою <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> або <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd>.</p></details>
+    <details class="cristal" data-so="lin"><summary>HUD або приціл не відображається в грі</summary><p>Вони працюють у KDE, Hyprland і Sway; у GNOME та X11 не відображаються. Перевірте, що їх увімкнено для цієї гри і що ви не сховали їх клавішами <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> або <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd> (уперше стільниця попросить дозвіл на ці сполучення).</p></details>
+    <details data-so="win" class="cristal"><summary>HUD показує «—» замість температур</summary><p>Для цих даних потрібна відкрита програма датчиків: HWiNFO (з «Shared Memory Support», який у безкоштовній версії вимикається кожні 12 годин), LibreHardwareMonitor (з його Remote Web Server) або MSI Afterburner. HWMonitor не підходить, бо не ділиться своїми даними. Докладніше — у розділі <a href="hud.html#datos">HUD і приціл</a>.</p></details>
+    <details class="cristal" data-so="lin"><summary>HUD показує «—» замість температур</summary><p>У Linux інша програма не потрібна: GameHub читає датчики системи. Якщо якогось показника немає, його не надає ваше обладнання або дистрибутив. На Ryzen із Fedora чи Nobara «Розширені датчики» додають дані про пам’ять і ліміти споживання.</p></details>
+    <details data-so="win" class="cristal"><summary>Мої FPS не відображаються</summary><p>Увімкніть вимірювання в Параметри → Ваш ПК. Вперше GameHub завантажує PresentMon і може попросити дозвіл на читання даних про продуктивність Windows (потрібно один раз вийти з системи й увійти знову).</p></details>
+    <details class="cristal" data-so="lin"><summary>Мої FPS не відображаються</summary><p>Увімкніть «Вимірювати FPS під час гри» у «Параметри → Ваш ПК» і запустіть гру знову. Для гри зі Steam на OpenGL увімкніть ще «FPS в OpenGL» на картці «Параметри запуску» на сторінці гри, коли Steam закрито.</p></details>
+    <details data-so="win" class="cristal"><summary>Чи не створює він проблем з античітами?</summary><p>GameHub не втручається в жодну гру: він вимірює FPS ззовні, а HUD і приціл — це прозорі вікна поверх гри. Проте на турнірах і в деяких змагальних матчах зовнішні приціли можуть бути заборонені їхніми правилами.</p></details>
+    <details class="cristal" data-so="lin"><summary>Чи не створює він проблем з античітами?</summary><p>У Linux, щоб вимірювати FPS, GameHub завантажує в гру невеликий шар (як MangoHud); HUD і приціл залишаються зовні. Це пробували в Counter-Strike 2 без попереджень VAC, але кожен античит сам вирішує, що дозволено: якщо сумніваєтеся, вимкніть «Вимірювати FPS під час гри».</p></details>
+    <details data-so="win" class="cristal"><summary>Чи є він у Microsoft Store?</summary><p>Так: <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">він уже є в Microsoft Store</a>. Це та сама програма, але версія з цього сайту отримує нові функції й покращення першою: версія зі Store може отримувати їх трохи довше, бо Microsoft перевіряє кожну версію перед випуском. Версію зі Store оновлює Store, а версія з цього сайту оновлюється сама.</p></details>
+    <details data-so="win" class="cristal"><summary>Чи працює він на Steam Deck або Linux?</summary><p>Для Linux є тестова версія (64-бітний AppImage) на <a href="index.html">головній сторінці</a>: перевірена на Nobara, Ubuntu 24.04, Arch і Fedora 43, а основне — на Steam Deck (встановлюється, оновлюється й запускає ігри Steam). Потрібен дистрибутив 2024 року або новіший: на Ubuntu 22.04, Debian 12 і Mint 21 не працює. Що працює, а що ще ні: <a href='linux.html'>GameHub на Linux і Steam Deck</a>.</p></details>
+    <details class="cristal" data-so="lin"><summary>Steam Deck</summary><p>Відкривається, встановлюється, сам оновлюється, добре працює із сенсорним екраном, знаходить і запускає ваші ігри зі Steam. HUD, SaveHub, ReplayHub, EmuHub і BenchHub там ще не перевірялися. <a href='linux.html'>GameHub на Linux і Steam Deck</a></p></details>
     <details class="cristal"><summary>Чи є він моєю мовою?</summary><p>GameHub доступний англійською, іспанською, спрощеною китайською, російською, португальською (Бразилія), німецькою, французькою, італійською, японською, польською, арабською, каталанською, турецькою, корейською, українською, гінді та тайською; він вибирає мову з Windows, а змінити її можна в параметрах. Згодом з’являться й інші мови.</p></details>
   </section>
 
@@ -104,9 +116,11 @@
 
   <div class="cristal final">
     <h2>Спробуєте?</h2>
-    <a class="boton neon" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">⬇ Пряме завантаження</a>
-    <a class="boton fantasma tienda-ms" href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">🛍️ Завантажити з Microsoft Store</a>
-    <p class="nota">Windows 10 і 11 (64-бітні) · Безкоштовно · Оновлюється сам</p>
+    <a data-so="win" class="boton neon" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">⬇ Пряме завантаження</a>
+    <a data-so="win" class="boton fantasma tienda-ms" href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">🛍️ Завантажити з Microsoft Store</a>
+    <p data-so="win" class="nota">Windows 10 і 11 (64-бітні) · Безкоштовно · Оновлюється сам</p>
+    <a data-so="lin" class="boton fantasma linux" style="--c: #f6c344" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Linux.AppImage">🐧 Завантажити для Linux (бета)</a>
+    <p class="nota" data-so="lin">64-бітний AppImage, один файл для будь-якого дистрибутива · Сам встановлюється під час відкриття й сам оновлюється · Безкоштовно</p>
   </div>
 <footer data-pie></footer>
 </main>

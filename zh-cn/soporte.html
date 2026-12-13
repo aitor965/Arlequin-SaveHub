@@ -51,17 +51,24 @@
       <a class="chip-indice" style="--c: var(--morado)" href="#preguntas">❓ 常见问题</a>
       <a class="chip-indice" style="--c: var(--azul)" href="#contacto">✉️ 联系和报告错误</a>
     </div>
+    <div class="selector-so" hidden>
+      <button type="button" data-elige="win">💻 Windows</button>
+      <button type="button" data-elige="lin">🐧 Linux · Steam Deck</button>
+    </div>
   </section>
   <section id="instalar" class="detalle">
     <div class="titulo-seccion" style="--c: var(--verde)">✦ 安装</div>
     <h2>一分钟就绪</h2>
     <div class="pasos">
-      <div class="cristal paso"><h3>下载</h3><p>从本网站下载 <a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">Arlequin-GameHub-Setup.exe</a>，或从 <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">Microsoft Store</a> 安装。</p></div>
-      <div class="cristal paso"><h3>打开</h3><p>由于尚未签名，Windows 可能会提示你：点击<b>更多信息 → 仍要运行</b>。</p></div>
+      <div data-so="win" class="cristal paso"><h3>下载</h3><p>从本网站下载 <a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">Arlequin-GameHub-Setup.exe</a>，或从 <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">Microsoft Store</a> 安装。</p></div>
+      <div class="cristal paso" data-so="lin"><h3>下载</h3><p><a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Linux.AppImage">Arlequin-GameHub-Linux.AppImage</a><br>64 位 AppImage，一个文件适用于任何发行版 · 打开即自动安装并自动更新 · 免费</p></div>
+      <div data-so="win" class="cristal paso"><h3>打开</h3><p>由于尚未签名，Windows 可能会提示你：点击<b>更多信息 → 仍要运行</b>。</p></div>
+      <div class="cristal paso" data-so="lin"><h3>打开</h3><p>允许它运行：在 KDE 和 Steam Deck 上，双击时会询问你；在 GNOME 上，右键单击 → 属性 → “允许作为程序执行”。 双击打开：GameHub 会自行安装到你的个人文件夹，并在菜单和桌面添加图标。 在 Steam Deck 上，请在桌面模式下完成这些步骤（STEAM 键 → 电源 → 切换至桌面模式）。</p></div>
       <div class="cristal paso"><h3>检查你的列表</h3><p>第一次运行时，它会按商店列出找到的游戏，方便你移除不是游戏的项目。</p></div>
       <div class="cristal paso"><h3>开始游戏</h3><p>选择存档备份的保存位置，如果你愿意，还可以连接你的云盘。此后它会自动更新。</p></div>
     </div>
-    <p class="nota">系统要求：64 位 Windows 10 或 11。如需卸载：Windows 设置 → 应用 → Arlequin GameHub。你的存档备份会保留在原文件夹中。</p>
+    <p data-so="win" class="nota">系统要求：64 位 Windows 10 或 11。如需卸载：Windows 设置 → 应用 → Arlequin GameHub。你的存档备份会保留在原文件夹中。</p>
+    <p class="nota" data-so="lin"><b>这是 beta 版。</b> 已在 Nobara（KDE、Wayland、AMD 显卡）以及 Ubuntu 24.04、Arch 和 Fedora 43 上测试。需要 2024 年或更新的发行版（在 Ubuntu 22.04、Debian 12、Mint 21 上无法运行）。在其他桌面环境或显卡上可能出错：如果遇到问题，<a href='soporte.html#contacto'>请告诉我</a>。 卸载方法：选项 → 常规 → 卸载。</p>
   </section>
 
   <section id="preguntas" class="detalle">
@@ -69,16 +76,21 @@
     <h2>大家经常问的问题</h2>
     <details class="cristal"><summary>真的免费吗？</summary><p>是的。ArlequinFree 永久免费且无广告。ArlequinPro 推出后将是可选的。区别见 <a href="pro.html">Free 和 Pro</a>。</p></details>
     <details class="cristal"><summary>它会索要我的 Steam、Epic……密码吗？</summary><p>不会，永远不会。GameHub 读取你电脑上已有的游戏，并用各自的启动器打开每个游戏。至于云盘，你需要在 Google、Microsoft 或 Dropbox 的官方页面上登录，GameHub 看不到你的密码。</p></details>
-    <details class="cristal"><summary>Windows 提示无法识别该程序</summary><p>在 GameHub 尚未签名期间，这是正常的。点击<b>更多信息 → 仍要运行</b>。</p></details>
+    <details data-so="win" class="cristal"><summary>Windows 提示无法识别该程序</summary><p>在 GameHub 尚未签名期间，这是正常的。点击<b>更多信息 → 仍要运行</b>。</p></details>
     <details class="cristal"><summary>为什么找不到某个游戏？</summary><p>点击“查找游戏”让它重新检查你的商店。如果是没有启动器的游戏，可以用“添加游戏”添加，或者在 选项 → 游戏库 中告诉它你存放独立游戏的文件夹。</p></details>
     <details class="cristal"><summary>为什么找不到某个游戏的存档？</summary><p>数据库才刚刚起步。你可以在游戏详情页中手动添加文件夹，或者直接玩：GameHub 会学会它的存档位置；如果你选择分享，其他人的电脑也能自动找到该游戏的存档。</p></details>
     <details class="cristal"><summary>它会收集哪些数据？</summary><p>只有在你开启“帮助改进 Arlequin”时才会收集：存档路径、你电脑的硬件，以及（如果你测量了 FPS）你的游戏数据摘要，始终是匿名的。在 选项 → 隐私和数据 中你可以选择分享什么。详情见<a href="privacy-policy.html">隐私政策</a>。</p></details>
-    <details class="cristal"><summary>HUD 或准星在某个游戏中不显示</summary><p>将游戏设置为无边框/窗口化全屏或无边框窗口（在独占全屏模式下不会显示），检查是否为该游戏开启了它们，以及是否用 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> 或 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd> 将其隐藏了。</p></details>
-    <details class="cristal"><summary>HUD 中的温度显示为“—”</summary><p>这些数据需要打开一个传感器程序：HWiNFO（开启“Shared Memory Support”，免费版每 12 小时会关闭一次）、LibreHardwareMonitor（开启其 Remote Web Server）或 MSI Afterburner。HWMonitor 无法使用，因为它不共享数据。更多信息见 <a href="hud.html#datos">HUD 和准星</a>。</p></details>
-    <details class="cristal"><summary>我的 FPS 没有显示</summary><p>在 选项 → 你的电脑 中开启测量。第一次使用时，GameHub 会下载 PresentMon，并可能请求读取 Windows 性能数据的权限（需要注销并重新登录一次）。</p></details>
-    <details class="cristal"><summary>会和反作弊产生问题吗？</summary><p>GameHub 不会进入任何游戏内部：它从外部测量 FPS，HUD 和准星是位于游戏上方的透明窗口。即便如此，在锦标赛和部分竞技比赛中，其规则可能禁止使用外部准星。</p></details>
-    <details class="cristal"><summary>在 Microsoft Store 上有吗？</summary><p>是的：<a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">现已上架 Microsoft Store</a>。两者是同一个程序，但本网站的版本会更早获得新功能和改进：Store 版本可能会稍晚一些，因为 Microsoft 会在发布前审核每个版本。Store 版本通过 Store 更新，本网站的版本会自动更新。</p></details>
-    <details class="cristal"><summary>支持 Steam Deck 或 Linux 吗？</summary><p>Linux 有一个测试版（64 位 AppImage），在<a href="index.html">首页</a>下载：已在 Nobara、Ubuntu 24.04、Arch 和 Fedora 43 上测试，并在 Steam Deck 上测试了基本功能（安装、自动更新、打开 Steam 游戏）。需要 2024 年或更新的发行版：在 Ubuntu 22.04、Debian 12、Mint 21 上无法运行。 哪些能用、哪些还不行：<a href='linux.html'>Linux 和 Steam Deck 上的 GameHub</a>。</p></details>
+    <details data-so="win" class="cristal"><summary>HUD 或准星在某个游戏中不显示</summary><p>将游戏设置为无边框/窗口化全屏或无边框窗口（在独占全屏模式下不会显示），检查是否为该游戏开启了它们，以及是否用 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> 或 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd> 将其隐藏了。</p></details>
+    <details class="cristal" data-so="lin"><summary>HUD 或准星在某个游戏中不显示</summary><p>它们支持 KDE、Hyprland 和 Sway；在 GNOME 和 X11 上不会显示。请确认已为该游戏启用，并且没有用 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> 或 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd> 将其隐藏（首次使用时，桌面会请求这些快捷键的权限）。</p></details>
+    <details data-so="win" class="cristal"><summary>HUD 中的温度显示为“—”</summary><p>这些数据需要打开一个传感器程序：HWiNFO（开启“Shared Memory Support”，免费版每 12 小时会关闭一次）、LibreHardwareMonitor（开启其 Remote Web Server）或 MSI Afterburner。HWMonitor 无法使用，因为它不共享数据。更多信息见 <a href="hud.html#datos">HUD 和准星</a>。</p></details>
+    <details class="cristal" data-so="lin"><summary>HUD 中的温度显示为“—”</summary><p>在 Linux 上不需要其他程序：GameHub 直接读取系统传感器。如果缺少某项数据，说明你的硬件或发行版不提供它。在 Ryzen 处理器上使用 Fedora 或 Nobara 时，“高级传感器”还会显示内存详情和功耗限制。</p></details>
+    <details data-so="win" class="cristal"><summary>我的 FPS 没有显示</summary><p>在 选项 → 你的电脑 中开启测量。第一次使用时，GameHub 会下载 PresentMon，并可能请求读取 Windows 性能数据的权限（需要注销并重新登录一次）。</p></details>
+    <details class="cristal" data-so="lin"><summary>我的 FPS 没有显示</summary><p>在“选项 → 你的电脑”中开启“游戏时测量 FPS”，然后重新打开游戏。对于使用 OpenGL 的 Steam 游戏，还需在关闭 Steam 的情况下，在该游戏页面的“启动选项”卡片中开启“OpenGL 的 FPS”。</p></details>
+    <details data-so="win" class="cristal"><summary>会和反作弊产生问题吗？</summary><p>GameHub 不会进入任何游戏内部：它从外部测量 FPS，HUD 和准星是位于游戏上方的透明窗口。即便如此，在锦标赛和部分竞技比赛中，其规则可能禁止使用外部准星。</p></details>
+    <details class="cristal" data-so="lin"><summary>会和反作弊产生问题吗？</summary><p>在 Linux 上，为了测量 FPS，GameHub 会在游戏内加载一个很小的图层（类似 MangoHud）；HUD 和准星仍在游戏外部。已在 Counter-Strike 2 中试过，没有 VAC 警告，但每个反作弊系统允许什么由它自己决定：如果不放心，请关闭“游戏时测量 FPS”。</p></details>
+    <details data-so="win" class="cristal"><summary>在 Microsoft Store 上有吗？</summary><p>是的：<a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">现已上架 Microsoft Store</a>。两者是同一个程序，但本网站的版本会更早获得新功能和改进：Store 版本可能会稍晚一些，因为 Microsoft 会在发布前审核每个版本。Store 版本通过 Store 更新，本网站的版本会自动更新。</p></details>
+    <details data-so="win" class="cristal"><summary>支持 Steam Deck 或 Linux 吗？</summary><p>Linux 有一个测试版（64 位 AppImage），在<a href="index.html">首页</a>下载：已在 Nobara、Ubuntu 24.04、Arch 和 Fedora 43 上测试，并在 Steam Deck 上测试了基本功能（安装、自动更新、打开 Steam 游戏）。需要 2024 年或更新的发行版：在 Ubuntu 22.04、Debian 12、Mint 21 上无法运行。 哪些能用、哪些还不行：<a href='linux.html'>Linux 和 Steam Deck 上的 GameHub</a>。</p></details>
+    <details class="cristal" data-so="lin"><summary>Steam Deck</summary><p>可以打开、安装、自动更新，触屏操作流畅，并能找到和打开你的 Steam 游戏。 HUD、SaveHub、ReplayHub、EmuHub 和 BenchHub 还没有在那里测试过。 <a href='linux.html'>Linux 和 Steam Deck 上的 GameHub</a></p></details>
     <details class="cristal"><summary>有中文版吗？</summary><p>有。GameHub 提供简体中文、英语、西班牙语、俄语、葡萄牙语（巴西）、德语、法语、意大利语、日语、波兰语、阿拉伯语、加泰罗尼亚语、土耳其语、韩语、乌克兰语、印地语和泰语界面，会自动选择 Windows 的语言，也可以在选项中更改。</p></details>
   </section>
 
@@ -104,9 +116,11 @@
 
   <div class="cristal final">
     <h2>试试看？</h2>
-    <a class="boton neon" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">⬇ 直接下载</a>
-    <a class="boton fantasma tienda-ms" href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">🛍️ 从 Microsoft Store 下载</a>
-    <p class="nota">Windows 10 和 11（64 位）· 免费 · 自动更新</p>
+    <a data-so="win" class="boton neon" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">⬇ 直接下载</a>
+    <a data-so="win" class="boton fantasma tienda-ms" href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">🛍️ 从 Microsoft Store 下载</a>
+    <p data-so="win" class="nota">Windows 10 和 11（64 位）· 免费 · 自动更新</p>
+    <a data-so="lin" class="boton fantasma linux" style="--c: #f6c344" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Linux.AppImage">🐧 下载 Linux 版（Beta）</a>
+    <p class="nota" data-so="lin">64 位 AppImage，一个文件适用于任何发行版 · 打开即自动安装并自动更新 · 免费</p>
   </div>
 <footer data-pie></footer>
 </main>

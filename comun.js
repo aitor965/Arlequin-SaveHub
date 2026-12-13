@@ -340,6 +340,8 @@
     }
     // Cómo se instala, desplegable debajo de la nota del botón de Linux (pedido por el dueño el 04-12-2026).
     function instalar(a) {
+      // En Soporte los pasos ya están en la página, con el selector Windows / Linux.
+      if (document.querySelector('.selector-so')) return
       var I = {
       "es": ["Cómo se instala en Linux y en la Steam Deck", "Descarga la AppImage con el botón de arriba.", "Permite que se ejecute: en KDE y en la Steam Deck te lo pregunta al darle doble clic; en GNOME, clic derecho → Propiedades → «Permitir ejecutar como programa».", "Ábrela con doble clic: GameHub se instala solo en tu carpeta personal y pone su icono en el menú y en el escritorio.", "Desde entonces, ábrelo desde el menú o desde el escritorio.", "En la Steam Deck, hazlo todo en Modo escritorio (botón STEAM → Encendido → Cambiar a escritorio).", "No tienes que volver a descargarla: se actualiza sola.", "Para desinstalarlo: Opciones → General → Desinstalar."],
       "en": ["How to install it on Linux and Steam Deck", "Download the AppImage with the button above.", "Allow it to run: on KDE and Steam Deck you're asked when you double-click it; on GNOME, right-click → Properties → “Allow executing as program”.", "Double-click it: GameHub installs itself in your home folder and adds its icon to the menu and the desktop.", "From then on, open it from the menu or the desktop.", "On Steam Deck, do all of this in Desktop Mode (STEAM button → Power → Switch to Desktop).", "You don't need to download it again: it updates itself.", "To uninstall it: Options → General → Uninstall."],
@@ -398,6 +400,30 @@
       // Desde el 03-11-2026 el instalador está en esta web (Cloudflare): manda DIRECTA.
       conDatos(DIRECTA[0], DIRECTA[1], DIRECTA[2])
     }
+  }
+  // Soporte: elegir Windows o Linux (13-12-2026). Manda la dirección (#linux, #windows); si no, el sistema del visitante.
+  function sistema() {
+    var caja = document.querySelector('.selector-so')
+    if (!caja) return
+    var main = caja.closest('main')
+    var pon = function (so) {
+      main.classList.remove('so-win', 'so-lin')
+      main.classList.add('so-' + so)
+      Array.prototype.forEach.call(caja.querySelectorAll('button'), function (b) {
+        b.setAttribute('aria-pressed', b.getAttribute('data-elige') === so ? 'true' : 'false')
+      })
+    }
+    var deLaDireccion = function () { return location.hash === '#linux' ? 'lin' : location.hash === '#windows' ? 'win' : null }
+    var esLinux = /Linux|X11/.test(navigator.userAgent) && !/Android|CrOS/.test(navigator.userAgent)
+    caja.hidden = false
+    pon(deLaDireccion() || (esLinux ? 'lin' : 'win'))
+    caja.addEventListener('click', function (e) {
+      var b = e.target.closest('button')
+      if (!b) return
+      pon(b.getAttribute('data-elige'))
+      history.replaceState(null, '', b.getAttribute('data-elige') === 'lin' ? '#linux' : '#windows')
+    })
+    window.addEventListener('hashchange', function () { var so = deLaDireccion(); if (so) pon(so) })
   }
   // Las capturas se amplían al pulsarlas (y se cierran con otro clic, Esc o «atrás»).
   function zoom() {
@@ -483,6 +509,8 @@
   else cifras()
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', zoom)
   else zoom()
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', sistema)
+  else sistema()
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', pie)
   else pie()
 })()

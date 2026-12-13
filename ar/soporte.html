@@ -51,17 +51,24 @@
       <a class="chip-indice" style="--c: var(--morado)" href="#preguntas">❓ الأسئلة الشائعة</a>
       <a class="chip-indice" style="--c: var(--azul)" href="#contacto">✉️ التواصل والأخطاء</a>
     </div>
+    <div class="selector-so" hidden>
+      <button type="button" data-elige="win">💻 Windows</button>
+      <button type="button" data-elige="lin">🐧 Linux · Steam Deck</button>
+    </div>
   </section>
   <section id="instalar" class="detalle">
     <div class="titulo-seccion" style="--c: var(--verde)">✦ التثبيت</div>
     <h2>جاهز في دقيقة</h2>
     <div class="pasos">
-      <div class="cristal paso"><h3>نزّله</h3><p><a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">Arlequin-GameHub-Setup.exe</a>، من هذا الموقع، أو ثبّته من <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">Microsoft Store</a>.</p></div>
-      <div class="cristal paso"><h3>افتحه</h3><p>بما أنه لم يُوقَّع بعدُ، قد يحذّرك Windows: انقر <b>مزيد من المعلومات ← تشغيل على أي حال</b>.</p></div>
+      <div data-so="win" class="cristal paso"><h3>نزّله</h3><p><a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">Arlequin-GameHub-Setup.exe</a>، من هذا الموقع، أو ثبّته من <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">Microsoft Store</a>.</p></div>
+      <div class="cristal paso" data-so="lin"><h3>نزّله</h3><p><a href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Linux.AppImage">Arlequin-GameHub-Linux.AppImage</a><br>AppImage بنظام 64 بت، ملف واحد لأي توزيعة · يثبّت نفسه عند فتحه ويحدّث نفسه · مجاني</p></div>
+      <div data-so="win" class="cristal paso"><h3>افتحه</h3><p>بما أنه لم يُوقَّع بعدُ، قد يحذّرك Windows: انقر <b>مزيد من المعلومات ← تشغيل على أي حال</b>.</p></div>
+      <div class="cristal paso" data-so="lin"><h3>افتحه</h3><p>اسمح بتشغيله: في KDE وعلى Steam Deck يُطلب منك ذلك عند النقر المزدوج؛ وفي GNOME انقر بالزر الأيمن ← الخصائص ← «السماح بالتشغيل كبرنامج». افتحه بالنقر المزدوج: يثبّت GameHub نفسه في مجلدك الشخصي ويضيف أيقونته إلى القائمة وسطح المكتب. على Steam Deck نفّذ كل ذلك في وضع سطح المكتب (زر STEAM ← الطاقة ← التبديل إلى سطح المكتب).</p></div>
       <div class="cristal paso"><h3>راجع قائمتك</h3><p>في المرة الأولى يعرض لك الألعاب التي وجدها، بحسب المتجر، لتزيل أي شيء ليس لعبة.</p></div>
       <div class="cristal paso"><h3>العب</h3><p>اختر أين تحفظ النسخ الاحتياطية لملفات حفظك، وإن شئت اربط سحابتك. ومن ذلك الحين يحدّث نفسه بنفسه.</p></div>
     </div>
-    <p class="nota">المتطلبات: Windows 10 أو 11 بنظام 64 بت. ولإلغاء تثبيته: إعدادات Windows ← التطبيقات ← Arlequin GameHub. وتبقى نسخ ملفات حفظك الاحتياطية في مجلدها.</p>
+    <p data-so="win" class="nota">المتطلبات: Windows 10 أو 11 بنظام 64 بت. ولإلغاء تثبيته: إعدادات Windows ← التطبيقات ← Arlequin GameHub. وتبقى نسخ ملفات حفظك الاحتياطية في مجلدها.</p>
+    <p class="nota" data-so="lin"><b>إنه إصدار بيتا.</b> جُرّب على Nobara ‏(KDE وWayland وبطاقة رسوميات AMD) وعلى Ubuntu 24.04 وArch وFedora 43. يحتاج إلى توزيعة من 2024 أو أحدث (لا يعمل على Ubuntu 22.04 وDebian 12 وMint 21). على أسطح مكتب أو بطاقات رسوميات أخرى قد يفشل: إن حدث ذلك <a href='soporte.html#contacto'>أخبرني</a>. لإلغاء تثبيته: الخيارات → عام → إلغاء التثبيت.</p>
   </section>
 
   <section id="preguntas" class="detalle">
@@ -69,16 +76,21 @@
     <h2>ما يسأل عنه الناس عادةً</h2>
     <details class="cristal"><summary>هل هو مجاني فعلًا؟</summary><p>نعم. ArlequinFree مجاني للأبد وبلا إعلانات. أما ArlequinPro، عندما يصدر، فسيكون اختياريًا. اطّلع على الفرق في <a href="pro.html">مجاني وPro</a>.</p></details>
     <details class="cristal"><summary>هل يطلب كلمات مرور Steam وEpic…؟</summary><p>لا، أبدًا. يقرأ GameHub الألعاب الموجودة أصلًا على حاسوبك ويفتح كل لعبة بمشغّلها الخاص. وبالنسبة إلى السحابة، تسجّل الدخول في الصفحة الرسمية لـ Google أو Microsoft أو Dropbox، ولا يرى GameHub كلمة مرورك.</p></details>
-    <details class="cristal"><summary>يقول Windows إن البرنامج غير معروف</summary><p>هذا طبيعي ما دام GameHub غير موقَّع بعدُ. انقر <b>مزيد من المعلومات ← تشغيل على أي حال</b>.</p></details>
+    <details data-so="win" class="cristal"><summary>يقول Windows إن البرنامج غير معروف</summary><p>هذا طبيعي ما دام GameHub غير موقَّع بعدُ. انقر <b>مزيد من المعلومات ← تشغيل على أي حال</b>.</p></details>
     <details class="cristal"><summary>لماذا لا يجد لعبة ما؟</summary><p>انقر «البحث عن ألعاب» ليفحص متاجرك من جديد. وإن كانت لعبة بلا مشغّل، أضفها بـ «إضافة لعبة» أو أخبره في الخيارات ← المكتبة أي مجلد يحتوي ألعابك المتفرقة.</p></details>
     <details class="cristal"><summary>لماذا لا يجد ملفات حفظ لعبة ما؟</summary><p>قاعدة البيانات في بدايتها. يمكنك إضافة المجلد يدويًا في صفحة اللعبة، أو ببساطة العب: يتعلم GameHub أين تحفظ، وإن شاركت فستُكتشف تلك اللعبة من تلقاء نفسها على حواسيب الآخرين.</p></details>
     <details class="cristal"><summary>ما البيانات التي يجمعها؟</summary><p>فقط إذا تركت «ساعد في تحسين Arlequin» مفعّلًا: مسارات الحفظ وعتاد حاسوبك، وإن قسْت FPS فملخّص جلساتك، دائمًا بشكل مجهول. وفي الخيارات ← الخصوصية والبيانات تختار ما تشاركه. وكل ذلك في <a href="privacy-policy.html">سياسة الخصوصية</a>.</p></details>
-    <details class="cristal"><summary>HUD أو علامة التصويب لا يظهران في لعبة</summary><p>اضبط اللعبة على ملء الشاشة بلا حدود/نافذة أو نافذة بلا حدود (لا يظهران في ملء الشاشة الحصري)، وتحقق من أنهما مفعّلان لتلك اللعبة ومن أنك لم تُخفِهما بـ <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> أو <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd>.</p></details>
-    <details class="cristal"><summary>يعرض HUD «—» بدل درجات الحرارة</summary><p>تلك البيانات تحتاج إلى برنامج مستشعرات مفتوح: HWiNFO (مع «Shared Memory Support»، الذي يتوقف كل 12 ساعة في النسخة المجانية) أو LibreHardwareMonitor (مع Remote Web Server) أو MSI Afterburner. أما HWMonitor فلا يعمل، لأنه لا يشارك بياناته. المزيد في <a href="hud.html#datos">HUD وعلامة التصويب</a>.</p></details>
-    <details class="cristal"><summary>لا يظهر FPS لدي</summary><p>فعّل القياس في الخيارات ← حاسوبك. في المرة الأولى ينزّل GameHub أداة PresentMon وقد يطلب إذنًا لقراءة بيانات أداء Windows (تحتاج إلى تسجيل الخروج والدخول مرة واحدة).</p></details>
-    <details class="cristal"><summary>هل يسبب مشكلات مع أنظمة مكافحة الغش؟</summary><p>لا يدخل GameHub داخل أي لعبة: يقيس FPS من الخارج، وHUD وعلامة التصويب نافذتان شفافتان فوق اللعبة. ومع ذلك، ففي البطولات وبعض المباريات التنافسية قد تكون علامات التصويب الخارجية محظورة بقواعدها.</p></details>
-    <details class="cristal"><summary>هل هو في Microsoft Store؟</summary><p>نعم: <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">هو في Microsoft Store الآن</a>. وهو البرنامج نفسه، لكن نسخة هذا الموقع تحصل على الميزات والتحسينات الجديدة أولًا: وقد تتأخر نسخة Store قليلًا في الحصول عليها، لأن Microsoft تراجع كل إصدار قبل نشره. ويُحدَّث إصدار Store عبر Store، أما إصدار هذا الموقع فيحدّث نفسه بنفسه.</p></details>
-    <details class="cristal"><summary>هل يعمل على Steam Deck أو Linux؟</summary><p>توجد نسخة تجريبية لـ Linux (AppImage بنظام 64 بت) في <a href="index.html">الصفحة الرئيسية</a>: اختُبرت على Nobara وUbuntu 24.04 وArch وFedora 43، والأساسيات على Steam Deck (تُثبَّت وتحدّث نفسها وتفتح ألعاب Steam). تحتاج إلى توزيعة من 2024 أو أحدث: لا تعمل على Ubuntu 22.04 وDebian 12 وMint 21. ما الذي يعمل وما الذي لم يعمل بعد: <a href='linux.html'>GameHub على Linux وSteam Deck</a>.</p></details>
+    <details data-so="win" class="cristal"><summary>HUD أو علامة التصويب لا يظهران في لعبة</summary><p>اضبط اللعبة على ملء الشاشة بلا حدود/نافذة أو نافذة بلا حدود (لا يظهران في ملء الشاشة الحصري)، وتحقق من أنهما مفعّلان لتلك اللعبة ومن أنك لم تُخفِهما بـ <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> أو <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd>.</p></details>
+    <details class="cristal" data-so="lin"><summary>HUD أو علامة التصويب لا يظهران في لعبة</summary><p>يعملان على KDE وHyprland وSway، ولا يظهران على GNOME وX11. تأكد من أنهما مفعّلان لتلك اللعبة وأنك لم تخفِهما بـ <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> أو <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd> (في المرة الأولى يطلب سطح المكتب الإذن لهذه الاختصارات).</p></details>
+    <details data-so="win" class="cristal"><summary>يعرض HUD «—» بدل درجات الحرارة</summary><p>تلك البيانات تحتاج إلى برنامج مستشعرات مفتوح: HWiNFO (مع «Shared Memory Support»، الذي يتوقف كل 12 ساعة في النسخة المجانية) أو LibreHardwareMonitor (مع Remote Web Server) أو MSI Afterburner. أما HWMonitor فلا يعمل، لأنه لا يشارك بياناته. المزيد في <a href="hud.html#datos">HUD وعلامة التصويب</a>.</p></details>
+    <details class="cristal" data-so="lin"><summary>يعرض HUD «—» بدل درجات الحرارة</summary><p>على Linux لا تحتاج إلى برنامج آخر: يقرأ GameHub مستشعرات النظام. إن غابت قيمة ما فلأن عتادك أو توزيعتك لا توفرها. على معالج Ryzen مع Fedora أو Nobara تضيف «المستشعرات المتقدّمة» بيانات الذاكرة وحدود استهلاك الطاقة.</p></details>
+    <details data-so="win" class="cristal"><summary>لا يظهر FPS لدي</summary><p>فعّل القياس في الخيارات ← حاسوبك. في المرة الأولى ينزّل GameHub أداة PresentMon وقد يطلب إذنًا لقراءة بيانات أداء Windows (تحتاج إلى تسجيل الخروج والدخول مرة واحدة).</p></details>
+    <details class="cristal" data-so="lin"><summary>لا يظهر FPS لدي</summary><p>فعّل «قياس FPS أثناء اللعب» في الخيارات ← حاسوبك ثم أعد فتح اللعبة. وفي لعبة Steam تستخدم OpenGL فعّل أيضًا «FPS في OpenGL» في بطاقة «خيارات التشغيل» في صفحة اللعبة، وSteam مغلق.</p></details>
+    <details data-so="win" class="cristal"><summary>هل يسبب مشكلات مع أنظمة مكافحة الغش؟</summary><p>لا يدخل GameHub داخل أي لعبة: يقيس FPS من الخارج، وHUD وعلامة التصويب نافذتان شفافتان فوق اللعبة. ومع ذلك، ففي البطولات وبعض المباريات التنافسية قد تكون علامات التصويب الخارجية محظورة بقواعدها.</p></details>
+    <details class="cristal" data-so="lin"><summary>هل يسبب مشكلات مع أنظمة مكافحة الغش؟</summary><p>على Linux، ولقياس FPS، يحمّل GameHub طبقة صغيرة داخل اللعبة (مثل MangoHud)، أما HUD وعلامة التصويب فيبقيان خارجها. جُرّب في Counter-Strike 2 دون تحذيرات من VAC، لكن كل نظام مكافحة غش يقرر ما يسمح به: إن كنت غير مطمئن فأوقف «قياس FPS أثناء اللعب».</p></details>
+    <details data-so="win" class="cristal"><summary>هل هو في Microsoft Store؟</summary><p>نعم: <a href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">هو في Microsoft Store الآن</a>. وهو البرنامج نفسه، لكن نسخة هذا الموقع تحصل على الميزات والتحسينات الجديدة أولًا: وقد تتأخر نسخة Store قليلًا في الحصول عليها، لأن Microsoft تراجع كل إصدار قبل نشره. ويُحدَّث إصدار Store عبر Store، أما إصدار هذا الموقع فيحدّث نفسه بنفسه.</p></details>
+    <details data-so="win" class="cristal"><summary>هل يعمل على Steam Deck أو Linux؟</summary><p>توجد نسخة تجريبية لـ Linux (AppImage بنظام 64 بت) في <a href="index.html">الصفحة الرئيسية</a>: اختُبرت على Nobara وUbuntu 24.04 وArch وFedora 43، والأساسيات على Steam Deck (تُثبَّت وتحدّث نفسها وتفتح ألعاب Steam). تحتاج إلى توزيعة من 2024 أو أحدث: لا تعمل على Ubuntu 22.04 وDebian 12 وMint 21. ما الذي يعمل وما الذي لم يعمل بعد: <a href='linux.html'>GameHub على Linux وSteam Deck</a>.</p></details>
+    <details class="cristal" data-so="lin"><summary>Steam Deck</summary><p>يُفتح ويُثبَّت ويحدّث نفسه، ويعمل جيدًا مع الشاشة اللمسية، ويجد ألعاب Steam ويفتحها. لم تُجرَّب هناك بعد HUD وSaveHub وReplayHub وEmuHub وBenchHub. <a href='linux.html'>GameHub على Linux وSteam Deck</a></p></details>
     <details class="cristal"><summary>هل هو متاح بلغتي؟</summary><p>GameHub متاح بالإنجليزية والإسبانية والصينية المبسّطة والروسية والبرتغالية (البرازيل) والألمانية والفرنسية والإيطالية واليابانية والبولندية والعربية والكتالونية والتركية والكورية والأوكرانية والهندية والتايلاندية؛ ويختار لغة Windows ويمكنك تغييرها من الخيارات. وستأتي لغات أخرى.</p></details>
   </section>
 
@@ -104,9 +116,11 @@
 
   <div class="cristal final">
     <h2>هل تجرّبه؟</h2>
-    <a class="boton neon" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">⬇ تنزيل مباشر</a>
-    <a class="boton fantasma tienda-ms" href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">🛍️ التنزيل من Microsoft Store</a>
-    <p class="nota">Windows 10 و11 (64 بت) · مجاني · يحدّث نفسه</p>
+    <a data-so="win" class="boton neon" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">⬇ تنزيل مباشر</a>
+    <a data-so="win" class="boton fantasma tienda-ms" href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">🛍️ التنزيل من Microsoft Store</a>
+    <p data-so="win" class="nota">Windows 10 و11 (64 بت) · مجاني · يحدّث نفسه</p>
+    <a data-so="lin" class="boton fantasma linux" style="--c: #f6c344" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Linux.AppImage">🐧 تنزيل لنظام Linux (تجريبي)</a>
+    <p class="nota" data-so="lin">AppImage بنظام 64 بت، ملف واحد لأي توزيعة · يثبّت نفسه عند فتحه ويحدّث نفسه · مجاني</p>
   </div>
 <footer data-pie></footer>
 </main>

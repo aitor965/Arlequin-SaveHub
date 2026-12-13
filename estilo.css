@@ -530,3 +530,13 @@ html[dir="rtl"] .en-beta { margin-right: 0; margin-left: 4px; }
   .boton { white-space: normal; text-align: center; }
   .idioma summary { padding: 7px 7px; }
 }
+
+/* Soporte: elegir Windows o Linux. Sin JavaScript se ve todo. */
+.selector-so { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.selector-so[hidden] { display: none; }
+.selector-so button { --c: var(--azul); font: inherit; font-size: 15px; font-weight: 800; color: inherit; cursor: pointer;
+  padding: 11px 22px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--c) 40%, transparent); background: transparent; }
+.selector-so button[data-elige="lin"] { --c: var(--amarillo); }
+.selector-so button:hover { background: color-mix(in srgb, var(--c) 14%, transparent); }
+.selector-so button[aria-pressed="true"] { border-color: var(--c); background: color-mix(in srgb, var(--c) 26%, transparent); }
+main.so-win [data-so="lin"], main.so-lin [data-so="win"] { display: none !important; }
