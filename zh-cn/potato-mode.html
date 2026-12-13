@@ -48,7 +48,8 @@
         <div class="texto">
         <p>POTATO MODE 会以不带网页界面（内部不含浏览器）的方式重启 GameHub：只有你的游戏和一个开始按钮。它占用的内存少得多，并且仍会备份你的存档、统计你的游戏时长。</p>
         <p>POTATO MODE+（<a href="pro.html">ArlequinPro</a>）更进一步：只保留启动器，后台不运行任何东西，整台电脑都留给游戏。</p>
-        <p>POTATO MODE 窗口由处理器绘制，不使用显卡：GameHub 总共只占约 66 MB 内存（普通模式为 440 MB），不占显存。普通界面也比以前少用很多内存和显卡资源，尤其是游戏很多或 GameHub 最小化时。</p>
+        <p>POTATO MODE 窗口由处理器绘制，不使用显卡：GameHub 总共只占约 77 MB 内存（普通模式为 484 MB），不占显存。普通界面也比以前少用很多内存和显卡资源，尤其是游戏很多或 GameHub 最小化时。</p>
+        <p><b>不想做到这个程度？</b> <b>内存节省</b>保留平时的界面，只是去掉特效并使用更小的封面：GameHub 的内存占用从 484 MB 降到 246 MB，减少一半。电脑内存不足时会自动开启，也可以随时在“选项 → 性能”中开启。代价是有些内容可能会稍晚一点显示。</p>
         </div>
         <div>
         <div class="uso">
@@ -67,16 +68,16 @@
   </section>
   <section id="consumo" style="padding-top: 30px">
     <div class="titulo-seccion" style="--c: var(--amarillo)">✦ 资源占用</div>
-    <h2>普通模式、POTATO MODE 和 POTATO MODE+ 实测</h2>
-    <p class="intro">在 GameHub 作者的电脑上测得（Ryzen 7 9800X3D、Radeon RX 9070 XT、64 GB 内存），已安装 62 款游戏：普通 GameHub 在游戏库中只显示已安装游戏，对比 POTATO MODE 和 POTATO MODE+，窗口可见且不做任何操作（90 秒平均值）。</p>
+    <h2>普通模式、内存节省、POTATO MODE 和 POTATO MODE+ 实测</h2>
+    <p class="intro">在 GameHub 作者的电脑上测得（Ryzen 7 9800X3D、Radeon RX 9070 XT、64 GB 内存），已安装 60 款游戏：普通 GameHub 在游戏库中只显示已安装游戏，对比内存节省、POTATO MODE 和 POTATO MODE+，窗口可见且不做任何操作（90 秒平均值）。</p>
     <div class="envoltura-tabla">
       <table class="tabla cristal">
-        <tr><th></th><th>普通（游戏库）</th><th style="color: var(--amarillo)">POTATO MODE</th><th style="color: var(--naranja)">POTATO MODE+</th></tr>
-        <tr><td>内存</td><td class="medio">440 MB</td><td class="si">66 MB <b>(−85 %)</b></td><td class="pro">57 MB <b>(−87 %)</b></td></tr>
-        <tr><td>显存</td><td class="medio">209 MB</td><td class="si">0 MB</td><td class="pro">0 MB</td></tr>
-        <tr><td>处理器</td><td class="medio">0.4 %</td><td class="si">0.01 %</td><td class="pro">0 %</td></tr>
-        <tr><td>显卡</td><td class="medio">0.7 %</td><td class="si">0 %</td><td class="pro">0 %</td></tr>
-        <tr><td>打开的进程</td><td class="medio">7</td><td class="si">2</td><td class="pro">2</td></tr>
+        <tr><th></th><th>普通（游戏库）</th><th style="color: var(--turquesa)">内存节省</th><th style="color: var(--amarillo)">POTATO MODE</th><th style="color: var(--naranja)">POTATO MODE+</th></tr>
+        <tr><td>内存</td><td class="medio">484 MB</td><td class="si">246 MB <b>(−49 %)</b></td><td class="si">77 MB <b>(−84 %)</b></td><td class="pro">53 MB <b>(−89 %)</b></td></tr>
+        <tr><td>显存</td><td class="medio">165 MB</td><td class="si">94 MB</td><td class="si">0 MB</td><td class="pro">0 MB</td></tr>
+        <tr><td>处理器</td><td class="medio">0.4 %</td><td class="si">0.04 %</td><td class="si">0.03 %</td><td class="pro">0 %</td></tr>
+        <tr><td>显卡</td><td class="medio">1.1 %</td><td class="si">0 %</td><td class="si">0 %</td><td class="pro">0 %</td></tr>
+        <tr><td>打开的进程</td><td class="medio">7</td><td class="medio">7</td><td class="si">2</td><td class="pro">2</td></tr>
       </table>
     </div>
     <p class="nota">只统计 GameHub 及其内置浏览器。在你的电脑上数字可能不同，但差距相近。</p>

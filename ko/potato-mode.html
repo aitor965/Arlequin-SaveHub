@@ -48,7 +48,8 @@
         <div class="texto">
         <p>POTATO MODE는 웹 인터페이스(브라우저 내장 없음) 없이 GameHub를 다시 시작합니다: 게임과 플레이 버튼만 있습니다. 메모리를 훨씬 적게 사용하며 세이브 백업과 플레이 시간 집계는 계속합니다.</p>
         <p>POTATO MODE+(<a href="pro.html">ArlequinPro</a>)는 한 걸음 더 나아갑니다: 런처만 남고 백그라운드에서는 아무것도 실행되지 않아 PC 전체가 게임을 위해 쓰입니다.</p>
-        <p>POTATO MODE 창은 그래픽 카드를 쓰지 않고 CPU가 그립니다: 전체적으로 GameHub는 약 66 MB의 메모리(일반 모드에서는 440 MB)를 사용하며 비디오 메모리는 사용하지 않습니다. 그리고 일반 인터페이스도 예전보다 메모리와 GPU를 훨씬 적게 사용하며, 특히 게임이 많거나 GameHub를 최소화했을 때 그렇습니다.</p>
+        <p>POTATO MODE 창은 그래픽 카드를 쓰지 않고 CPU가 그립니다: 전체적으로 GameHub는 약 77 MB의 메모리(일반 모드에서는 484 MB)를 사용하며 비디오 메모리는 사용하지 않습니다. 그리고 일반 인터페이스도 예전보다 메모리와 GPU를 훨씬 적게 사용하며, 특히 게임이 많거나 GameHub를 최소화했을 때 그렇습니다.</p>
+        <p><b>그렇게까지 줄이고 싶지 않다면?</b> <b>메모리 절약</b>은 평소 인터페이스를 그대로 두고 효과를 없애고 커버를 작게 표시합니다: GameHub 메모리 사용량이 484 MB에서 246 MB로 절반이 됩니다. PC의 메모리가 부족하면 자동으로 켜지고, 옵션 → 성능에서 언제든 켤 수 있습니다. 대신 일부 항목은 표시되는 데 조금 더 걸릴 수 있습니다.</p>
         </div>
         <div>
         <div class="uso">
@@ -67,16 +68,16 @@
   </section>
   <section id="consumo" style="padding-top: 30px">
     <div class="titulo-seccion" style="--c: var(--amarillo)">✦ 사용량</div>
-    <h2>일반, POTATO MODE, POTATO MODE+ 실측</h2>
-    <p class="intro">GameHub 제작자의 PC(Ryzen 7 9800X3D, Radeon RX 9070 XT, RAM 64 GB)에서 설치된 게임 62개로 측정했습니다: 설치된 게임만 표시한 라이브러리 화면의 일반 GameHub와, 창을 보이게 하고 아무것도 건드리지 않은 상태의 POTATO MODE 및 POTATO MODE+ 비교(90초 평균).</p>
+    <h2>일반, 메모리 절약, POTATO MODE, POTATO MODE+ 실측</h2>
+    <p class="intro">GameHub 제작자의 PC(Ryzen 7 9800X3D, Radeon RX 9070 XT, RAM 64 GB)에서 설치된 게임 60개로 측정했습니다: 설치된 게임만 표시한 라이브러리 화면의 일반 GameHub와, 창을 보이게 하고 아무것도 건드리지 않은 상태의 메모리 절약, POTATO MODE 및 POTATO MODE+ 비교(90초 평균).</p>
     <div class="envoltura-tabla">
       <table class="tabla cristal">
-        <tr><th></th><th>일반(라이브러리)</th><th style="color: var(--amarillo)">POTATO MODE</th><th style="color: var(--naranja)">POTATO MODE+</th></tr>
-        <tr><td>RAM</td><td class="medio">440 MB</td><td class="si">66 MB <b>(−85 %)</b></td><td class="pro">57 MB <b>(−87 %)</b></td></tr>
-        <tr><td>비디오 메모리</td><td class="medio">209 MB</td><td class="si">0 MB</td><td class="pro">0 MB</td></tr>
-        <tr><td>프로세서</td><td class="medio">0.4 %</td><td class="si">0.01 %</td><td class="pro">0 %</td></tr>
-        <tr><td>그래픽 카드</td><td class="medio">0.7 %</td><td class="si">0 %</td><td class="pro">0 %</td></tr>
-        <tr><td>실행 중인 프로세스</td><td class="medio">7</td><td class="si">2</td><td class="pro">2</td></tr>
+        <tr><th></th><th>일반(라이브러리)</th><th style="color: var(--turquesa)">메모리 절약</th><th style="color: var(--amarillo)">POTATO MODE</th><th style="color: var(--naranja)">POTATO MODE+</th></tr>
+        <tr><td>RAM</td><td class="medio">484 MB</td><td class="si">246 MB <b>(−49 %)</b></td><td class="si">77 MB <b>(−84 %)</b></td><td class="pro">53 MB <b>(−89 %)</b></td></tr>
+        <tr><td>비디오 메모리</td><td class="medio">165 MB</td><td class="si">94 MB</td><td class="si">0 MB</td><td class="pro">0 MB</td></tr>
+        <tr><td>프로세서</td><td class="medio">0.4 %</td><td class="si">0.04 %</td><td class="si">0.03 %</td><td class="pro">0 %</td></tr>
+        <tr><td>그래픽 카드</td><td class="medio">1.1 %</td><td class="si">0 %</td><td class="si">0 %</td><td class="pro">0 %</td></tr>
+        <tr><td>실행 중인 프로세스</td><td class="medio">7</td><td class="medio">7</td><td class="si">2</td><td class="pro">2</td></tr>
       </table>
     </div>
     <p class="nota">GameHub와 내장 브라우저만 집계했습니다. 내 PC에서는 수치가 다를 수 있지만 차이는 비슷합니다.</p>

@@ -48,7 +48,8 @@
         <div class="texto">
         <p>POTATO MODE перезапускает GameHub без веб-интерфейса (без встроенного браузера): только ваши игры и кнопка «Играть». Он тратит гораздо меньше памяти и продолжает копировать сохранения и считать часы.</p>
         <p>POTATO MODE+ (<a href="pro.html">ArlequinPro</a>) идёт ещё дальше: только лаунчер, ничего в фоне, весь ПК — для игры.</p>
-        <p>Окно POTATO MODE рисуется процессором, без видеокарты: всего GameHub занимает около 66 МБ памяти (440 МБ в обычном режиме) и ноль видеопамяти. А обычный интерфейс тоже тратит гораздо меньше памяти и видеокарты, чем раньше, особенно при большом числе игр или со свёрнутым GameHub.</p>
+        <p>Окно POTATO MODE рисуется процессором, без видеокарты: всего GameHub занимает около 77 МБ памяти (484 МБ в обычном режиме) и ноль видеопамяти. А обычный интерфейс тоже тратит гораздо меньше памяти и видеокарты, чем раньше, особенно при большом числе игр или со свёрнутым GameHub.</p>
+        <p><b>Не хотите заходить так далеко?</b> <b>Экономия памяти</b> оставляет обычный интерфейс, но без эффектов и с обложками поменьше: GameHub занимает 246 МБ вместо 484, то есть вдвое меньше. Включается сама, если на ПК мало памяти, или когда захотите: Настройки → Производительность. Взамен кое-что может появляться чуть позже.</p>
         </div>
         <div>
         <div class="uso">
@@ -67,16 +68,16 @@
   </section>
   <section id="consumo" style="padding-top: 30px">
     <div class="titulo-seccion" style="--c: var(--amarillo)">✦ Сколько потребляет</div>
-    <h2>Обычный режим, POTATO MODE и POTATO MODE+: замеры</h2>
-    <p class="intro">Замерено на ПК создателя GameHub (Ryzen 7 9800X3D, Radeon RX 9070 XT, 64 ГБ ОЗУ) с 62 установленными играми: обычный GameHub в Библиотеке только с установленными играми против POTATO MODE и POTATO MODE+, окно на экране, без действий (среднее за 90 секунд).</p>
+    <h2>Обычный режим, Экономия памяти, POTATO MODE и POTATO MODE+: замеры</h2>
+    <p class="intro">Замерено на ПК создателя GameHub (Ryzen 7 9800X3D, Radeon RX 9070 XT, 64 ГБ ОЗУ) с 60 установленными играми: обычный GameHub в Библиотеке только с установленными играми против режимов «Экономия памяти», POTATO MODE и POTATO MODE+, окно на экране, без действий (среднее за 90 секунд).</p>
     <div class="envoltura-tabla">
       <table class="tabla cristal">
-        <tr><th></th><th>Обычный (Библиотека)</th><th style="color: var(--amarillo)">POTATO MODE</th><th style="color: var(--naranja)">POTATO MODE+</th></tr>
-        <tr><td>ОЗУ</td><td class="medio">440 MB</td><td class="si">66 MB <b>(−85 %)</b></td><td class="pro">57 MB <b>(−87 %)</b></td></tr>
-        <tr><td>Видеопамять</td><td class="medio">209 MB</td><td class="si">0 MB</td><td class="pro">0 MB</td></tr>
-        <tr><td>Процессор</td><td class="medio">0,4 %</td><td class="si">0,01 %</td><td class="pro">0 %</td></tr>
-        <tr><td>Видеокарта</td><td class="medio">0,7 %</td><td class="si">0 %</td><td class="pro">0 %</td></tr>
-        <tr><td>Открытых процессов</td><td class="medio">7</td><td class="si">2</td><td class="pro">2</td></tr>
+        <tr><th></th><th>Обычный (Библиотека)</th><th style="color: var(--turquesa)">Экономия памяти</th><th style="color: var(--amarillo)">POTATO MODE</th><th style="color: var(--naranja)">POTATO MODE+</th></tr>
+        <tr><td>ОЗУ</td><td class="medio">484 MB</td><td class="si">246 MB <b>(−49 %)</b></td><td class="si">77 MB <b>(−84 %)</b></td><td class="pro">53 MB <b>(−89 %)</b></td></tr>
+        <tr><td>Видеопамять</td><td class="medio">165 MB</td><td class="si">94 MB</td><td class="si">0 MB</td><td class="pro">0 MB</td></tr>
+        <tr><td>Процессор</td><td class="medio">0,4 %</td><td class="si">0,04 %</td><td class="si">0,03 %</td><td class="pro">0 %</td></tr>
+        <tr><td>Видеокарта</td><td class="medio">1,1 %</td><td class="si">0 %</td><td class="si">0 %</td><td class="pro">0 %</td></tr>
+        <tr><td>Открытых процессов</td><td class="medio">7</td><td class="medio">7</td><td class="si">2</td><td class="pro">2</td></tr>
       </table>
     </div>
     <p class="nota">Учитываются только GameHub и его встроенный браузер. На вашем ПК цифры могут отличаться, но разница будет похожей.</p>

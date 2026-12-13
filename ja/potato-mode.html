@@ -48,7 +48,8 @@
         <div class="texto">
         <p>POTATO MODE は、GameHub をウェブインターフェース(内蔵ブラウザ)なしで再起動します。表示されるのはゲームとプレイボタンだけ。メモリ使用量が大幅に減り、セーブのバックアップとプレイ時間のカウントも続けます。</p>
         <p>POTATO MODE+(<a href="pro.html">ArlequinPro</a>)はさらに軽く、ランチャーだけでバックグラウンド処理もありません。PC のすべてをゲームに使えます。</p>
-        <p>POTATO MODE のウィンドウは、グラフィックカードを使わず CPU で描画されます。GameHub の使用量は合計で約 66 MB のメモリ(通常モードでは 440 MB)で、ビデオメモリは使いません。通常のインターフェースも、特にゲームが多いときや GameHub を最小化しているときに、以前よりメモリと GPU の使用量が大幅に減りました。</p>
+        <p>POTATO MODE のウィンドウは、グラフィックカードを使わず CPU で描画されます。GameHub の使用量は合計で約 77 MB のメモリ(通常モードでは 484 MB)で、ビデオメモリは使いません。通常のインターフェースも、特にゲームが多いときや GameHub を最小化しているときに、以前よりメモリと GPU の使用量が大幅に減りました。</p>
+        <p><b>そこまで軽くしなくてもいい場合は</b> <b>省メモリ</b>なら、いつものインターフェースのまま、エフェクトをなくしてカバー画像を小さくします。GameHub のメモリ使用量は 484 MB から 246 MB へ、約半分になります。PCのメモリが少ないときは自動で有効になり、オプション → パフォーマンスからいつでも有効にできます。その代わり、一部の表示に少し時間がかかることがあります。</p>
         </div>
         <div>
         <div class="uso">
@@ -67,16 +68,16 @@
   </section>
   <section id="consumo" style="padding-top: 30px">
     <div class="titulo-seccion" style="--c: var(--amarillo)">✦ 使用リソース</div>
-    <h2>通常、POTATO MODE、POTATO MODE+ の実測値</h2>
-    <p class="intro">GameHub 作者の PC(Ryzen 7 9800X3D、Radeon RX 9070 XT、RAM 64 GB)で、インストール済みゲーム 62 本、何も操作せずウィンドウを表示した状態で測定しました(90 秒の平均)。比較対象は、ライブラリでインストール済みゲームだけを表示した通常の GameHub と、POTATO MODE および POTATO MODE+ です。</p>
+    <h2>通常、省メモリ、POTATO MODE、POTATO MODE+ の実測値</h2>
+    <p class="intro">GameHub 作者の PC(Ryzen 7 9800X3D、Radeon RX 9070 XT、RAM 64 GB)で、インストール済みゲーム 60 本、何も操作せずウィンドウを表示した状態で測定しました(90 秒の平均)。比較対象は、ライブラリでインストール済みゲームだけを表示した通常の GameHub と、省メモリ、POTATO MODE および POTATO MODE+ です。</p>
     <div class="envoltura-tabla">
       <table class="tabla cristal">
-        <tr><th></th><th>通常(ライブラリ)</th><th style="color: var(--amarillo)">POTATO MODE</th><th style="color: var(--naranja)">POTATO MODE+</th></tr>
-        <tr><td>RAM</td><td class="medio">440 MB</td><td class="si">66 MB <b>(−85 %)</b></td><td class="pro">57 MB <b>(−87 %)</b></td></tr>
-        <tr><td>ビデオメモリ</td><td class="medio">209 MB</td><td class="si">0 MB</td><td class="pro">0 MB</td></tr>
-        <tr><td>プロセッサー</td><td class="medio">0.4 %</td><td class="si">0.01 %</td><td class="pro">0 %</td></tr>
-        <tr><td>グラフィックカード</td><td class="medio">0.7 %</td><td class="si">0 %</td><td class="pro">0 %</td></tr>
-        <tr><td>起動中のプロセス</td><td class="medio">7</td><td class="si">2</td><td class="pro">2</td></tr>
+        <tr><th></th><th>通常(ライブラリ)</th><th style="color: var(--turquesa)">省メモリ</th><th style="color: var(--amarillo)">POTATO MODE</th><th style="color: var(--naranja)">POTATO MODE+</th></tr>
+        <tr><td>RAM</td><td class="medio">484 MB</td><td class="si">246 MB <b>(−49 %)</b></td><td class="si">77 MB <b>(−84 %)</b></td><td class="pro">53 MB <b>(−89 %)</b></td></tr>
+        <tr><td>ビデオメモリ</td><td class="medio">165 MB</td><td class="si">94 MB</td><td class="si">0 MB</td><td class="pro">0 MB</td></tr>
+        <tr><td>プロセッサー</td><td class="medio">0.4 %</td><td class="si">0.04 %</td><td class="si">0.03 %</td><td class="pro">0 %</td></tr>
+        <tr><td>グラフィックカード</td><td class="medio">1.1 %</td><td class="si">0 %</td><td class="si">0 %</td><td class="pro">0 %</td></tr>
+        <tr><td>起動中のプロセス</td><td class="medio">7</td><td class="medio">7</td><td class="si">2</td><td class="pro">2</td></tr>
       </table>
     </div>
     <p class="nota">GameHub と内蔵ブラウザのみを集計しています。数値は PC によって異なりますが、差は同じ程度です。</p>
