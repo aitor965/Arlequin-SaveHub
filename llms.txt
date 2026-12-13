@@ -1,0 +1,27 @@
+# Arlequin GameHub
+
+> Free PC game launcher with no ads: all your games from every store in one place, your saves backed up automatically,
+> and much more. For Windows 10 and 11 (64-bit) and Linux (beta). Available in 17 languages.
+
+You can try its interface in the browser without installing anything: https://arlequinsavehub.com/probar/
+It is a read-only look with a copy of the data from the author's PC: it does not launch games, back up saves or connect
+to anything. To use it, download the app.
+
+Se puede probar su interfaz en el navegador sin instalar nada: https://arlequinsavehub.com/probar/
+
+## Features
+- Library with the games of all your stores, installed or not, with covers and hours played
+- SaveHub: backs up your saves when you close each game, restores them in one click, optional cloud upload
+- HUD with FPS, temperatures and power draw, and an adjustable crosshair
+- "Will it run on my PC?": real FPS measurement and graphics settings
+- BenchHub (CPU, RAM and GPU benchmarks with a Hall of Fame), AimHub (3D aim warm-up), ReplayHub (instant replay)
+- LootHub (limited-time free games), ShopHub (stores), DiskHub (disk space), FixHub (community fixes), Play Hub (full screen with a controller)
+
+## Links
+- [Try it without installing](https://arlequinsavehub.com/probar/)
+- [Home and download (Spanish)](https://arlequinsavehub.com/)
+- [Home and download (English)](https://arlequinsavehub.com/en/)
+- [All features](https://arlequinsavehub.com/funciones)
+- [Free and Pro](https://arlequinsavehub.com/pro)
+- [Linux](https://arlequinsavehub.com/linux)
+- [Support](https://arlequinsavehub.com/soporte)
