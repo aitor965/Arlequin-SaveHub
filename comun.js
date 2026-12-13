@@ -496,11 +496,19 @@
   // Clips cortos en bucle (13-12-2026): sobre la captura de `.captura[data-clip]` va su vídeo sin sonido, el del mismo
   // idioma (img/clips/<clip>-<idioma>.mp4). La captura sigue debajo: es lo que se ve mientras carga, si falla, con
   // «reducir movimiento» o con ahorro de datos, y lo que se amplía al pulsar. Solo se descarga y se mueve a la vista.
+  // Se baja entero y se pone como blob: la web no sirve los vídeos por trozos y Safari (iPhone) los necesita así.
   function clips() {
     var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)')
-    if ((quieto && quieto.matches) || (navigator.connection && navigator.connection.saveData) || !window.IntersectionObserver) return
+    if ((quieto && quieto.matches) || (navigator.connection && navigator.connection.saveData) || !window.IntersectionObserver || !window.fetch) return
     Array.prototype.forEach.call(document.querySelectorAll('.captura[data-clip]'), function (caja) {
       var v = document.createElement('video')
+      var aLaVista = false
+      var bajada = null
+      function mover() {
+        if (!aLaVista) return v.pause()
+        var p = v.play()
+        if (p) p.catch(function () { /* el navegador no deja: se queda la captura */ })
+      }
       v.muted = true
       v.loop = true
       v.preload = 'none'
@@ -509,11 +517,13 @@
       v.setAttribute('aria-hidden', 'true')
       v.addEventListener('playing', function () { v.classList.add('visto') })
       new IntersectionObserver(function (vistas) {
-        if (vistas[vistas.length - 1].isIntersecting) {
-          if (!v.getAttribute('src')) v.src = raiz + 'img/clips/' + caja.getAttribute('data-clip') + (este[1] ? '-' + este[1].slice(0, -1) : '') + '.mp4'
-          var p = v.play()
-          if (p) p.catch(function () { /* el navegador no deja: se queda la captura */ })
-        } else v.pause()
+        aLaVista = vistas[vistas.length - 1].isIntersecting
+        if (aLaVista && !bajada) {
+          bajada = fetch(raiz + 'img/clips/' + caja.getAttribute('data-clip') + (este[1] ? '-' + este[1].slice(0, -1) : '') + '.mp4')
+            .then(function (r) { if (!r.ok) throw new Error(r.status); return r.blob() })
+            .then(function (b) { v.src = URL.createObjectURL(b); mover() })
+            .catch(function () { /* sin vídeo: se queda la captura */ })
+        } else if (v.src) mover()
       }, { threshold: 0.25 }).observe(caja)
       caja.appendChild(v)
     })
