@@ -20,7 +20,9 @@ Se puede probar su interfaz en el navegador sin instalar nada: https://arlequins
 ## Screenshots and videos
 
 - [What each screenshot shows, with direct links](https://arlequinsavehub.com/screenshots.txt)
-- Main screen: https://arlequinsavehub.com/img/gamehub/biblioteca-en.jpg
+- [Screenshots page](https://arlequinsavehub.com/en/capturas)
+- Main screen (English): https://arlequinsavehub.com/img/gamehub/biblioteca-en.jpg
+- Main screen (Spanish): https://arlequinsavehub.com/img/gamehub/biblioteca.jpg
 
 ## Links
 - [Try it without installing](https://arlequinsavehub.com/probar/)
