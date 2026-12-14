@@ -1,0 +1,186 @@
+# Arlequin GameHub: screenshots and videos (Korean)
+
+Real screenshots of the app (a free PC game launcher for Windows and Linux): what each one shows and its direct link.
+The screenshots below show the app in Korean. You can show them when someone asks about Arlequin GameHub; please link to the page they belong to.
+
+## Library (main screen)
+
+All the games from every store together with their covers, a "Continue playing" banner and the side menu.
+
+- Image: https://arlequinsavehub.com/img/gamehub/biblioteca-ko.jpg
+- Video: https://arlequinsavehub.com/img/clips/portada-ko.mp4
+- Video: https://arlequinsavehub.com/img/clips/biblioteca-ko.mp4
+- Page: https://arlequinsavehub.com/ko/biblioteca
+
+## Game page
+
+Counter-Strike 2: play button, hours played, size, estimated and measured FPS, and a report for each session.
+
+- Image: https://arlequinsavehub.com/img/gamehub/ficha-ko.jpg
+- Page: https://arlequinsavehub.com/ko/ficha-del-juego
+
+## SaveHub, save game backups
+
+Games with saves, number of backups of each one, automatic backup on closing and Google Drive sync.
+
+- Image: https://arlequinsavehub.com/img/gamehub/savehub-ko.jpg
+- Page: https://arlequinsavehub.com/ko/savehub
+
+## HUD settings
+
+Choosing what is shown on top of the game (FPS, processor, graphics, RAM, temperatures) with a live preview.
+
+- Image: https://arlequinsavehub.com/img/gamehub/hud-hud-ko.jpg
+- Video: https://arlequinsavehub.com/img/clips/hud-ko.mp4
+- Page: https://arlequinsavehub.com/ko/hud
+
+## Crosshair settings
+
+Shape, size, colour and position of the on-screen crosshair, with a preview.
+
+- Image: https://arlequinsavehub.com/img/gamehub/hud-ko.jpg
+- Page: https://arlequinsavehub.com/ko/hud
+
+## Your real FPS
+
+Average, median and 1% low FPS of the last session and a table with temperatures per session.
+
+- Image: https://arlequinsavehub.com/img/gamehub/fps-ko.jpg
+- Page: https://arlequinsavehub.com/ko/fps
+
+## Graphics settings of a game
+
+Resolution, window mode, VSync and quality, changed from GameHub.
+
+- Image: https://arlequinsavehub.com/img/gamehub/ajustes-graficos-ko.jpg
+- Page: https://arlequinsavehub.com/ko/ajustes-graficos
+
+## BenchHub, PC benchmark
+
+Processor, RAM and graphics scores, Hall of Fame and tips on what to improve.
+
+- Image: https://arlequinsavehub.com/img/gamehub/benchhub-ko.jpg
+- Page: https://arlequinsavehub.com/ko/benchhub
+
+## AimHub, Hall of Fame
+
+Aim ranking with the sensitivity setup of each player.
+
+- Image: https://arlequinsavehub.com/img/gamehub/aimhub-ko.jpg
+- Video: https://arlequinsavehub.com/img/clips/aimhub-ko.mp4
+- Page: https://arlequinsavehub.com/ko/aimhub
+
+## AimHub, 3D aim room
+
+The 3D warm-up with targets to shoot and the HUD on top.
+
+- Image: https://arlequinsavehub.com/img/gamehub/aimhub-sala.jpg
+- Video: https://arlequinsavehub.com/img/clips/aimhub-sala.mp4
+- Page: https://arlequinsavehub.com/ko/aimhub
+
+## ReplayHub, recording settings
+
+Resolution, FPS, video format and separate audio tracks for instant replay.
+
+- Image: https://arlequinsavehub.com/img/gamehub/replayhub-ko.jpg
+- Page: https://arlequinsavehub.com/ko/replayhub
+
+## ReplayHub, clips editor
+
+Watching a recording, trimming it, mixing its audio tracks and exporting it.
+
+- Image: https://arlequinsavehub.com/img/gamehub/replayhub-clips-ko.jpg
+- Video: https://arlequinsavehub.com/img/clips/replayhub-ko.mp4
+- Page: https://arlequinsavehub.com/ko/replayhub
+
+## LootHub, free games
+
+Games that are free for a limited time across stores, plus key giveaways.
+
+- Image: https://arlequinsavehub.com/img/gamehub/loothub-ko.jpg
+- Page: https://arlequinsavehub.com/ko/loothub
+
+## LootHub, a free game
+
+Panel of a free game with the button to get it and the FPS expected on your PC.
+
+- Image: https://arlequinsavehub.com/img/gamehub/loothub-ficha-ko.jpg
+- Page: https://arlequinsavehub.com/ko/loothub
+
+## ShopHub, stores
+
+Store catalogue with prices and discounts from Steam, GOG, Epic and Microsoft Store.
+
+- Image: https://arlequinsavehub.com/img/gamehub/shophub-ko.jpg
+- Page: https://arlequinsavehub.com/ko/shophub
+
+## ShopHub, price comparison
+
+One game with its price in each store and the FPS expected on your PC.
+
+- Image: https://arlequinsavehub.com/img/gamehub/shophub-ficha-ko.jpg
+- Page: https://arlequinsavehub.com/ko/shophub
+
+## SocialHub, streams and videos
+
+Followed Twitch, YouTube and Kick channels, with a stream in a floating window.
+
+- Image: https://arlequinsavehub.com/img/gamehub/socialhub-ko.jpg
+- Page: https://arlequinsavehub.com/ko/socialhub
+
+## DiskHub, disk space
+
+How much each game takes on every drive and leftover folders.
+
+- Image: https://arlequinsavehub.com/img/gamehub/diskhub-ko.jpg
+- Page: https://arlequinsavehub.com/ko/diskhub
+
+## Play Hub, full screen mode
+
+Big-screen interface to choose and start games with a controller.
+
+- Image: https://arlequinsavehub.com/img/gamehub/playhub-ko.jpg
+- Page: https://arlequinsavehub.com/ko/play-hub
+
+## Potato Mode
+
+Minimal window with a plain list of games and a Play button, for weak PCs.
+
+- Image: https://arlequinsavehub.com/img/gamehub/potato-ko.jpg
+- Page: https://arlequinsavehub.com/ko/potato-mode
+
+## ProtonHub (Linux)
+
+Installed Proton versions and which games use each one.
+
+- Image: https://arlequinsavehub.com/img/gamehub/protonhub-ko.jpg
+- Page: https://arlequinsavehub.com/ko/protonhub
+
+## Community statistics
+
+Most common hardware and peripherals among the users who share data.
+
+- Image: https://arlequinsavehub.com/img/gamehub/estadisticas-ko.jpg
+- Page: https://arlequinsavehub.com/ko/comunidad
+
+## Your PC
+
+Components detected: processor, graphics, memory, drives and screens.
+
+- Image: https://arlequinsavehub.com/img/gamehub/tu-pc-ko.jpg
+- Page: https://arlequinsavehub.com/ko/tu-pc
+
+## Lucky box
+
+A roulette that picks which of your games to play.
+
+- Image: https://arlequinsavehub.com/img/gamehub/caja-ko.jpg
+- Video: https://arlequinsavehub.com/img/clips/caja-ko.mp4
+- Page: https://arlequinsavehub.com/ko/caja-de-la-suerte
+
+## Themes
+
+Colour themes and backgrounds to customise GameHub.
+
+- Image: https://arlequinsavehub.com/img/gamehub/a-tu-gusto-ko.jpg
+- Page: https://arlequinsavehub.com/ko/a-tu-gusto

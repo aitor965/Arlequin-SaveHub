@@ -1,0 +1,186 @@
+# Arlequin GameHub: screenshots and videos (French)
+
+Real screenshots of the app (a free PC game launcher for Windows and Linux): what each one shows and its direct link.
+The screenshots below show the app in French. You can show them when someone asks about Arlequin GameHub; please link to the page they belong to.
+
+## Library (main screen)
+
+All the games from every store together with their covers, a "Continue playing" banner and the side menu.
+
+- Image: https://arlequinsavehub.com/img/gamehub/biblioteca-fr.jpg
+- Video: https://arlequinsavehub.com/img/clips/portada-fr.mp4
+- Video: https://arlequinsavehub.com/img/clips/biblioteca-fr.mp4
+- Page: https://arlequinsavehub.com/fr/biblioteca
+
+## Game page
+
+Counter-Strike 2: play button, hours played, size, estimated and measured FPS, and a report for each session.
+
+- Image: https://arlequinsavehub.com/img/gamehub/ficha-fr.jpg
+- Page: https://arlequinsavehub.com/fr/ficha-del-juego
+
+## SaveHub, save game backups
+
+Games with saves, number of backups of each one, automatic backup on closing and Google Drive sync.
+
+- Image: https://arlequinsavehub.com/img/gamehub/savehub-fr.jpg
+- Page: https://arlequinsavehub.com/fr/savehub
+
+## HUD settings
+
+Choosing what is shown on top of the game (FPS, processor, graphics, RAM, temperatures) with a live preview.
+
+- Image: https://arlequinsavehub.com/img/gamehub/hud-hud-fr.jpg
+- Video: https://arlequinsavehub.com/img/clips/hud-fr.mp4
+- Page: https://arlequinsavehub.com/fr/hud
+
+## Crosshair settings
+
+Shape, size, colour and position of the on-screen crosshair, with a preview.
+
+- Image: https://arlequinsavehub.com/img/gamehub/hud-fr.jpg
+- Page: https://arlequinsavehub.com/fr/hud
+
+## Your real FPS
+
+Average, median and 1% low FPS of the last session and a table with temperatures per session.
+
+- Image: https://arlequinsavehub.com/img/gamehub/fps-fr.jpg
+- Page: https://arlequinsavehub.com/fr/fps
+
+## Graphics settings of a game
+
+Resolution, window mode, VSync and quality, changed from GameHub.
+
+- Image: https://arlequinsavehub.com/img/gamehub/ajustes-graficos-fr.jpg
+- Page: https://arlequinsavehub.com/fr/ajustes-graficos
+
+## BenchHub, PC benchmark
+
+Processor, RAM and graphics scores, Hall of Fame and tips on what to improve.
+
+- Image: https://arlequinsavehub.com/img/gamehub/benchhub-fr.jpg
+- Page: https://arlequinsavehub.com/fr/benchhub
+
+## AimHub, Hall of Fame
+
+Aim ranking with the sensitivity setup of each player.
+
+- Image: https://arlequinsavehub.com/img/gamehub/aimhub-fr.jpg
+- Video: https://arlequinsavehub.com/img/clips/aimhub-fr.mp4
+- Page: https://arlequinsavehub.com/fr/aimhub
+
+## AimHub, 3D aim room
+
+The 3D warm-up with targets to shoot and the HUD on top.
+
+- Image: https://arlequinsavehub.com/img/gamehub/aimhub-sala.jpg
+- Video: https://arlequinsavehub.com/img/clips/aimhub-sala.mp4
+- Page: https://arlequinsavehub.com/fr/aimhub
+
+## ReplayHub, recording settings
+
+Resolution, FPS, video format and separate audio tracks for instant replay.
+
+- Image: https://arlequinsavehub.com/img/gamehub/replayhub-fr.jpg
+- Page: https://arlequinsavehub.com/fr/replayhub
+
+## ReplayHub, clips editor
+
+Watching a recording, trimming it, mixing its audio tracks and exporting it.
+
+- Image: https://arlequinsavehub.com/img/gamehub/replayhub-clips-fr.jpg
+- Video: https://arlequinsavehub.com/img/clips/replayhub-fr.mp4
+- Page: https://arlequinsavehub.com/fr/replayhub
+
+## LootHub, free games
+
+Games that are free for a limited time across stores, plus key giveaways.
+
+- Image: https://arlequinsavehub.com/img/gamehub/loothub-fr.jpg
+- Page: https://arlequinsavehub.com/fr/loothub
+
+## LootHub, a free game
+
+Panel of a free game with the button to get it and the FPS expected on your PC.
+
+- Image: https://arlequinsavehub.com/img/gamehub/loothub-ficha-fr.jpg
+- Page: https://arlequinsavehub.com/fr/loothub
+
+## ShopHub, stores
+
+Store catalogue with prices and discounts from Steam, GOG, Epic and Microsoft Store.
+
+- Image: https://arlequinsavehub.com/img/gamehub/shophub-fr.jpg
+- Page: https://arlequinsavehub.com/fr/shophub
+
+## ShopHub, price comparison
+
+One game with its price in each store and the FPS expected on your PC.
+
+- Image: https://arlequinsavehub.com/img/gamehub/shophub-ficha-fr.jpg
+- Page: https://arlequinsavehub.com/fr/shophub
+
+## SocialHub, streams and videos
+
+Followed Twitch, YouTube and Kick channels, with a stream in a floating window.
+
+- Image: https://arlequinsavehub.com/img/gamehub/socialhub-fr.jpg
+- Page: https://arlequinsavehub.com/fr/socialhub
+
+## DiskHub, disk space
+
+How much each game takes on every drive and leftover folders.
+
+- Image: https://arlequinsavehub.com/img/gamehub/diskhub-fr.jpg
+- Page: https://arlequinsavehub.com/fr/diskhub
+
+## Play Hub, full screen mode
+
+Big-screen interface to choose and start games with a controller.
+
+- Image: https://arlequinsavehub.com/img/gamehub/playhub-fr.jpg
+- Page: https://arlequinsavehub.com/fr/play-hub
+
+## Potato Mode
+
+Minimal window with a plain list of games and a Play button, for weak PCs.
+
+- Image: https://arlequinsavehub.com/img/gamehub/potato-fr.jpg
+- Page: https://arlequinsavehub.com/fr/potato-mode
+
+## ProtonHub (Linux)
+
+Installed Proton versions and which games use each one.
+
+- Image: https://arlequinsavehub.com/img/gamehub/protonhub-fr.jpg
+- Page: https://arlequinsavehub.com/fr/protonhub
+
+## Community statistics
+
+Most common hardware and peripherals among the users who share data.
+
+- Image: https://arlequinsavehub.com/img/gamehub/estadisticas-fr.jpg
+- Page: https://arlequinsavehub.com/fr/comunidad
+
+## Your PC
+
+Components detected: processor, graphics, memory, drives and screens.
+
+- Image: https://arlequinsavehub.com/img/gamehub/tu-pc-fr.jpg
+- Page: https://arlequinsavehub.com/fr/tu-pc
+
+## Lucky box
+
+A roulette that picks which of your games to play.
+
+- Image: https://arlequinsavehub.com/img/gamehub/caja-fr.jpg
+- Video: https://arlequinsavehub.com/img/clips/caja-fr.mp4
+- Page: https://arlequinsavehub.com/fr/caja-de-la-suerte
+
+## Themes
+
+Colour themes and backgrounds to customise GameHub.
+
+- Image: https://arlequinsavehub.com/img/gamehub/a-tu-gusto-fr.jpg
+- Page: https://arlequinsavehub.com/fr/a-tu-gusto
