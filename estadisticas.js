@@ -470,31 +470,35 @@
       var filtrable = conFiltros && s.filtros.indexOf(detalle) >= 0 && columnas.indexOf(detalle) >= 0
       var max = maxDe(filas)
       var total = filas.reduce(function (a, f) { return a + f.equipos }, 0)
-      function fila(c, f, mx, sangria, extra) {
-        return '<div class="est-fila' + (sangria ? sangria > 1 ? ' sangria dos' : ' sangria' : '') + '"><span class="est-valor" title="' + esc(f.valor) + '">' + nombreHtml(c, f.valor) + '</span>' +
+      function fila(c, f, mx, sangria, extra, puesto) {
+        return '<div class="est-fila' + (sangria ? sangria > 1 ? ' sangria dos' : ' sangria' : '') + '"><span class="est-puesto">' + puesto + '</span><span class="est-valor" title="' + esc(f.valor) + '">' + nombreHtml(c, f.valor) + '</span>' +
           barra(f.porcentaje, colorMarca(c, f.valor) || s.color, mx, f.valor) + cifra(f) + (extra || (modelos ? '<span class="est-modelos"></span>' : '')) +
           (filtrable && !sangria && c === detalle && f.valor !== 'Otros' ? '<button type="button" class="est-embudo" data-filtrar="' + esc(f.valor) + '" title="' + esc(t('Filtrar por esto')) + '" aria-label="' + esc(t('Filtrar por esto')) + '">' + EMBUDO + '</button>' : filtrable ? '<span class="est-embudo"></span>' : '') + '</div>'
       }
       // Sistema operativo: cada fila lleva sus versiones (Linux: distros y, dentro de cada una, sus versiones).
-      function filaSO(n, ruta, nivel) {
+      function filaSO(n, ruta, nivel, puesto) {
         var clave = ruta + '/' + n.valor, hijos = n.versiones || [], abierta = abiertas[clave]
         var boton = hijos.length ? '<button type="button" class="est-modelos" data-marca="' + esc(clave) + '" style="color:' + s.color + '" aria-expanded="' + !!abierta + '" title="' + esc(t('Ver sus versiones')) + '">' + hijos.length + ' ' + (abierta ? '▴' : '▾') + '</button>' : ''
-        return fila(SO, n, max, nivel, boton) + (abierta ? hijos.map(function (x) { return filaSO(x, clave, nivel + 1) }).join('') : '')
+        var numHijos = puestosDe(hijos)
+        return fila(SO, n, max, nivel, boton, puesto) + (abierta ? hijos.map(function (x, k) { return filaSO(x, clave, nivel + 1, numHijos[k]) }).join('') : '')
       }
-      var lista = filas.map(function (f) {
-        if (detalle === SO) return filaSO(f, '', 0)
+      var num = puestosDe(filas)
+      var lista = filas.map(function (f, i) {
+        if (detalle === SO) return filaSO(f, '', 0, num[i])
         var suyos = modelos ? modelos.filter(function (m) { return m.valor !== 'Otros' && String(m.valor).toLowerCase().indexOf(String(f.valor).toLowerCase()) >= 0 }) : []
         var abierta = abiertas[f.valor]
         var extra = suyos.length ? '<button type="button" class="est-modelos" data-marca="' + esc(f.valor) + '" style="color:' + s.color + '" title="' + esc(t('Ver sus modelos')) + '">' + suyos.length + ' ' + (abierta ? '▴' : '▾') + '</button>' : ''
-        return fila(detalle, f, max, false, extra) + (abierta ? suyos.map(function (m) { return fila(MODELOS_DE[detalle], m, Math.max.apply(null, suyos.map(function (x) { return x.porcentaje })), true) }).join('') : '')
+        var numSuyos = puestosDe(suyos)
+        return fila(detalle, f, max, false, extra, num[i]) + (abierta ? suyos.map(function (m, k) { return fila(MODELOS_DE[detalle], m, Math.max.apply(null, suyos.map(function (x) { return x.porcentaje })), true, '', numSuyos[k]) }).join('') : '')
       }).join('')
       var h2 = '<div class="hall-capa-caja cristal est-detalle" role="dialog" aria-modal="true" aria-label="' + esc(nombreCategoria(detalle)) + '"><div class="hall-capa-cabeza"><b>' + esc(nombreCategoria(detalle)) + '</b>' +
         '<button type="button" class="hall-capa-x" data-cerrar aria-label="' + esc(t('Cerrar')) + '">✕</button></div>' +
         '<p class="hall-capa-ayuda">' + esc(tp('1 respuesta', '{n} respuestas', total) + ' · ' + tp('1 valor distinto', '{n} valores distintos', filas.length)) + '</p><div class="est-detalle-lista' + (junto ? ' dos' : '') + '">'
       if (junto) {
         var mj = Math.max.apply(null, junto.map(function (f) { return f.porcentaje }))
+        var numJunto = puestosDe(junto)
         h2 += '<div><p class="est-grupo-top">' + esc(t('Cantidad')) + '</p>' + lista + '</div><div><p class="est-grupo-top">' + esc(t('Tamaño')) + '</p>' +
-          junto.map(function (f) { return fila(JUNTO[detalle], f, mj) }).join('') + '</div>'
+          junto.map(function (f, k) { return fila(JUNTO[detalle], f, mj, false, '', numJunto[k]) }).join('') + '</div>'
       } else h2 += '<div>' + lista + '</div>'
       h2 += '</div>' + (NOTAS[detalle] ? '<p class="est-nota">' + esc(t(NOTAS[detalle])) + '</p>' : '') +
         (modelos ? '<p class="est-nota">' + esc(t('Pulsa el número de una marca para ver sus modelos.')) + '</p>' : '') +
@@ -538,11 +542,12 @@
     filas.forEach(function (f, i) { n.push(i ? n[i - 1] + (valor(f) === valor(filas[i - 1]) ? 0 : 1) : 1) })
     return n
   }
+  // «Otros» y «Sin marca conocida» no empatan con nadie.
+  function puestosDe(filas) { return puestos(filas, function (f) { return sinValor(f.valor) ? f.valor : f.equipos }) }
   // Una tarjeta: las 5 primeras con su barra y «Ver todos».
   function categoria(c, todas, color) {
     var max = maxDe(todas)
-    // «Otros» y «Sin marca conocida» no empatan con nadie.
-    var num = puestos(todas, function (f) { return sinValor(f.valor) ? f.valor : f.equipos })
+    var num = puestosDe(todas)
     return '<div class="cristal est-tarjeta" data-abrir="' + esc(c) + '" title="' + esc(t('Ver el detalle')) + '"><p class="est-tarjeta-titulo">' + esc(nombreCategoria(c)) + '</p>' +
       todas.slice(0, VISIBLES).map(function (f, k) {
         return '<div class="est-fila"><span class="est-puesto">' + num[k] + '</span><span class="est-valor" title="' + esc(f.valor) + '">' + nombreHtml(c, f.valor) + '</span>' +
