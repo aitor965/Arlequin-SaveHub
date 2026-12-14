@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.10.beta1",
+  "tag_name": "v26.12.11-beta.1",
+  "published_at": "2026-12-14T21:35:39Z",
+  "body": "- Opciones: nuevo «Tamaño de la interfaz» en Aspecto (automática o del 70 al 125 %).\n- Biblioteca: elige carátula y fondo con las flechas de la ficha, o pon tu imagen a cualquier juego; las sagas salen mejor ordenadas; en Dofus, horas por clase y resumen del mes.\n- ShopHub: las versiones de un juego van en una sola tarjeta, con aviso de lo que aún no ha salido y de cuándo acaban las ofertas.\n- Ficha del juego: en Prioridad va marcada la que el juego lleva de verdad.\n- Tu PC: ya no salen altavoces como cascos ni nombres raros de gráfica o teclado.\n- Estadísticas: la ventana de detalle enseña la posición de cada fila.\n- HUD y mirilla: las etiquetas de hora y placa salen en tu idioma.\n- AimHub: el Calentamiento es un filtro aparte en «Tu evolución».\n- ReplayHub: nombres de las pistas en tu idioma y «No volver a recordar» en el aviso de Directos.\n- EmuHub y TVHub: el aviso «en pruebas» se puede no volver a mostrar."
+ },
+ {
   "name": "Arlequin GameHub 26.12.10",
   "tag_name": "v26.12.10",
   "published_at": "2026-12-13T04:39:48Z",
