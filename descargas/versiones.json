@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.10.beta2",
+  "tag_name": "v26.12.11-beta.2",
+  "published_at": "2026-12-15T07:25:38Z",
+  "body": "- ReplayHub: el directo tiene su propia ventana (chat, estado y botones, fuera de las capturas); vuelve el chat en pantalla de Kick y el de YouTube funciona sin iniciar sesión; silenciar por fuente, ruido del micro y pistas extra en directos.\n- Biblioteca: los juegos sin carátula o sin fondo reciben uno de SteamGridDB (lo puesto a mano manda).\n- FixHub: carátulas en formato 2:3 como la biblioteca, de SteamGridDB si el juego no tiene.\n- SaveHub: los avisos de juegos sin copia, más compactos y con opciones para no recordarlos.\n- DiskHub: pulsar la fila de un juego abre su carpeta, y cada juego tiene un botón de carpeta.\n- AimHub: fondos de la mirilla sin cortes; «Interior oscuro» pasa a llamarse «Ladrillos».\n- ShopHub: la ficha de un juego de GOG, Epic o Microsoft ya no se queda para siempre en «Mirando los requisitos…».\n- LootHub: «Ver ocultos» se recuerda.\n- Opciones: el idioma «Automático» sigue al de Windows; las flechas de los campos numéricos van una al lado de la otra (‹ ›).\n- Datos: un archivo de datos dañado con algo aprovechable se rescata y el original queda apartado."
+ },
+ {
   "name": "Arlequin GameHub 26.12.10.beta1",
   "tag_name": "v26.12.11-beta.1",
   "published_at": "2026-12-14T21:35:39Z",
