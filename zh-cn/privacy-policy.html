@@ -37,7 +37,7 @@
 
 <main class="contenedor legal">
   <h1>隐私政策</h1>
-  <p class="fecha">最后更新：2026 年 12 月 14 日 · 适用于 Arlequin GameHub（包括其存档备份部分 SaveHub）· 本文是<a href="../privacy-policy.html">西班牙语版本</a>的翻译，如有疑问，以西班牙语版本为准。</p>
+  <p class="fecha">最后更新：2026 年 12 月 15 日 · 适用于 Arlequin GameHub（包括其存档备份部分 SaveHub）· 本文是<a href="../privacy-policy.html">西班牙语版本</a>的翻译，如有疑问，以西班牙语版本为准。</p>
 
   <div class="caja">
     <strong>简而言之：</strong>Arlequin GameHub 在你的电脑上运行。它不需要账户，不显示广告，你的存档保留在你的电脑上，除非你决定把备份上传到你自己的 Google Drive、OneDrive 或 Dropbox 账户。第一次打开时，会向你提供<b>帮助改进 Arlequin</b>选项，它会匿名分享存档路径、电脑硬件、每天玩游戏的分钟数（附带游戏和每次游玩的 .exe），以及（如果你开启）你游戏时的 FPS（第 3 节）。会以“是”或“否”询问你（不会预先选好），之后也可以在选项中更改。
@@ -94,7 +94,7 @@
       <tr><td>Cloudflare</td><td>仅在开启网络指标时（第 3.2 节）。</td>
         <td>针对 <code>speed.cloudflare.com</code> 的网速测试。</td></tr>
       <tr><td>Twitch、YouTube、Kick、TikTok 或其他服务器（ReplayHub 直播）</td><td>仅在你从 <b>ReplayHub → 直播</b>开播、在屏幕上显示聊天或使用 Twitch 或 Kick 登录时。</td>
-        <td>直播时，画面（如果你添加了摄像头，也包括摄像头画面）、声音和你的推流密钥直接发送到你选择的平台；这些都不经过 Arlequin。在屏幕上显示聊天时，GameHub 用频道名连接 Twitch 聊天。登录时，GameHub 与 <code>id.twitch.tv</code> 和 <code>api.twitch.tv</code> 通信，或与 <code>id.kick.com</code>、<code>api.kick.com</code> 以及 Arlequin 在 Cloudflare 上的一台服务器通信，该服务器只把代码转给 Kick，不保存任何内容。如果你在场景中添加“提醒”来源，直播时 GameHub 会收到新关注和新订阅的通知（发生了什么以及对方的公开名称）：Twitch 的直接接收，Kick 的通过同一台 Arlequin 服务器接收，该服务器只转发给你，不保存任何内容。登录后，它还会向 Twitch 和 Kick 查询观众人数，用于结束时的总结。设置中的上传测试只在你运行时，通过 <code>speed.cloudflare.com</code> 测量速度。密钥和登录会话加密保存在你的电脑上。</td></tr>
+        <td>直播时，画面（如果你添加了摄像头，也包括摄像头画面）、声音和你的推流密钥直接发送到你选择的平台；这些都不经过 Arlequin。在屏幕上显示聊天时，GameHub 用频道名连接 Twitch、Kick 或 YouTube 聊天。登录时，GameHub 与 <code>id.twitch.tv</code> 和 <code>api.twitch.tv</code> 通信，或与 <code>id.kick.com</code>、<code>api.kick.com</code> 以及 Arlequin 在 Cloudflare 上的一台服务器通信，该服务器只把代码转给 Kick，不保存任何内容。如果你在场景中添加“提醒”来源，直播时 GameHub 会收到新关注和新订阅的通知（发生了什么以及对方的公开名称）：Twitch 的直接接收，Kick 的通过同一台 Arlequin 服务器接收，该服务器只转发给你，不保存任何内容。登录后，它还会向 Twitch 和 Kick 查询观众人数，用于结束时的总结。设置中的上传测试只在你运行时，通过 <code>speed.cloudflare.com</code> 测量速度。密钥和登录会话加密保存在你的电脑上。</td></tr>
       <tr><td>通过家庭网络连接你的手机（RemoteHub）</td><td>仅当你在 GameHub 中开启 <b>RemoteHub</b> 时。</td>
         <td>GameHub 只为你的家庭网络开放一个端口，你的手机（通过二维码）直接连接到它，用来控制 GameHub 和电脑，并当作手柄使用；这些都不会发送到互联网，也不经过 Arlequin。指令使用二维码中提供的密钥签名。如果你把手机当作手柄使用而缺少 ViGEmBus 驱动，GameHub 会从其 GitHub 官方页面下载，GitHub 可以看到你的 IP 地址。</td></tr>
       <tr><td>家庭网络中的电视（TVHub）</td><td>仅当你在 GameHub 中使用 <b>TVHub</b> 时。</td>
