@@ -1,7 +1,7 @@
 {
   "bench": true,
   "descripcion": "Adónde envía GameHub los datos de 'Ayuda a mejorar Arlequin'. Lo firma Control Hub: cambiado a mano, los GameHub nuevos no lo usan.",
-  "firma": "untrusted comment: signature from rsign secret key\nRUSMQiJ48X8PnRSXNkdY3hwVYFyJhyKk0Oc9JXgjzG0kwZ7WW3D48OhDYYRZ7WAlezkiHfOQFscMqOvWZBQJ78hDwknbqqUjQg4=\ntrusted comment: arlequin-servidor\nA2ILyfvpRwdu+ciTxstocQG9ylNu17hy5xbIzd1RPkyE0LWtStzMb9R4uLU3JXeqS1IMO9PCaBkSc20efum8Cw==\n",
+  "firma": "untrusted comment: signature from rsign secret key\nRUSMQiJ48X8PnfvYYYPsWyRUZSJG8hksG8eNrcZSrMciUF1dVs9zgXPEmrCe7S+bX9nBVU2H6/bKyAXrKFp5G0YKnuNs6U4uLwg=\ntrusted comment: arlequin-servidor\nAScQWWV4s7d+C0PIoDRel6v7XVscIo+lCcHonp4k65FkhTOmuhk6dvOHLZ6qJw1zOKFDdD5ShM5onKrYUDOWDw==\n",
   "hardware": true,
   "partidas": true,
   "url": "https://script.google.com/macros/s/AKfycbyVnUrLYy4QfVnOjNgQ-S9LoKpdd2gm9tkf0p9InrfVN64XscxtQxPqdHLotg8kcWIN5g/exec"
