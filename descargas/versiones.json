@@ -1,5 +1,11 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.11",
+  "tag_name": "v26.12.11",
+  "published_at": "2026-12-15T22:05:49Z",
+  "body": "- Directos: ventana del directo aparte (chat, estado, vista previa, fuentes, mezclador, «Emitir en» y más), con apartados que se mueven, se redimensionan y se reordenan; chat en pantalla de Kick y YouTube sin iniciar sesión.\n- Directos: las grabaciones y directos se pueden subir a la nube mientras se graban (Google Drive y Dropbox), y con una grabación en marcha el sonido y la imagen quedan bloqueados.\n- Biblioteca: carátulas y fondos de SteamGridDB para los juegos que no los tienen, con flechas para cambiarlos e imagen propia en cualquier juego; sagas por fecha original.\n- FixHub: carátulas en formato 2:3 como la biblioteca.\n- SaveHub: avisos de juegos sin copia más compactos y con opción de no recordarlos.\n- DiskHub: pulsar la fila de un juego abre su carpeta.\n- AimHub: fondos de la mirilla sin cortes; «Interior oscuro» pasa a ser «Ladrillos».\n- ShopHub: la ficha de GOG, Epic o Microsoft ya no se queda cargando.\n- Opciones: «Tamaño de la interfaz» y «Ahorro de memoria».\n- Tu PC: RAM soldada de portátiles con su tipo y velocidad; fuera altavoces como cascos y «compatible con VGA» como gráfica.\n- Estadísticas: posiciones en el detalle."
+ },
+ {
   "name": "Arlequin GameHub 26.12.10.beta2",
   "tag_name": "v26.12.11-beta.2",
   "published_at": "2026-12-15T07:25:38Z",
