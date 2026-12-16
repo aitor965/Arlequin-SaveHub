@@ -1,5 +1,12 @@
 [
  {
+  "visible": "26.12.0.beta22",
+  "version": "26.12.0-beta.22",
+  "base_windows": "26.12.11",
+  "published_at": "2026-12-16T06:24:51Z",
+  "body": "- ReplayHub: ahora son dos botones, «Grabar y emitir» (con sus apartados) y «Mis clips».\n- ReplayHub: puedes cortar el archivo del directo o de la grabación con un botón o una tecla que eliges, y las teclas se cambian de verdad en KDE.\n- ReplayHub: En directo es el primer apartado, con botones por plataforma, y las escenas ocupan todo el ancho."
+ },
+ {
   "visible": "26.12.0.beta21",
   "version": "26.12.0-beta.21",
   "base_windows": "26.12.8.beta6",
