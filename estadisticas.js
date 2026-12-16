@@ -148,10 +148,12 @@
   function reparto(filas, i) {
     var cuenta = {}, orden = []
     filas.forEach(function (f) {
-      var v = f[i]
-      if (v == null || v === '') return
-      if (!(v in cuenta)) { cuenta[v] = 0; orden.push(v) }
-      cuenta[v]++
+      // Un PC con arranque doble lleva varios sistemas en su casilla (lista): cuenta en cada uno, pero sigue siendo una fila.
+      ;[].concat(f[i]).forEach(function (v) {
+        if (v == null || v === '') return
+        if (!(v in cuenta)) { cuenta[v] = 0; orden.push(v) }
+        cuenta[v]++
+      })
     })
     var total = orden.reduce(function (a, v) { return a + cuenta[v] }, 0)
     return orden.map(function (v) { return { valor: v, equipos: cuenta[v], porcentaje: Math.round(1000 * cuenta[v] / total) / 10 } })
@@ -164,7 +166,7 @@
     var x = String(v), w = x.match(/^Windows \d+/)
     return w ? w[0] : sinValor(x) || /^Windows/.test(x) ? x : 'Linux'
   }
-  function mismoValor(c, a, b) { return c === SO && a != null && b != null ? familiaSO(a) === familiaSO(b) : a === b }
+  function mismoValor(c, a, b) { return c === SO && a != null && b != null ? [].concat(a).some(function (x) { return familiaSO(x) === familiaSO(b) }) : a === b }
   function caminoSO(valor) {
     var fam = familiaSO(valor), v = String(valor)
     if (fam !== 'Linux') return [fam, v === fam ? SIN_VERSION : v.slice(fam.length).trim()]
