@@ -47,7 +47,7 @@
   </div>
   <section id="versiones" style="padding-top: 40px">
     <div class="titulo-seccion" style="--c: var(--turquesa)">✦ Останні версії</div>
-    <p class="nota" style="margin: -6px 0 18px">Примітки до кожної версії написано іспанською.</p>
+    <p class="nota" style="margin: -6px 0 18px">Примітки до останніх версій перекладено; старіші поки іспанською.</p>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 28px; align-items: start">
       <div>
         <h3 style="margin: 0 0 4px; font-size: 22px; color: var(--turquesa)">Стабільна</h3>
@@ -225,6 +225,10 @@
     var ERROR = '<p class="nota">Не вдалося завантажити версії.</p>'
     var cajas = { estables: document.getElementById('lista-estables'), betas: document.getElementById('lista-betas') }
     var texto = function (s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML }
+    // Las notas están en español (`body`); si la versión trae su traducción a este idioma (`body_idiomas`), se enseña esa, con las mismas líneas.
+    var LANG = document.documentElement.lang || 'es'
+    var cuerpo = function (v) { return ((v.body_idiomas && v.body_idiomas[LANG]) || v.body || '').trim() }
+    var lineas = function (s) { return (s || '').trim().split(/\r?\n/).map(function (l) { return l.replace(/^\s*[-*•]\s*/, '').trim() }).filter(Boolean) }
     fetch('/descargas/versiones.json')
       .then(function (r) { return r.ok ? r.json() : Promise.reject() })
       .then(function (lista) {
@@ -264,15 +268,18 @@
       // si una línea no lo lleva, se adivina por sus palabras (puede caer en varios).
       var cosas = []
       betas.forEach(function (v, n) {
-        ;(v.body || '').trim().split(/\r?\n/).map(function (l) { return l.replace(/^\s*[-*•]\s*/, '').trim() }).filter(Boolean)
-          .forEach(function (l) {
+        // El apartado se saca de la línea en español; lo que se enseña, de la traducida (misma línea).
+        var es = lineas(v.body), tr = lineas(cuerpo(v))
+        if (tr.length !== es.length) tr = es
+        es.forEach(function (l, i) {
             var m = l.match(/^([^:]{2,30}):\s*(.+)$/)
-            var de, titulo = null, resto = l
+            var de, titulo = null, resto = tr[i]
+            var mt = tr[i].match(/^([^:：]{1,30})[:：]\s*(.+)$/)
             if (m) {
-              resto = m[2]
+              resto = mt ? mt[2] : m[2]
               var s = SECCIONES.filter(function (x) { return x[3] && x[3].test(m[1]) })[0]
               de = [s ? s[0] : 'otros']
-              if (!s) titulo = m[1].trim()
+              if (!s) titulo = (mt ? mt[1] : m[1]).trim()
             } else {
               de = SECCIONES.filter(function (x) { return x[3] && x[3].test(l) }).map(function (x) { return x[0] })
               if (!de.length) de = ['otros']
@@ -326,7 +333,7 @@
         var nombre = (v.name || v.tag_name).replace('Arlequin GameHub ', '')
         return '<div class="cristal version-publicada"' + (i === 0 ? ' style="box-shadow: inset 0 0 0 1px #1de9d066"' : '') + '>' +
           '<h3>' + texto(nombre) + (i === 0 ? ' <span class="chip" style="--c: var(--turquesa)">ОСТАННЯ</span>' : '') + ' <span class="fecha">' + texto(fecha) + '</span></h3>' +
-          '<p class="notas">' + texto((v.body || '').trim()) + '</p></div>'
+          '<p class="notas">' + texto(cuerpo(v)) + '</p></div>'
       }).join('')
     }
   })()

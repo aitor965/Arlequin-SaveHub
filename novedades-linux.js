@@ -64,7 +64,7 @@
       return '<div class="cristal version-publicada"' + (i === 0 ? ' style="box-shadow: inset 0 0 0 1px #ffd23f66"' : '') + '>' +
         '<h3>' + texto(v.visible) + (i === 0 ? ' <span class="chip" style="--c: var(--amarillo)">' + texto(T[2]) + '</span>' : '') + ' <span class="fecha">' + texto(fecha) + '</span></h3>' +
         (v.base_windows ? '<p class="nota" style="margin: 0 0 8px">' + texto(T[1].replace('{v}', v.base_windows)) + '</p>' : '') +
-        '<p class="notas" dir="ltr">' + texto((v.body || '').trim()) + '</p></div>'
+        '<p class="notas"' + (v.body_idiomas && v.body_idiomas[lang] ? '' : ' dir="ltr"') + '>' + texto(((v.body_idiomas && v.body_idiomas[lang]) || v.body || '').trim()) + '</p></div>'
     }).join('') : '<p class="nota">' + texto(T[3]) + '</p>'
   }
   var estables = linux.querySelector('[data-caja="estables"]'), betas = linux.querySelector('[data-caja="betas"]')
