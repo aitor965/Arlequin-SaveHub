@@ -1,5 +1,29 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.11.beta2",
+  "tag_name": "v26.12.12-beta.2",
+  "published_at": "2026-12-16T09:00:53Z",
+  "body": "- ReplayHub: en Windows ya puedes cortar el archivo con una tecla (Alt + F12, se cambia) y también la grabación a mano y «Grabar siempre» con el botón «Cortar», sin parar de grabar.",
+  "body_idiomas": {
+   "ar": "- ReplayHub: أصبح بإمكانك في Windows قص ملف التسجيل بمفتاح (Alt + F12، ويمكنك تغييره)، وقص التسجيل اليدوي و«التسجيل دائمًا» أيضًا بزر «قص»، دون إيقاف التسجيل.",
+   "ca": "- ReplayHub: al Windows ja pots tallar el fitxer amb una tecla (Alt + F12, es pot canviar) i també la gravació a mà i «Grava sempre», amb el botó «Talla», sense aturar la gravació.",
+   "de": "- ReplayHub: Unter Windows kannst du die Datei jetzt mit einer Taste teilen (Alt + F12, änderbar) und auch die manuelle Aufnahme und „Immer aufnehmen“ mit der Schaltfläche „Teilen“, ohne die Aufnahme zu stoppen.",
+   "en": "- ReplayHub: on Windows you can now split the file with a key (Alt + F12, you can change it), and also split manual recordings and “Always record” with the “Split” button, without stopping the recording.",
+   "fr": "- ReplayHub : sous Windows, tu peux désormais couper le fichier avec une touche (Alt + F12, modifiable), ainsi que l’enregistrement manuel et « Toujours enregistrer » avec le bouton « Couper », sans arrêter l’enregistrement.",
+   "hi": "- ReplayHub: अब Windows पर आप एक कुंजी (Alt + F12, बदली जा सकती है) से फ़ाइल काट सकते हैं, और «काटें» बटन से मैनुअल रिकॉर्डिंग और «हमेशा रिकॉर्ड करें» की फ़ाइल भी, रिकॉर्डिंग रोके बिना।",
+   "it": "- ReplayHub: su Windows ora puoi tagliare il file con un tasto (Alt + F12, modificabile) e anche la registrazione manuale e «Registra sempre» con il pulsante «Taglia», senza fermare la registrazione.",
+   "ja": "- ReplayHub：Windowsでもキー（Alt + F12、変更可能）でファイルを区切れるようになりました。手動録画と「常に録画」も「区切る」ボタンで、録画を止めずに区切れます。",
+   "ko": "- ReplayHub: 이제 Windows에서도 키(Alt + F12, 변경 가능)로 파일을 나눌 수 있고, 수동 녹화와 「항상 녹화」도 「나누기」 버튼으로 녹화를 멈추지 않고 나눌 수 있습니다.",
+   "pl": "- ReplayHub: w Windows możesz już uciąć plik klawiszem (Alt + F12, można zmienić), a także nagranie ręczne i „Zawsze nagrywaj” przyciskiem „Utnij”, bez przerywania nagrywania.",
+   "pt-BR": "- ReplayHub: no Windows você já pode cortar o arquivo com uma tecla (Alt + F12, dá para trocar) e também a gravação manual e “Gravar sempre” com o botão “Cortar”, sem parar a gravação.",
+   "ru": "- ReplayHub: в Windows теперь можно разделить файл клавишей (Alt + F12, её можно изменить), а также ручную запись и «Всегда записывать» кнопкой «Разделить», не останавливая запись.",
+   "th": "- ReplayHub: บน Windows ตัดไฟล์ได้ด้วยปุ่มลัดแล้ว (Alt + F12 เปลี่ยนได้) และตัดการบันทึกด้วยตนเองกับ «บันทึกเสมอ» ด้วยปุ่ม «ตัด» ได้ด้วย โดยไม่ต้องหยุดบันทึก",
+   "tr": "- ReplayHub: Windows’ta artık dosyayı bir tuşla (Alt + F12, değiştirilebilir) kesebilirsin; elle kayıt ve “Her zaman kaydet” de “Kes” düğmesiyle, kaydı durdurmadan kesilebilir.",
+   "uk": "- ReplayHub: у Windows тепер можна розділити файл клавішею (Alt + F12, її можна змінити), а також ручний запис і «Завжди записувати» кнопкою «Розділити», не зупиняючи запис.",
+   "zh-CN": "- ReplayHub：Windows 上现在可以用快捷键（Alt + F12，可修改）切分文件，手动录制和“始终录制”也可以用“切分”按钮切分，且无需停止录制。"
+  }
+ },
+ {
   "name": "Arlequin GameHub 26.12.11.beta1",
   "tag_name": "v26.12.12-beta.1",
   "published_at": "2026-12-16T08:22:05Z",
