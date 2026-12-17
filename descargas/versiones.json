@@ -1,5 +1,29 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.11.beta4",
+  "tag_name": "v26.12.12-beta.4",
+  "published_at": "2026-12-17T04:47:39Z",
+  "body": "- ReplayHub: los botones de la ventana del directo vuelven arriba en una sola línea y los datos, a la barra de abajo; la vista previa de Escenas y la de la ventana del directo se ponen y se quitan por separado.",
+  "body_idiomas": {
+   "en": "- ReplayHub: the live window's buttons go back on top in one line and the data in the bottom bar; the Scenes preview and the live window's preview are shown or hidden separately.",
+   "de": "- ReplayHub: Die Knöpfe des Live-Fensters sind wieder oben in einer Zeile und die Daten in der unteren Leiste; die Vorschau der Szenen und die des Live-Fensters lassen sich getrennt ein- und ausblenden.",
+   "fr": "- ReplayHub : les boutons de la fenêtre du direct reviennent en haut sur une seule ligne et les données dans la barre du bas ; l'aperçu de Scènes et celui de la fenêtre du direct s'affichent et se masquent séparément.",
+   "it": "- ReplayHub: i pulsanti della finestra della diretta tornano in alto su una sola riga e i dati nella barra in basso; l'anteprima di Scene e quella della finestra della diretta si mostrano e si nascondono separatamente.",
+   "pt-BR": "- ReplayHub: os botões da janela da transmissão voltam para cima em uma só linha e os dados para a barra de baixo; a pré-visualização de Cenas e a da janela da transmissão são mostradas e ocultadas separadamente.",
+   "ru": "- ReplayHub: кнопки окна трансляции снова сверху в одну строку, а данные — в нижней панели; предпросмотр «Сцен» и предпросмотр окна трансляции включаются и выключаются отдельно.",
+   "zh-CN": "- ReplayHub:直播窗口的按钮回到顶部并排成一行,数据放在底部栏;“场景”的预览和直播窗口的预览可分别显示或隐藏。",
+   "ar": "- ReplayHub: أزرار نافذة البث تعود إلى الأعلى في سطر واحد والبيانات في الشريط السفلي؛ معاينة «المشاهد» ومعاينة نافذة البث تُظهَر وتُخفى كلٌّ على حدة.",
+   "ca": "- ReplayHub: els botons de la finestra del directe tornen a dalt en una sola línia i les dades a la barra de baix; la vista prèvia d'Escenes i la de la finestra del directe es posen i es treuen per separat.",
+   "hi": "- ReplayHub: लाइव विंडो के बटन फिर से ऊपर एक ही पंक्ति में और डेटा नीचे की पट्टी में; दृश्य (Scenes) का प्रीव्यू और लाइव विंडो का प्रीव्यू अलग-अलग दिखाए या छिपाए जाते हैं।",
+   "ja": "- ReplayHub:配信ウィンドウのボタンが上に1行で戻り、データは下のバーに。シーンのプレビューと配信ウィンドウのプレビューを別々に表示/非表示できます。",
+   "ko": "- ReplayHub: 라이브 창의 버튼이 다시 위쪽 한 줄로, 데이터는 아래 막대로 돌아왔습니다. 장면 미리보기와 라이브 창 미리보기를 따로 켜고 끌 수 있습니다.",
+   "pl": "- ReplayHub: przyciski okna transmisji wracają na górę w jednej linii, a dane na dolny pasek; podgląd Scen i podgląd okna transmisji włącza się i wyłącza osobno.",
+   "th": "- ReplayHub: ปุ่มของหน้าต่างไลฟ์กลับไปอยู่ด้านบนในบรรทัดเดียว และข้อมูลอยู่ที่แถบด้านล่าง; ตัวอย่างของฉากกับตัวอย่างของหน้าต่างไลฟ์เปิด/ปิดแยกกันได้",
+   "tr": "- ReplayHub: yayın penceresinin düğmeleri tek satırda yeniden üstte, veriler alt çubukta; Sahneler önizlemesi ile yayın penceresi önizlemesi ayrı ayrı açılıp kapanıyor.",
+   "uk": "- ReplayHub: кнопки вікна трансляції знову зверху в один рядок, а дані — у нижній панелі; попередній перегляд «Сцен» і вікна трансляції вмикаються й вимикаються окремо."
+  }
+ },
+ {
   "name": "Arlequin GameHub 26.12.11.beta3",
   "tag_name": "v26.12.12-beta.3",
   "published_at": "2026-12-17T04:17:27Z",
