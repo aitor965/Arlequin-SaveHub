@@ -1,5 +1,29 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.11.beta6",
+  "tag_name": "v26.12.12-beta.6",
+  "published_at": "2026-12-18T02:31:58Z",
+  "body": "- SaveHub: el chip cuenta todos los juegos reconocidos de la base, no solo los del PC.\n- AimHub: el apodo baja un poco para ver bien la mirilla.\n- ReplayHub: vuelve el chat encima del juego, solo para ti, como opción de la fuente «Chat»; Kick recuerda el título y la categoría que pones; la tarjeta de calidad se llama «Clips y grabaciones».",
+  "body_idiomas": {
+   "en": "- SaveHub: the chip counts all games recognized in the database, not just those on your PC.\n- AimHub: the nickname sits a bit lower so the crosshair is clearer.\n- ReplayHub: the chat is back over the game, only for you, as an option of the «Chat» source; Kick remembers the title and category you set; the quality card is now «Clips and recordings».",
+   "de": "- SaveHub: der Chip zählt alle in der Datenbank erkannten Spiele, nicht nur die auf deinem PC.\n- AimHub: der Spitzname sitzt etwas tiefer, damit das Fadenkreuz besser sichtbar ist.\n- ReplayHub: der Chat liegt wieder über dem Spiel, nur für dich, als Option der Quelle «Chat»; Kick merkt sich Titel und Kategorie; die Qualitätskarte heißt «Clips und Aufnahmen».",
+   "fr": "- SaveHub : la pastille compte tous les jeux reconnus de la base, pas seulement ceux du PC.\n- AimHub : le pseudo descend un peu pour mieux voir le réticule.\n- ReplayHub : le chat revient par-dessus le jeu, rien que pour toi, en option de la source « Chat » ; Kick retient le titre et la catégorie choisis ; la carte de qualité s'appelle « Clips et enregistrements ».",
+   "it": "- SaveHub: il chip conta tutti i giochi riconosciuti nel database, non solo quelli del PC.\n- AimHub: il nickname scende un po' per vedere meglio il mirino.\n- ReplayHub: torna la chat sopra il gioco, solo per te, come opzione della fonte «Chat»; Kick ricorda titolo e categoria; la scheda qualità si chiama «Clip e registrazioni».",
+   "pt-BR": "- SaveHub: o chip conta todos os jogos reconhecidos da base, não só os do PC.\n- AimHub: o apelido desce um pouco para ver melhor a mira.\n- ReplayHub: o chat volta sobre o jogo, só para você, como opção da fonte «Chat»; a Kick lembra o título e a categoria; o cartão de qualidade se chama «Clipes e gravações».",
+   "ru": "- SaveHub: чип считает все игры, известные базе, а не только игры на ПК.\n- AimHub: ник чуть ниже, чтобы лучше видеть прицел.\n- ReplayHub: чат снова поверх игры, только для тебя, как опция источника «Чат»; Kick запоминает название и категорию; карточка качества называется «Клипы и записи».",
+   "zh-CN": "- SaveHub：芯片统计数据库中识别的全部游戏，而不只是本机的。\n- AimHub：昵称略微下移，准星更清楚。\n- ReplayHub：聊天重新显示在游戏上方，仅你可见，作为“聊天”来源的选项；Kick 会记住你设置的标题和分类；画质卡片改名为“片段与录制”。",
+   "ja": "- SaveHub：チップはPCのゲームだけでなく、データベースで認識された全ゲームを数えます。\n- AimHub：ニックネームを少し下げ、照準が見やすくなりました。\n- ReplayHub：チャットがゲームの上に戻りました（自分だけ、「チャット」ソースのオプション）。Kick は設定したタイトルとカテゴリを記憶。画質カードは「クリップと録画」に。",
+   "ko": "- SaveHub: 칩이 PC의 게임만이 아니라 데이터베이스에서 인식한 모든 게임을 셉니다.\n- AimHub: 조준선이 잘 보이도록 닉네임을 조금 아래로.\n- ReplayHub: 채팅이 게임 위에 다시 표시됩니다(나만 보임, «채팅» 소스의 옵션). Kick은 설정한 제목과 카테고리를 기억. 화질 카드 이름은 «클립과 녹화».",
+   "pl": "- SaveHub: chip liczy wszystkie gry rozpoznane w bazie, nie tylko te z PC.\n- AimHub: pseudonim jest nieco niżej, by lepiej widzieć celownik.\n- ReplayHub: czat wraca nad grą, tylko dla ciebie, jako opcja źródła «Czat»; Kick pamięta tytuł i kategorię; karta jakości nazywa się «Klipy i nagrania».",
+   "tr": "- SaveHub: çip yalnızca PC'dekileri değil, veritabanında tanınan tüm oyunları sayar.\n- AimHub: nişangâh daha iyi görünsün diye takma ad biraz aşağıda.\n- ReplayHub: sohbet yeniden oyunun üstünde, sadece sana, «Sohbet» kaynağının seçeneği olarak; Kick belirlediğin başlığı ve kategoriyi hatırlar; kalite kartı «Klipler ve kayıtlar» oldu.",
+   "uk": "- SaveHub: чип рахує всі ігри, відомі базі, а не лише ігри на ПК.\n- AimHub: нік трохи нижче, щоб краще бачити приціл.\n- ReplayHub: чат знову поверх гри, лише для тебе, як опція джерела «Чат»; Kick пам'ятає назву й категорію; картка якості тепер «Кліпи та записи».",
+   "ar": "- SaveHub: تحسب الشارة كل الألعاب المعروفة في القاعدة لا ألعاب الكمبيوتر فقط.\n- AimHub: الاسم المستعار أخفض قليلًا لرؤية التصويب بوضوح.\n- ReplayHub: عاد الدردشة فوق اللعبة لك وحدك كخيار لمصدر «الدردشة»؛ Kick يتذكر العنوان والفئة؛ بطاقة الجودة صارت «المقاطع والتسجيلات».",
+   "hi": "- SaveHub: चिप डेटाबेस में पहचाने सभी गेम गिनता है, सिर्फ़ PC वाले नहीं।\n- AimHub: क्रॉसहेयर साफ़ दिखे इसलिए उपनाम थोड़ा नीचे।\n- ReplayHub: चैट फिर गेम के ऊपर, सिर्फ़ आपके लिए, «चैट» सोर्स के विकल्प के रूप में; Kick आपका चुना शीर्षक और श्रेणी याद रखता है; क्वालिटी कार्ड का नाम «क्लिप और रिकॉर्डिंग»।",
+   "th": "- SaveHub: ชิปนับเกมทั้งหมดที่ฐานข้อมูลรู้จัก ไม่ใช่เฉพาะในพีซี\n- AimHub: ชื่อเล่นลงต่ำอีกนิดเพื่อเห็นเป้าเล็งชัดขึ้น\n- ReplayHub: แชตกลับมาอยู่เหนือเกม เห็นเฉพาะคุณ เป็นตัวเลือกของแหล่ง «แชต»; Kick จำชื่อและหมวดที่ตั้ง; การ์ดคุณภาพชื่อ «คลิปและการอัด»",
+   "ca": "- SaveHub: el xip compta tots els jocs reconeguts de la base, no només els del PC.\n- AimHub: el malnom baixa una mica per veure millor la mira.\n- ReplayHub: torna el xat sobre el joc, només per a tu, com a opció de la font «Xat»; Kick recorda el títol i la categoria; la targeta de qualitat es diu «Clips i gravacions»."
+  }
+ },
+ {
   "name": "Arlequin GameHub 26.12.11.beta5",
   "tag_name": "v26.12.12-beta.5",
   "published_at": "2026-12-18T01:33:37Z",
