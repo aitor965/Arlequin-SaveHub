@@ -1,5 +1,30 @@
 [
  {
+  "visible": "26.12.0.beta24",
+  "version": "26.12.0-beta.24",
+  "base_windows": "26.12.11.beta7",
+  "published_at": "2026-12-19T03:19:21Z",
+  "body": "- ReplayHub: en directo, la grabación y los clips salen con la calidad de tus grabaciones, no con la de la plataforma.\n- LootHub: si Epic estaba cerrado, avisa de que tarda en abrirse y, si Epic pierde la página del juego al arrancar, se la vuelve a mandar.",
+  "body_idiomas": {
+   "en": "- ReplayHub: while streaming, recordings and clips use your recording quality, not the platform's.\n- LootHub: if Epic was closed, it warns that it takes a while to open and, if Epic loses the game page on startup, sends it again.",
+   "de": "- ReplayHub: Beim Streamen nutzen Aufnahme und Clips die Qualität deiner Aufnahmen, nicht die der Plattform.\n- LootHub: War Epic geschlossen, weist es darauf hin, dass das Öffnen dauert, und schickt die Spielseite erneut, falls Epic sie beim Start verliert.",
+   "fr": "- ReplayHub : en direct, l'enregistrement et les clips utilisent la qualité de tes enregistrements, pas celle de la plateforme.\n- LootHub : si Epic était fermé, il prévient que l'ouverture prend du temps et renvoie la page du jeu si Epic la perd au démarrage.",
+   "it": "- ReplayHub: in diretta, registrazione e clip usano la qualità delle tue registrazioni, non quella della piattaforma.\n- LootHub: se Epic era chiuso, avvisa che ci vuole un po' ad aprirsi e, se Epic perde la pagina del gioco all'avvio, gliela rimanda.",
+   "pt-BR": "- ReplayHub: na transmissão, a gravação e os clipes usam a qualidade das suas gravações, não a da plataforma.\n- LootHub: se a Epic estava fechada, avisa que demora para abrir e, se a Epic perder a página do jogo ao iniciar, envia de novo.",
+   "ru": "- ReplayHub: во время трансляции запись и клипы идут с качеством твоих записей, а не платформы.\n- LootHub: если Epic был закрыт, предупреждает, что он долго открывается, и снова отправляет страницу игры, если Epic теряет её при запуске.",
+   "uk": "- ReplayHub: під час трансляції запис і кліпи йдуть з якістю твоїх записів, а не платформи.\n- LootHub: якщо Epic був закритий, попереджає, що він довго відкривається, і знову надсилає сторінку гри, якщо Epic губить її під час запуску.",
+   "pl": "- ReplayHub: podczas transmisji nagranie i klipy mają jakość twoich nagrań, a nie platformy.\n- LootHub: jeśli Epic był zamknięty, ostrzega, że otwiera się chwilę, i wysyła stronę gry ponownie, jeśli Epic zgubi ją przy starcie.",
+   "ca": "- ReplayHub: en directe, la gravació i els clips surten amb la qualitat de les teves gravacions, no amb la de la plataforma.\n- LootHub: si Epic estava tancat, avisa que triga a obrir-se i, si Epic perd la pàgina del joc en arrencar, li torna a enviar.",
+   "tr": "- ReplayHub: yayın sırasında kayıt ve klipler platformun değil, kayıtlarının kalitesiyle çıkıyor.\n- LootHub: Epic kapalıysa açılmasının biraz süreceğini söylüyor ve Epic açılırken oyun sayfasını kaybederse yeniden gönderiyor.",
+   "ar": "- ReplayHub: أثناء البث، يخرج التسجيل والمقاطع بجودة تسجيلاتك لا بجودة المنصة.\n- LootHub: إذا كان Epic مغلقًا ينبّه إلى أنه يستغرق وقتًا ليفتح، وإذا فقد Epic صفحة اللعبة عند التشغيل يُعاد إرسالها.",
+   "hi": "- ReplayHub: स्ट्रीम के दौरान रिकॉर्डिंग और क्लिप प्लेटफ़ॉर्म की नहीं, आपकी रिकॉर्डिंग की गुणवत्ता में बनते हैं।\n- LootHub: अगर Epic बंद था तो बताता है कि खुलने में समय लगेगा, और अगर शुरू होते समय Epic गेम का पेज खो दे तो उसे फिर भेजता है।",
+   "ja": "- ReplayHub：配信中の録画とクリップは、プラットフォームではなく録画の画質で保存されます。\n- LootHub：Epic が閉じていた場合は起動に時間がかかることを知らせ、起動時にゲームのページが失われたら再送します。",
+   "ko": "- ReplayHub: 방송 중 녹화와 클립이 플랫폼 화질이 아닌 내 녹화 화질로 저장됩니다.\n- LootHub: Epic이 닫혀 있었다면 여는 데 시간이 걸린다고 알려 주고, 시작할 때 Epic이 게임 페이지를 잃으면 다시 보냅니다.",
+   "zh-CN": "- ReplayHub：直播时，录像和剪辑使用你的录制画质，而不是平台的画质。\n- LootHub：如果 Epic 处于关闭状态，会提示打开需要一些时间；若 Epic 启动时丢失了游戏页面，会再次发送。",
+   "th": "- ReplayHub: ระหว่างไลฟ์ การบันทึกและคลิปใช้คุณภาพการบันทึกของคุณ ไม่ใช่ของแพลตฟอร์ม\n- LootHub: ถ้า Epic ปิดอยู่ จะเตือนว่าใช้เวลาเปิดสักพัก และถ้า Epic ทำหน้าเกมหายตอนเปิด จะส่งให้ใหม่"
+  }
+ },
+ {
   "visible": "26.12.0.beta23",
   "version": "26.12.0-beta.23",
   "base_windows": "26.12.11.beta7",
