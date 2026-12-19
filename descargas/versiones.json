@@ -1,5 +1,20 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.11.beta7",
+  "tag_name": "v26.12.12-beta.7",
+  "published_at": "2026-12-19T02:06:04Z",
+  "body": "- LootHub: abrir un enlace de Epic funciona ahora con fiabilidad, aunque Epic estuviera cerrado o se reinicie.",
+  "body_idiomas": {
+   "en": "- LootHub: opening an Epic link now works reliably, even if Epic was closed or restarts.",
+   "de": "- LootHub: Das Öffnen eines Epic-Links funktioniert jetzt zuverlässig, auch wenn Epic geschlossen war oder neu startet.",
+   "fr": "- LootHub : l'ouverture d'un lien Epic fonctionne désormais de façon fiable, même si Epic était fermé ou redémarre.",
+   "it": "- LootHub: l'apertura di un link Epic ora funziona in modo affidabile, anche se Epic era chiuso o si riavvia.",
+   "pt-BR": "- LootHub: abrir um link da Epic agora funciona de forma confiável, mesmo se a Epic estava fechada ou reinicia.",
+   "ru": "- LootHub: открытие ссылки Epic теперь работает надёжно, даже если Epic был закрыт или перезапускается.",
+   "zh-CN": "- LootHub：现在打开 Epic 链接更可靠，即使 Epic 已关闭或正在重启。"
+  }
+ },
+ {
   "name": "Arlequin GameHub 26.12.11.beta6",
   "tag_name": "v26.12.12-beta.6",
   "published_at": "2026-12-18T02:31:58Z",
