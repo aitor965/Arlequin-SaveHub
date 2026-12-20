@@ -79,9 +79,9 @@ The 3D warm-up with targets to shoot and the HUD on top.
 - Video: https://arlequinsavehub.com/img/clips/aimhub-sala.mp4
 - Page: https://arlequinsavehub.com/pl/aimhub
 
-## ReplayHub, recording settings
+## ReplayHub, record and stream
 
-Resolution, FPS, video format and separate audio tracks for instant replay.
+The Record and stream screen: manual recording, live streaming to Twitch, YouTube and Kick, and the scene editor with game, chat and other sources.
 
 - Image: https://arlequinsavehub.com/img/gamehub/replayhub-pl.jpg
 - Page: https://arlequinsavehub.com/pl/replayhub
