@@ -1,4 +1,4 @@
-// Web arlequinsavehub.com en Cloudflare Workers: archivos estáticos y worker.js solo para la AppImage de Linux
+// Web arlequingamehub.com (y arlequinsavehub.com, el antiguo) en Cloudflare Workers: archivos estáticos y worker.js solo para la AppImage de Linux
 // (que va a trozos). Se sube desde esta carpeta con: npx wrangler deploy
 // (lo hacen publicar.sh y publicar_linux_web.py de GameHub y Control Hub al publicar la BD; ver la skill web-arlequin).
 {
@@ -14,6 +14,8 @@
   },
   "routes": [
     { "pattern": "arlequinsavehub.com", "custom_domain": true },
-    { "pattern": "www.arlequinsavehub.com", "custom_domain": true }
+    { "pattern": "www.arlequinsavehub.com", "custom_domain": true },
+    { "pattern": "arlequingamehub.com", "custom_domain": true },
+    { "pattern": "www.arlequingamehub.com", "custom_domain": true }
   ]
 }
