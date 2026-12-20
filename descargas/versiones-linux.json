@@ -1,5 +1,30 @@
 [
  {
+  "visible": "26.12.0.beta26",
+  "version": "26.12.0-beta.26",
+  "base_windows": "26.12.11.beta7",
+  "published_at": "2026-12-20T08:54:49Z",
+  "body": "- ReplayHub: «Mis clips» vuelve a enseñar los clips (en la beta25 no se podían ver).\n- Actualizar: a partir de esta versión, tras actualizarse GameHub vuelve a abrirse solo.",
+  "body_idiomas": {
+   "en": "- ReplayHub: \"My clips\" shows your clips again (in beta25 they couldn't be played).\n- Update: from this version on, GameHub opens again by itself after updating.",
+   "de": "- ReplayHub: „Meine Clips“ zeigt deine Clips wieder an (in der Beta25 ließen sie sich nicht abspielen).\n- Aktualisieren: Ab dieser Version öffnet sich GameHub nach dem Aktualisieren wieder von selbst.",
+   "fr": "- ReplayHub : « Mes clips » affiche de nouveau tes clips (dans la beta25, on ne pouvait pas les lire).\n- Mise à jour : à partir de cette version, GameHub se rouvre tout seul après la mise à jour.",
+   "it": "- ReplayHub: «I miei clip» mostra di nuovo i tuoi clip (nella beta25 non si potevano riprodurre).\n- Aggiornamento: da questa versione, GameHub si riapre da solo dopo l'aggiornamento.",
+   "pt-BR": "- ReplayHub: \"Meus clipes\" volta a mostrar seus clipes (na beta25 não dava para assistir).\n- Atualizar: a partir desta versão, o GameHub abre de novo sozinho depois de atualizar.",
+   "ru": "- ReplayHub: «Мои клипы» снова показывает клипы (в beta25 их нельзя было воспроизвести).\n- Обновление: начиная с этой версии GameHub сам открывается снова после обновления.",
+   "uk": "- ReplayHub: «Мої кліпи» знову показує кліпи (у beta25 їх не можна було відтворити).\n- Оновлення: починаючи з цієї версії GameHub сам відкривається знову після оновлення.",
+   "pl": "- ReplayHub: „Moje klipy” znów pokazują twoje klipy (w beta25 nie dało się ich odtworzyć).\n- Aktualizacja: od tej wersji GameHub po aktualizacji sam otwiera się ponownie.",
+   "ca": "- ReplayHub: «Els meus clips» torna a mostrar els clips (a la beta25 no es podien veure).\n- Actualitzar: a partir d'aquesta versió, GameHub es torna a obrir sol després d'actualitzar-se.",
+   "tr": "- ReplayHub: \"Kliplerim\" kliplerini yeniden gösteriyor (beta25'te oynatılamıyordu).\n- Güncelleme: bu sürümden itibaren GameHub güncellendikten sonra kendiliğinden yeniden açılır.",
+   "ar": "- ReplayHub: عادت «مقاطعي» تعرض مقاطعك (في beta25 لم يكن تشغيلها ممكنًا).\n- التحديث: بدءًا من هذا الإصدار، يُعاد فتح GameHub تلقائيًا بعد التحديث.",
+   "hi": "- ReplayHub: «मेरे क्लिप» फिर से तुम्हारे क्लिप दिखाता है (beta25 में वे चल नहीं पाते थे)।\n- अपडेट: इस वर्ज़न से, अपडेट होने के बाद GameHub अपने आप फिर से खुल जाता है।",
+   "ja": "- ReplayHub: 「マイクリップ」でクリップがまた見られるようになりました（beta25 では再生できませんでした）。\n- アップデート: このバージョンから、アップデート後に GameHub が自動でまた開きます。",
+   "ko": "- ReplayHub: 「내 클립」에서 클립이 다시 보여요 (beta25에서는 재생할 수 없었어요).\n- 업데이트: 이 버전부터 업데이트 후 GameHub가 자동으로 다시 열려요.",
+   "zh-CN": "- ReplayHub：「我的片段」又能显示你的片段了（在 beta25 中无法播放）。\n- 更新：从这个版本起，GameHub 更新后会自动重新打开。",
+   "th": "- ReplayHub: «คลิปของฉัน» แสดงคลิปได้อีกครั้ง (ใน beta25 เล่นคลิปไม่ได้)\n- อัปเดต: ตั้งแต่เวอร์ชันนี้ GameHub จะเปิดขึ้นมาเองอีกครั้งหลังอัปเดต"
+  }
+ },
+ {
   "visible": "26.12.0.beta25",
   "version": "26.12.0-beta.25",
   "base_windows": "26.12.11.beta7",
