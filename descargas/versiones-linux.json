@@ -1,5 +1,30 @@
 [
  {
+  "visible": "26.12.0.beta25",
+  "version": "26.12.0-beta.25",
+  "base_windows": "26.12.11.beta7",
+  "published_at": "2026-12-20T02:05:32Z",
+  "body": "- ReplayHub: el interruptor de «Guardar lo último» está en su tarjeta, y «Mis clips» tiene miniaturas, orden, lo que ocupan, borrar varios y límite de espacio.\n- ReplayHub: primera versión con gráficas NVIDIA (NVENC): clips, grabar a mano, directos con escenas y exportar en vertical. Si algo falla, avísame.",
+  "body_idiomas": {
+   "en": "- ReplayHub: the \"Save the last part\" switch is now on its card, and \"My clips\" has thumbnails, sorting, how much space they take, deleting several at once and a space limit.\n- ReplayHub: first version with NVIDIA graphics cards (NVENC): clips, manual recording, streams with scenes and vertical export. If something fails, let me know.",
+   "de": "- ReplayHub: Der Schalter „Das Letzte speichern“ ist jetzt auf seiner Karte, und „Meine Clips“ hat Vorschaubilder, Sortierung, belegten Speicherplatz, mehrere auf einmal löschen und ein Speicherlimit.\n- ReplayHub: erste Version mit NVIDIA-Grafikkarten (NVENC): Clips, manuelle Aufnahme, Streams mit Szenen und Hochformat-Export. Wenn etwas nicht klappt, sag mir Bescheid.",
+   "fr": "- ReplayHub : l'interrupteur « Enregistrer les derniers instants » est sur sa carte, et « Mes clips » a des miniatures, le tri, l'espace occupé, la suppression de plusieurs clips et une limite d'espace.\n- ReplayHub : première version avec les cartes graphiques NVIDIA (NVENC) : clips, enregistrement manuel, streams avec scènes et export vertical. Si quelque chose ne marche pas, dis-le-moi.",
+   "it": "- ReplayHub: l'interruttore «Salva gli ultimi momenti» è ora sulla sua scheda, e «I miei clip» ha anteprime, ordinamento, spazio occupato, eliminazione di più clip insieme e un limite di spazio.\n- ReplayHub: prima versione con schede grafiche NVIDIA (NVENC): clip, registrazione manuale, dirette con scene ed esportazione in verticale. Se qualcosa non va, fammelo sapere.",
+   "pt-BR": "- ReplayHub: o botão \"Salvar o final\" agora fica no seu cartão, e \"Meus clipes\" tem miniaturas, ordenação, espaço ocupado, apagar vários de uma vez e limite de espaço.\n- ReplayHub: primeira versão com placas de vídeo NVIDIA (NVENC): clipes, gravação manual, lives com cenas e exportação na vertical. Se algo falhar, me avise.",
+   "ru": "- ReplayHub: переключатель «Сохранить последнее» теперь на своей карточке, а в «Мои клипы» есть миниатюры, сортировка, занимаемое место, удаление нескольких сразу и лимит места.\n- ReplayHub: первая версия с видеокартами NVIDIA (NVENC): клипы, ручная запись, стримы со сценами и вертикальный экспорт. Если что-то не работает, напиши мне.",
+   "uk": "- ReplayHub: перемикач «Зберегти останнє» тепер на своїй картці, а в «Мої кліпи» є мініатюри, сортування, зайняте місце, видалення кількох одразу та ліміт місця.\n- ReplayHub: перша версія з відеокартами NVIDIA (NVENC): кліпи, ручний запис, трансляції зі сценами та вертикальний експорт. Якщо щось не працює, напиши мені.",
+   "pl": "- ReplayHub: przełącznik „Zapisz ostatnie chwile” jest teraz na swojej karcie, a „Moje klipy” mają miniatury, sortowanie, zajmowane miejsce, usuwanie kilku naraz i limit miejsca.\n- ReplayHub: pierwsza wersja z kartami graficznymi NVIDIA (NVENC): klipy, ręczne nagrywanie, transmisje ze scenami i eksport w pionie. Jeśli coś nie działa, daj mi znać.",
+   "ca": "- ReplayHub: l'interruptor «Desa l'últim» ja és a la seva targeta, i «Els meus clips» té miniatures, ordre, l'espai que ocupen, esborrar-ne diversos alhora i límit d'espai.\n- ReplayHub: primera versió amb targetes gràfiques NVIDIA (NVENC): clips, gravar a mà, directes amb escenes i exportar en vertical. Si alguna cosa falla, avisa'm.",
+   "tr": "- ReplayHub: \"Son anları kaydet\" anahtarı artık kendi kartında, \"Kliplerim\" ise küçük resimler, sıralama, kapladığı alan, birden fazla silme ve alan sınırı içeriyor.\n- ReplayHub: NVIDIA ekran kartlarıyla ilk sürüm (NVENC): klipler, elle kayıt, sahneli yayınlar ve dikey dışa aktarma. Bir sorun olursa bana haber ver.",
+   "ar": "- ReplayHub: أصبح مفتاح «حفظ الأخير» في بطاقته، وصار في «مقاطعي» صور مصغّرة وترتيب والمساحة التي تشغلها وحذف عدة مقاطع معًا وحدّ للمساحة.\n- ReplayHub: أول إصدار مع بطاقات NVIDIA الرسومية (NVENC): المقاطع والتسجيل اليدوي والبث المباشر بالمشاهد والتصدير العمودي. إذا فشل شيء، أخبرني.",
+   "hi": "- ReplayHub: «आखिरी हिस्सा सेव करें» का स्विच अब उसके कार्ड पर है, और «मेरे क्लिप» में थंबनेल, क्रम, कितनी जगह लेते हैं, एक साथ कई हटाना और जगह की सीमा है।\n- ReplayHub: NVIDIA ग्राफ़िक्स कार्ड के साथ पहला वर्ज़न (NVENC): क्लिप, हाथ से रिकॉर्डिंग, सीन वाली लाइव स्ट्रीम और वर्टिकल एक्सपोर्ट। अगर कुछ गड़बड़ हो, तो मुझे बताओ।",
+   "ja": "- ReplayHub: 「直前を保存」のスイッチがカードに移り、「マイクリップ」にサムネイル、並べ替え、使用容量、まとめて削除、容量の上限が付きました。\n- ReplayHub: NVIDIA のグラフィックボード（NVENC）に対応した最初のバージョン：クリップ、手動録画、シーン付き配信、縦向き書き出し。うまく動かないときは教えてね。",
+   "ko": "- ReplayHub: 「최근 장면 저장」 스위치가 이제 카드에 있고, 「내 클립」에 썸네일, 정렬, 사용 용량, 여러 개 한 번에 삭제, 용량 제한이 생겼어요.\n- ReplayHub: NVIDIA 그래픽카드(NVENC)를 지원하는 첫 버전: 클립, 수동 녹화, 장면이 있는 방송, 세로 내보내기. 문제가 있으면 알려 주세요.",
+   "zh-CN": "- ReplayHub：「保存最近的画面」开关现在在它的卡片上，「我的片段」有缩略图、排序、占用空间、一次删除多个和空间上限。\n- ReplayHub：首个支持 NVIDIA 显卡（NVENC）的版本：片段、手动录制、带场景的直播和竖屏导出。如果出了问题，请告诉我。",
+   "th": "- ReplayHub: สวิตช์ «บันทึกช่วงล่าสุด» ย้ายไปอยู่บนการ์ดของมันแล้ว และ «คลิปของฉัน» มีภาพตัวอย่าง การเรียงลำดับ พื้นที่ที่ใช้ การลบหลายคลิปพร้อมกัน และการจำกัดพื้นที่\n- ReplayHub: เวอร์ชันแรกที่รองรับการ์ดจอ NVIDIA (NVENC): คลิป การอัดเอง ไลฟ์พร้อมฉาก และการส่งออกแนวตั้ง หากมีอะไรผิดพลาด บอกฉันได้เลย"
+  }
+ },
+ {
   "visible": "26.12.0.beta24",
   "version": "26.12.0-beta.24",
   "base_windows": "26.12.11.beta7",
