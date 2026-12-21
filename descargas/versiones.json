@@ -1,5 +1,30 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.13.beta2",
+  "tag_name": "v26.12.14-beta.2",
+  "published_at": "2026-12-21T14:20:59Z",
+  "body": "- Biblioteca: la app de EA detecta también los juegos que solo salen en programas instalados (con el desinstalador de EA), y «Sin launcher» ya no toma la papelera ni carpetas del sistema por juegos.",
+  "body_idiomas": {
+   "en": "- Library: the EA app now also detects games that only appear in installed programs (with EA's uninstaller), and \"No launcher\" no longer treats the recycle bin or system folders as games.",
+   "de": "- Bibliothek: Die EA-App erkennt jetzt auch Spiele, die nur unter den installierten Programmen auftauchen (mit EA-Deinstallationsprogramm), und „Ohne Launcher“ hält Papierkorb und Systemordner nicht mehr für Spiele.",
+   "fr": "- Bibliothèque : l'application EA détecte aussi les jeux qui n'apparaissent que dans les programmes installés (avec le désinstalleur d'EA), et « Sans launcher » ne prend plus la corbeille ni les dossiers système pour des jeux.",
+   "it": "- Libreria: l'app di EA ora rileva anche i giochi che compaiono solo tra i programmi installati (con il disinstallatore di EA), e «Senza launcher» non scambia più il cestino o le cartelle di sistema per giochi.",
+   "pt-BR": "- Biblioteca: o app da EA agora também detecta jogos que só aparecem nos programas instalados (com o desinstalador da EA), e «Sem launcher» não trata mais a lixeira nem pastas do sistema como jogos.",
+   "ru": "- Библиотека: приложение EA теперь находит и игры, которые есть только в списке установленных программ (с деинсталлятором EA), а «Без лаунчера» больше не принимает корзину и системные папки за игры.",
+   "zh-CN": "- 游戏库：现在也能识别只出现在已安装程序列表中的 EA 应用游戏（带 EA 卸载程序），“无启动器”也不再把回收站和系统文件夹当作游戏。",
+   "ja": "- ライブラリ：インストール済みプログラムの一覧にしか出ない EA app のゲーム（EA のアンインストーラー付き）も検出し、「ランチャーなし」はごみ箱やシステムフォルダをゲームと見なさなくなりました。",
+   "pl": "- Biblioteka: aplikacja EA wykrywa teraz także gry widoczne tylko na liście zainstalowanych programów (z deinstalatorem EA), a „Bez launchera” nie uznaje już kosza ani folderów systemowych za gry.",
+   "ko": "- 라이브러리: 설치된 프로그램 목록에만 나타나는 EA 앱 게임(EA 제거 프로그램 포함)도 감지하며, \"런처 없음\"은 휴지통과 시스템 폴더를 더 이상 게임으로 취급하지 않습니다.",
+   "tr": "- Kütüphane: EA uygulaması artık yalnızca yüklü programlarda görünen oyunları da (EA kaldırıcısıyla) algılıyor; «Başlatıcısız» ise geri dönüşüm kutusunu ve sistem klasörlerini artık oyun saymıyor.",
+   "uk": "- Бібліотека: застосунок EA тепер виявляє й ігри, які є лише у списку встановлених програм (з деінсталятором EA), а «Без лаунчера» більше не вважає іграми кошик і системні теки.",
+   "ca": "- Biblioteca: l'aplicació d'EA ara també detecta els jocs que només surten als programes instal·lats (amb el desinstal·lador d'EA), i «Sense llançador» ja no pren la paperera ni les carpetes del sistema per jocs.",
+   "ar": "- المكتبة: يكتشف تطبيق EA الآن أيضًا الألعاب التي تظهر فقط في البرامج المثبّتة (مع برنامج إزالة التثبيت من EA)، ولم يعد «بدون مشغّل» يعتبر سلة المحذوفات ومجلدات النظام ألعابًا.",
+   "hi": "- लाइब्रेरी: EA ऐप अब उन गेम को भी पहचानता है जो सिर्फ़ इंस्टॉल किए गए प्रोग्राम में दिखते हैं (EA के अनइंस्टॉलर के साथ), और «बिना लॉन्चर» अब रीसायकल बिन और सिस्टम फ़ोल्डर को गेम नहीं मानता।",
+   "id": "- Pustaka: aplikasi EA kini juga mendeteksi game yang hanya muncul di program terpasang (dengan uninstaller EA), dan «Tanpa launcher» tidak lagi menganggap tempat sampah atau folder sistem sebagai game.",
+   "th": "- คลังเกม: แอป EA ตรวจพบเกมที่ปรากฏเฉพาะในรายการโปรแกรมที่ติดตั้งได้แล้ว (มีตัวถอนการติดตั้งของ EA) และ «ไม่มีตัวเปิดเกม» จะไม่นับถังขยะและโฟลเดอร์ระบบเป็นเกมอีกต่อไป"
+  }
+ },
+ {
   "name": "Arlequin GameHub 26.12.13.beta1",
   "tag_name": "v26.12.14-beta.1",
   "published_at": "2026-12-21T13:30:16Z",
