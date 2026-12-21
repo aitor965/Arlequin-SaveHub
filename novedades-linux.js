@@ -31,7 +31,7 @@
   var botones = document.createElement('div')
   botones.className = 'hall-pestanas'
   botones.style.cssText = 'justify-content: center; gap: 10px; padding-top: 28px'
-  botones.innerHTML = '<button type="button" data-so="windows" class="activa" style="--c: var(--azul)">🪟 Windows</button>' +
+  botones.innerHTML = '<button type="button" data-so="windows" class="activa" style="--c: var(--azul)">💻 Windows</button>' +
     '<button type="button" data-so="linux" style="--c: var(--amarillo)">🐧 Linux</button>'
   var linux = document.createElement('section')
   linux.id = 'versiones-linux'
