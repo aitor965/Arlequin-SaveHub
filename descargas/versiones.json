@@ -1,5 +1,30 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.13.beta1",
+  "tag_name": "v26.12.14-beta.1",
+  "published_at": "2026-12-21T13:30:16Z",
+  "body": "- Biblioteca: la app de EA detecta también los juegos instalados en otra carpeta.\n- Arranque: si la copia anterior de GameHub aún se está cerrando, GameHub espera y vuelve a intentarlo antes de abrirse en modo POTATO.",
+  "body_idiomas": {
+   "en": "- Library: the EA app now also detects games installed in another folder.\n- Startup: if the previous copy of GameHub is still closing, GameHub waits and tries again before opening in POTATO mode.",
+   "de": "- Bibliothek: Die EA-App erkennt jetzt auch Spiele, die in einem anderen Ordner installiert sind.\n- Start: Wenn sich die vorherige GameHub-Instanz noch schließt, wartet GameHub und versucht es erneut, bevor es im POTATO-Modus startet.",
+   "fr": "- Bibliothèque : l'application EA détecte désormais aussi les jeux installés dans un autre dossier.\n- Démarrage : si la copie précédente de GameHub est encore en train de se fermer, GameHub attend et réessaie avant de s'ouvrir en mode POTATO.",
+   "it": "- Libreria: l'app di EA ora rileva anche i giochi installati in un'altra cartella.\n- Avvio: se la copia precedente di GameHub si sta ancora chiudendo, GameHub aspetta e riprova prima di aprirsi in modalità POTATO.",
+   "pt-BR": "- Biblioteca: o app da EA agora também detecta os jogos instalados em outra pasta.\n- Inicialização: se a cópia anterior do GameHub ainda estiver fechando, o GameHub espera e tenta de novo antes de abrir no modo POTATO.",
+   "ru": "- Библиотека: приложение EA теперь находит и игры, установленные в другой папке.\n- Запуск: если предыдущая копия GameHub ещё закрывается, GameHub подождёт и повторит попытку, прежде чем открыться в режиме POTATO.",
+   "zh-CN": "- 游戏库：现在也能识别 EA 应用中安装在其他文件夹的游戏。\n- 启动：如果上一个 GameHub 窗口仍在关闭，GameHub 会先等待并重试，再进入 POTATO 模式。",
+   "ja": "- ライブラリ：EA app で別のフォルダにインストールしたゲームも検出されるようになりました。\n- 起動：前回の GameHub がまだ終了処理中の場合、POTATO モードで開く前に待機して再試行します。",
+   "pl": "- Biblioteka: aplikacja EA wykrywa teraz także gry zainstalowane w innym folderze.\n- Uruchamianie: jeśli poprzednia kopia GameHub jeszcze się zamyka, GameHub poczeka i spróbuje ponownie, zanim otworzy się w trybie POTATO.",
+   "ko": "- 라이브러리: EA 앱에서 다른 폴더에 설치한 게임도 이제 감지합니다.\n- 시작: 이전 GameHub가 아직 종료 중이면 POTATO 모드로 열기 전에 기다렸다가 다시 시도합니다.",
+   "tr": "- Kütüphane: EA uygulaması artık başka bir klasöre kurulmuş oyunları da algılıyor.\n- Açılış: GameHub'ın önceki kopyası hâlâ kapanıyorsa, GameHub POTATO modunda açılmadan önce bekler ve yeniden dener.",
+   "uk": "- Бібліотека: застосунок EA тепер виявляє й ігри, встановлені в іншій теці.\n- Запуск: якщо попередня копія GameHub ще закривається, GameHub зачекає й спробує ще раз, перш ніж відкритися в режимі POTATO.",
+   "ca": "- Biblioteca: l'aplicació d'EA ara també detecta els jocs instal·lats en una altra carpeta.\n- Inici: si la còpia anterior de GameHub encara s'està tancant, GameHub espera i ho torna a provar abans d'obrir-se en mode POTATO.",
+   "ar": "- المكتبة: يكتشف تطبيق EA الآن أيضًا الألعاب المثبّتة في مجلد آخر.\n- بدء التشغيل: إذا كانت النسخة السابقة من GameHub لا تزال تُغلق، ينتظر GameHub ويعيد المحاولة قبل أن يفتح في وضع POTATO.",
+   "hi": "- लाइब्रेरी: EA ऐप अब किसी दूसरे फ़ोल्डर में इंस्टॉल किए गए गेम भी पहचानता है।\n- स्टार्टअप: अगर GameHub की पिछली कॉपी अभी बंद हो रही है, तो GameHub POTATO मोड में खुलने से पहले रुककर दोबारा कोशिश करता है।",
+   "id": "- Pustaka: aplikasi EA kini juga mendeteksi game yang dipasang di folder lain.\n- Startup: jika salinan GameHub sebelumnya masih menutup, GameHub menunggu dan mencoba lagi sebelum terbuka dalam mode POTATO.",
+   "th": "- คลังเกม: แอป EA ตรวจพบเกมที่ติดตั้งไว้ในโฟลเดอร์อื่นได้แล้ว\n- เริ่มต้น: หากสำเนา GameHub ก่อนหน้ายังปิดไม่เสร็จ GameHub จะรอและลองใหม่ก่อนเปิดในโหมด POTATO"
+  }
+ },
+ {
   "name": "Arlequin GameHub 26.12.13",
   "tag_name": "v26.12.13",
   "published_at": "2026-12-21T02:40:34Z",
