@@ -295,6 +295,23 @@
       conApodo: 'มีชื่อเล่น', sinOc: 'ไม่ OC', ventiladores: 'พัดลม', apodoInfo: 'มีชื่อเล่น: เฉพาะคนที่ตั้งชื่อเล่น ทั้งหมด: รวมคนไม่ระบุชื่อด้วย',
       actualizado: function (f) { return 'อัปเดตเมื่อ ' + f },
     },
+    id: {
+      cargando: 'Memuat hasil komunitas…', error: "Hasil tidak dapat dimuat. Coba muat ulang halaman.",
+      vacio: 'Belum ada tes yang dipublikasikan.', nadie: 'Tidak ada yang cocok dengan filter ini.',
+      pestanas: { total: 'Total', cpu: 'Prosesor', ram: 'RAM', gpu: 'Grafis' },
+      modos: { hub: 'BenchHub', lab: 'BenchHub' },
+      hubInfo: 'BenchHub: tes cepat prosesor, RAM, dan grafis. Setiap PC menampilkan tes terbaiknya di tiap bagian.',
+      labInfo: 'BenchHub: setiap PC menampilkan total terbaiknya.',
+      antiguas: 'Versi lama', antiguasInfo: 'Tes yang dijalankan dengan versi sebelumnya, dengan skor aslinya: tidak sebanding dengan yang sekarang.',
+      version: function (a, g, lab) { return [a && (lab ? 'BenchHub' : 'Prosesor dan RAM') + ' v' + a, g && 'Grafis v' + g].filter(Boolean).join(' · ') },
+      partes: function (c, r, g) { return 'Prosesor ' + c + ' · RAM ' + r + ' · Grafis ' + g },
+      tipos: { todos: 'Semua', sobremesa: 'Desktop', portatil: 'Laptop' },
+      marcaCpu: 'Merek prosesor', modeloCpu: 'Model prosesor', marcaGpu: 'Merek grafis', modeloGpu: 'Model grafis',
+      todas: 'Semua', todos: 'Semua', quitar: 'Hapus filter', anonimo: 'Anonim', creador: 'Pembuat Arlequin GameHub',
+      portatil: 'Laptop', sistema: 'Sistem', puestos: function (n) { return n === 1 ? '1 PC' : n + ' PC' },
+      conApodo: 'Dengan nama panggilan', sinOc: 'Tanpa OC', ventiladores: 'Kipas', apodoInfo: 'Dengan nama panggilan: hanya orang yang mengatur nama panggilan. Semua: yang anonim juga.',
+      actualizado: function (f) { return 'Diperbarui pada ' + f },
+    },
   }
   var lang = document.documentElement.lang
   var T = TEXTOS[lang] || TEXTOS.en
@@ -441,6 +458,14 @@
       info: 'แต่ละรอบบอกว่าเล่นด้วยอะไร: เกมและความไว, DPI, FOV และ Hz ของจอ ปฏิกิริยา: ค่าเฉลี่ย 5 รอบ (ยิ่งน้อยยิ่งดี)',
       nadie: 'ยังไม่มีใครในโหมดนี้', precision: 'ความแม่นยำ', porDiana: 'ต่อเป้า', enDiana: 'อยู่บนเป้า', mejor: 'ดีที่สุด', vertical: 'แนวตั้ง',
       jugadores: function (n) { return n + ' คน' },
+    },
+    id: {
+      titulo: 'Pembidik terbaik di komunitas',
+      lema: 'Latihan <b>AimHub</b> terbaik (Hubs → AimHub di GameHub): yang terbaik tiap pemain di setiap mode dan durasi, diperiksa sebelum dipublikasikan.',
+      beta: 'beta', modos: { rejilla: 'Grid', flick: 'Flick', micro: 'Micro-adjust', orden: 'Urutan', seguimiento: 'Tracking', reaccion: 'Reaksi' },
+      info: 'Setiap latihan menunjukkan apa yang dipakai: game dan sensitivitas, DPI, FOV, dan Hz layar. Reaksi: rata-rata 5 ronde (makin rendah makin baik).',
+      nadie: 'Belum ada siapa pun di mode ini.', precision: 'akurasi', porDiana: 'per target', enDiana: 'di target', mejor: 'terbaik', vertical: 'vertikal',
+      jugadores: function (n) { return n + ' pemain' },
     },
   }
   var A = AIM[lang] || AIM.en
@@ -920,6 +945,27 @@
         fps: 'FPS', fps_1: '1% low', fps_01: '0.1% low', fps_vatio: 'FPS ต่อวัตต์', mhz: 'MHz', temp: 'อุณหภูมิสูงสุด', vatios: 'การกินไฟสูงสุด',
         hotspot: 'hotspot', vram_temp: 'อุณหภูมิหน่วยความจำ', voltaje: 'แรงดันสูงสุด' },
     },
+    id: {
+      ver: 'Lihat tes dan bandingkan', titulo: 'Tes Hall of Fame', anadir: '+ Tambah lagi untuk dibandingkan', max: 'Paling banyak 4 sekaligus.',
+      buscar: 'Cari berdasarkan nama panggilan, prosesor, atau kartu grafis', quitar: 'Hapus', cerrar: 'Tutup',
+      ayuda: 'Warna hijau: yang terbaik dari tiap angka; % dibandingkan dengan yang pertama; warna kuning: yang berbeda.',
+      g: { puntos: 'Poin', piezas: 'Komponen', cpu: 'Prosesor', ram: 'RAM', gpu: 'Grafis', ajustes: 'Pengaturan' },
+      f: { total: 'Total', cpu: 'Prosesor', ram: 'RAM', gpu: 'Grafis', nucleos: 'Inti / thread', vram: 'VRAM', ramTxt: 'RAM', fabrica: 'Kecepatan RAM bawaan',
+        portatil: 'Laptop', si: 'Ya', no: 'Tidak', fecha: 'Tanggal', version: 'Versi', isa: 'Instruksi', driver: 'Driver',
+        uno: '1 inti', todos: 'Semua inti', mhz1: 'MHz pada 1 inti', mhzN: 'MHz pada semua inti', limite: 'Dibatasi panas atau daya', temp: 'Suhu puncak',
+        vatios: 'Daya puncak', lectura: 'Baca', escritura: 'Tulis', copia: 'Salin', latencia: 'Latensi', cache: 'Latensi pada', fps: 'FPS',
+        fps1: '1% low', fps01: '0,1% low', mhz: 'MHz', mhzMem: 'MHz memori', consumoPct: 'Daya (% dari maks)', uso: 'Penggunaan',
+        hilo1: '1 thread', hilosN: 'semua thread', hilos: 'thread', escalado: 'Penskalaan', nucleo: 'Inti', ancho: 'Baca dengan' },
+      pruebas: { comprimir: 'Kompresi', resumenes: 'Enkripsi dan hashing', fisica: 'Fisika', logica: 'Logika', juego: 'Game', vectorial: 'Vektor' },
+      datos: { un_nucleo: '1 inti (semua 5 tes)', todos: 'Semua inti (semua 5 tes)', mhz_1: 'MHz pada 1 thread', entre_nucleos: 'Latensi antarinti (rata-rata)',
+        entre_nucleos_max: 'Latensi antarinti (terburuk)', entre_nucleos_ccd: 'Latensi antarinti dalam satu CCD', pts_vatio: 'Poin per watt',
+        lectura: 'Baca', escritura: 'Tulis', copia: 'Salin', latencia: 'Latensi (1 GB)', latencia_carga: 'Latensi saat berbeban', l1: 'Cache L1', l2: 'Cache L2', l3: 'Cache L3',
+        lectura_1ccd: 'Baca pada satu CCD', escritura_1ccd: 'Tulis pada satu CCD', copia_1ccd: 'Salin pada satu CCD',
+        'vram.lectura': 'VRAM: baca', 'vram.escritura': 'VRAM: tulis', 'vram.copia': 'VRAM: salin', 'vram.latencia': 'VRAM: latensi', 'vram.errores': 'VRAM: kesalahan',
+        tflops: 'Komputasi mentah (FP32)', 'pcie.subida': 'PCIe: PC ke grafis', 'pcie.bajada': 'PCIe: grafis ke PC',
+        fps: 'FPS', fps_1: '1% low', fps_01: '0,1% low', fps_vatio: 'FPS per watt', mhz: 'MHz', temp: 'suhu puncak', vatios: 'daya puncak',
+        hotspot: 'hotspot', vram_temp: 'suhu memori', voltaje: 'tegangan puncak' },
+    },
   }
   var N = NOMBRES[lang] || NOMBRES.en
   var ISA = { avx512: 'AVX-512', avx2: 'AVX2', sse2: 'SSE2' }
@@ -947,6 +993,13 @@
       'Gráfica frenada por': 'GPU ถูกจำกัดโดย', 'Límite de consumo de la gráfica': 'ขีดจำกัดพลังงาน GPU', 'Gráfica temp. máx.': 'อุณหภูมิ GPU สูงสุด',
       'Gráfica punto caliente máx.': 'hotspot GPU สูงสุด', 'Gráfica temp. memoria máx.': 'อุณหภูมิหน่วยความจำ GPU สูงสุด', 'Gráfica voltaje máx.': 'แรงดัน GPU สูงสุด',
       'Gráfica consumo máx.': 'GPU กินไฟสูงสุด', 'Gráfica ventilador máx.': 'พัดลม GPU สูงสุด', 'Ventiladores de la placa': 'พัดลมเมนบอร์ด' },
+    id: { 'Plan de energía': 'Rencana daya', 'Integridad de memoria': 'Integritas memori', 'Modo de juego': 'Game Mode', 'Programación de GPU por hardware': 'Penjadwalan GPU dipercepat perangkat keras',
+      'Núcleos / hilos': 'Inti / thread', 'Instrucciones': 'Instruksi', 'Capacidad': 'Kapasitas', 'Módulos': 'Modul', 'RAM de fábrica': 'Kecepatan RAM bawaan',
+      'MHz todos': 'MHz semua inti', 'Vcore máx.': 'Vcore maks.', 'Temp. máx.': 'Suhu maks.', 'Consumo máx.': 'Daya maks.', 'Temp. VRM máx.': 'Suhu VRM maks.',
+      'PPT usado': 'PPT terpakai', 'TDC usado': 'TDC terpakai', 'EDC usado': 'EDC terpakai', 'Temp. RAM máx.': 'Suhu RAM maks.', 'Gráfica MHz': 'MHz grafis',
+      'Gráfica frenada por': 'Grafis dibatasi oleh', 'Límite de consumo de la gráfica': 'Batas daya grafis', 'Gráfica temp. máx.': 'Suhu grafis maks.',
+      'Gráfica punto caliente máx.': 'Hotspot grafis maks.', 'Gráfica temp. memoria máx.': 'Suhu memori grafis maks.', 'Gráfica voltaje máx.': 'Tegangan grafis maks.',
+      'Gráfica consumo máx.': 'Daya grafis maks.', 'Gráfica ventilador máx.': 'Kecepatan kipas grafis maks.', 'Ventiladores de la placa': 'Kipas motherboard' },
   }
   function nombreAjuste(n) { return (AJ[lang] || (lang === 'es' ? {} : AJ.en))[n] || n }
   function json(t) { if (t == null || typeof t !== 'string') return t; try { return JSON.parse(t) } catch (e) { return null } }

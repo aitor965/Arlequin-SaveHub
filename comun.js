@@ -36,6 +36,7 @@
     ['uk', 'uk/', 'UK', 'Українська', 'linear-gradient(135deg, #3d9bff, #ffd23f 140%)'],
     ['hi', 'hi/', 'हि', 'हिन्दी', 'linear-gradient(135deg, #ff9000, #2ee6a0 140%)'],
     ['th', 'th/', 'ไท', 'ไทย', 'linear-gradient(135deg, #ff4d5e, #3d9bff 140%)'],
+    ['id', 'id/', 'ID', 'Indonesia', 'linear-gradient(135deg, #ff3b3b, #f4f5f8 140%)'],
   ]
   // Bandera de cada idioma, dibujada aquí (en Windows los emojis de banderas salen como letras).
   var BANDERAS = {
@@ -56,6 +57,7 @@
     'uk': "<rect width='30' height='10' fill='#0057b7'/><rect y='10' width='30' height='10' fill='#ffd700'/>",
     'hi': "<rect width='30' height='6.7' fill='#ff9933'/><rect y='6.7' width='30' height='6.7' fill='#fff'/><rect y='13.3' width='30' height='6.7' fill='#138808'/><circle cx='15' cy='10' r='3' fill='none' stroke='#000080' stroke-width='.6'/><path d='M15,7V13M12,10H18M12.9,7.9 17.1,12.1M17.1,7.9 12.9,12.1M13.85,7.2 16.15,12.8M16.15,7.2 13.85,12.8M12.2,8.85 17.8,11.15M17.8,8.85 12.2,11.15' stroke='#000080' stroke-width='.25'/>",
     'th': "<rect width='30' height='20' fill='#a51931'/><rect y='3.33' width='30' height='13.34' fill='#f4f5f8'/><rect y='6.67' width='30' height='6.66' fill='#2d2a4a'/>",
+    'id': "<rect width='30' height='20' fill='#f4f5f8'/><rect width='30' height='10' fill='#e70011'/>",
   }
   function bandera(codigo) {
     return '<svg class="bandera" viewBox="0 0 30 20" aria-hidden="true">' + BANDERAS[codigo] + '</svg>'
@@ -112,6 +114,9 @@
     th: { linux: '🐧 ดาวน์โหลดสำหรับ Linux (เบต้า)', soloDirecta: 'เฉพาะดาวน์โหลดตรง', general: 'ทั่วไป', hubs: 'Hubs', estadisticas: 'สถิติ', inicio: 'หน้าแรก', funciones: 'ฟีเจอร์', hud: 'HUD และ crosshair', comunidad: 'ชุมชน', pro: 'Free และ Pro', novedades: 'มีอะไรใหม่',
       soporte: 'ช่วยเหลือ', descargar: '⬇ ดาวน์โหลด', menu: 'เมนู', paginas: 'หน้า', logoInicio: 'Arlequin GameHub: หน้าแรก',
       privacidad: 'นโยบายความเป็นส่วนตัว', condiciones: 'ข้อกำหนดการให้บริการ', contacto: 'ติดต่อ', idioma: 'ภาษา', version: 'เวอร์ชัน' },
+    id: { linux: '🐧 Unduh untuk Linux (beta)', soloDirecta: 'Hanya unduhan langsung', general: 'Umum', hubs: 'Hubs', estadisticas: 'Statistik', inicio: 'Beranda', funciones: 'Fitur', hud: 'HUD dan crosshair', comunidad: 'Komunitas', pro: 'Free dan Pro', novedades: 'Yang baru',
+      soporte: 'Dukungan', descargar: '⬇ Unduh', menu: 'Menu', paginas: 'Halaman', logoInicio: 'Arlequin GameHub: beranda',
+      privacidad: 'Kebijakan privasi', condiciones: 'Ketentuan layanan', contacto: 'Kontak', idioma: 'Bahasa', version: 'Versi' },
   }
   // Menú «Funciones»: [página, icono, color, beta (true), «directa» (solo en la descarga directa) o etiqueta] y, por idioma, «todas» y el nombre de cada una (null = el de HUD).
   var FUNCIONES = [
@@ -158,6 +163,7 @@
     "uk": ["Усі функції", "Бібліотека", "SaveHub", "LootHub", "ShopHub", "SocialHub", "FixHub", "EmuHub", "ReplayHub", "BenchHub", "AimHub", "DiskHub", "ProtonHub", "Play Hub", "TVHub", "RemoteHub", "Сторінка кожної гри", "Графічні налаштування", "Ваш FPS", "Ваш ПК", null, "Чат", "Скриня удачі", "POTATO MODE", "На ваш смак"],
     "hi": ["सभी फ़ीचर", "लाइब्रेरी", "SaveHub", "LootHub", "ShopHub", "SocialHub", "FixHub", "EmuHub", "ReplayHub", "BenchHub", "AimHub", "DiskHub", "ProtonHub", "Play Hub", "TVHub", "RemoteHub", "हर गेम का पेज", "ग्राफ़िक्स सेटिंग्स", "आपके FPS", "आपका PC", null, "चैट", "लकी बॉक्स", "POTATO MODE", "आपके अंदाज़ में"],
     "th": ["ฟีเจอร์ทั้งหมด", "คลังเกม", "SaveHub", "LootHub", "ShopHub", "SocialHub", "FixHub", "EmuHub", "ReplayHub", "BenchHub", "AimHub", "DiskHub", "ProtonHub", "Play Hub", "TVHub", "RemoteHub", "หน้าของแต่ละเกม", "การตั้งค่ากราฟิก", "FPS ของคุณ", "พีซีของคุณ", null, "แชท", "กล่องสุ่มโชค", "POTATO MODE", "ตามใจคุณ"],
+    "id": ["Semua fitur", "Pustaka", "SaveHub", "LootHub", "ShopHub", "SocialHub", "FixHub", "EmuHub", "ReplayHub", "BenchHub", "AimHub", "DiskHub", "ProtonHub", "Play Hub", "TVHub", "RemoteHub", "Halaman tiap game", "Pengaturan grafis", "FPS Anda", "PC Anda", null, "Chat", "Kotak hoki", "POTATO MODE", "Sesuai gaya Anda"],
   }
   var lang = document.documentElement.lang
   var este = IDIOMAS.filter(function (i) { return i[0] === lang })[0] || IDIOMAS[0]
@@ -176,7 +182,7 @@
   if (!robot) {
     var navegador = String((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase()
     // Los de la web por su prefijo (pt = Brasil); si no, inglés.
-    var prefijos = { es: 'es', zh: 'zh-CN', ru: 'ru', pt: 'pt-BR', de: 'de', fr: 'fr', it: 'it', ja: 'ja', pl: 'pl', ar: 'ar', ca: 'ca', tr: 'tr', ko: 'ko', uk: 'uk', hi: 'hi', th: 'th' }
+    var prefijos = { es: 'es', zh: 'zh-CN', ru: 'ru', pt: 'pt-BR', de: 'de', fr: 'fr', it: 'it', ja: 'ja', pl: 'pl', ar: 'ar', ca: 'ca', tr: 'tr', ko: 'ko', uk: 'uk', hi: 'hi', th: 'th', id: 'id' }
     var porNavegador = prefijos[navegador.slice(0, 2)] || 'en'
     var quiere = buscar(elegido) || (este[0] === 'es' ? buscar(porNavegador) : este)
     if (quiere[0] !== este[0]) { location.replace(raiz + quiere[1] + archivo + location.hash); return }
@@ -364,7 +370,8 @@
       "ko": ["Linux와 Steam Deck에 설치하는 방법", "위 버튼으로 AppImage를 다운로드합니다.", "실행을 허용합니다. KDE와 Steam Deck에서는 더블 클릭하면 물어봅니다. GNOME에서는 마우스 오른쪽 클릭 → 속성 → ‘프로그램으로 실행 허용’.", "더블 클릭으로 엽니다. GameHub가 개인 폴더에 스스로 설치되고 메뉴와 바탕화면에 아이콘을 추가합니다.", "그 다음부터는 메뉴나 바탕화면에서 여세요.", "Steam Deck에서는 이 모든 과정을 데스크톱 모드에서 하세요(STEAM 버튼 → 전원 → 데스크톱 모드로 전환).", "다시 다운로드할 필요가 없습니다. 자동으로 업데이트됩니다.", "삭제 방법: 옵션 → 일반 → 삭제."],
       "uk": ["Як встановити на Linux і Steam Deck", "Завантажте AppImage кнопкою вище.", "Дозвольте запуск: у KDE і на Steam Deck про це запитають під час подвійного клацання; у GNOME — правий клац → Властивості → «Дозволити запуск як програми».", "Відкрийте подвійним клацанням: GameHub сам встановиться у вашу домашню теку й додасть значок у меню та на стільницю.", "Далі відкривайте його з меню або зі стільниці.", "На Steam Deck робіть усе це в режимі стільниці (кнопка STEAM → Живлення → Перейти до стільниці).", "Завантажувати знову не потрібно: програма оновлюється сама.", "Щоб видалити: Параметри → Загальні → Видалити."],
       "hi": ["Linux और Steam Deck पर इसे कैसे इंस्टॉल करें", "ऊपर दिए बटन से AppImage डाउनलोड करें।", "इसे चलने की अनुमति दें: KDE और Steam Deck पर डबल-क्लिक करने पर आपसे पूछा जाता है; GNOME में राइट-क्लिक → Properties → “Allow executing as program”।", "इस पर डबल-क्लिक करें: GameHub खुद को आपके होम फ़ोल्डर में इंस्टॉल करता है और मेनू व डेस्कटॉप पर अपना आइकन जोड़ता है।", "इसके बाद इसे मेनू या डेस्कटॉप से खोलें।", "Steam Deck पर यह सब Desktop Mode में करें (STEAM बटन → Power → Switch to Desktop)।", "आपको इसे दोबारा डाउनलोड करने की ज़रूरत नहीं है: यह खुद अपडेट होता है।", "अनइंस्टॉल करने के लिए: विकल्प → सामान्य → अनइंस्टॉल करें।"],
-      "th": ["วิธีติดตั้งบน Linux และ Steam Deck", "ดาวน์โหลด AppImage ด้วยปุ่มด้านบน", "อนุญาตให้ไฟล์ทำงาน: บน KDE และ Steam Deck จะถามเมื่อดับเบิลคลิก ส่วนบน GNOME ให้คลิกขวา → Properties → “Allow executing as program”", "ดับเบิลคลิกที่ไฟล์: GameHub จะติดตั้งตัวเองในโฟลเดอร์ส่วนตัวของคุณ และเพิ่มไอคอนในเมนูกับเดสก์ท็อป", "หลังจากนั้นให้เปิดจากเมนูหรือเดสก์ท็อป", "บน Steam Deck ให้ทำทั้งหมดใน Desktop Mode (ปุ่ม STEAM → Power → Switch to Desktop)", "ไม่ต้องดาวน์โหลดใหม่อีก: โปรแกรมอัปเดตตัวเอง", "ถอนการติดตั้ง: ตัวเลือก → ทั่วไป → ถอนการติดตั้ง"]
+      "th": ["วิธีติดตั้งบน Linux และ Steam Deck", "ดาวน์โหลด AppImage ด้วยปุ่มด้านบน", "อนุญาตให้ไฟล์ทำงาน: บน KDE และ Steam Deck จะถามเมื่อดับเบิลคลิก ส่วนบน GNOME ให้คลิกขวา → Properties → “Allow executing as program”", "ดับเบิลคลิกที่ไฟล์: GameHub จะติดตั้งตัวเองในโฟลเดอร์ส่วนตัวของคุณ และเพิ่มไอคอนในเมนูกับเดสก์ท็อป", "หลังจากนั้นให้เปิดจากเมนูหรือเดสก์ท็อป", "บน Steam Deck ให้ทำทั้งหมดใน Desktop Mode (ปุ่ม STEAM → Power → Switch to Desktop)", "ไม่ต้องดาวน์โหลดใหม่อีก: โปรแกรมอัปเดตตัวเอง", "ถอนการติดตั้ง: ตัวเลือก → ทั่วไป → ถอนการติดตั้ง"],
+      "id": ["Cara menginstalnya di Linux dan Steam Deck", "Unduh AppImage dengan tombol di atas.", "Izinkan untuk berjalan: di KDE dan Steam Deck Anda ditanya saat mengeklik dua kali; di GNOME, klik kanan → Properties → “Allow executing as program”.", "Klik dua kali: GameHub menginstal dirinya di folder home Anda dan menambahkan ikonnya ke menu dan desktop.", "Sejak itu, buka dari menu atau desktop.", "Di Steam Deck, lakukan semua ini di Desktop Mode (tombol STEAM → Power → Switch to Desktop).", "Anda tidak perlu mengunduhnya lagi: GameHub memperbarui dirinya sendiri.", "Untuk mencopotnya: Opsi → Umum → Copot instalasi."]
       }
       var t = I[document.documentElement.lang] || I.en
       var caja = a.closest('.acciones') || a
@@ -595,6 +602,7 @@
     uk: ['Усього встановлень Arlequin {n}', 'Нових встановлень за 30 днів {n}', 'Активних користувачів за 30 днів {n}', '{n} год гри з Arlequin', '{n} ігор у базі даних'],
     hi: ['Arlequin के कुल इंस्टॉल {n}', 'पिछले 30 दिनों में नए इंस्टॉल {n}', 'पिछले 30 दिनों में सक्रिय यूज़र {n}', 'Arlequin के साथ {n} घंटे खेले गए', 'डेटाबेस में {n} गेम'],
     th: ['ติดตั้ง Arlequin ทั้งหมด {n} ครั้ง', 'ติดตั้งใหม่ใน 30 วันล่าสุด {n} ครั้ง', 'ผู้ใช้งานใน 30 วันล่าสุด {n} คน', 'เล่นผ่าน Arlequin แล้ว {n} ชม.', '{n} เกมในฐานข้อมูล'],
+    id: ['Total instalasi Arlequin {n}', 'Instalasi baru dalam 30 hari terakhir {n}', 'Pengguna aktif dalam 30 hari terakhir {n}', '{n} jam bermain dengan Arlequin', '{n} game di basis data'],
   }
   function cifras() {
     var caja = document.querySelector('[data-cifras]')
