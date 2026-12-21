@@ -1,5 +1,30 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.12.beta1",
+  "tag_name": "v26.12.13-beta.1",
+  "published_at": "2026-12-21T02:21:31Z",
+  "body": "- Actualizar: GameHub mira primero la web nueva arlequingamehub.com (actualizaciones, BD pública, lista de servidores, modelo de audio) y luego la antigua.\n- Biblioteca: los juegos de Steam de tu cuenta que el Steam de tu PC no conoce salen ahora con el nombre que da Steam.",
+  "body_idiomas": {
+   "en": "- Updates: GameHub now checks the new site arlequingamehub.com first (updates, public DB, server list, audio model), then the old one.\n- Library: Steam games from your account that Steam on your PC doesn't know now show up with the name Steam gives.",
+   "ar": "- التحديثات: يتحقق GameHub الآن أولاً من الموقع الجديد arlequingamehub.com (التحديثات وقاعدة البيانات العامة وقائمة الخوادم ونموذج الصوت)، ثم من القديم.\n- المكتبة: ألعاب Steam في حسابك التي لا يعرفها Steam على جهازك تظهر الآن بالاسم الذي يعطيه Steam.",
+   "ca": "- Actualitzacions: GameHub ara mira primer el web nou arlequingamehub.com (actualitzacions, BD pública, llista de servidors, model d'àudio) i després l'antic.\n- Biblioteca: els jocs de Steam del teu compte que el Steam del teu PC no coneix ara surten amb el nom que dona Steam.",
+   "de": "- Updates: GameHub prüft jetzt zuerst die neue Seite arlequingamehub.com (Updates, öffentliche DB, Serverliste, Audiomodell), danach die alte.\n- Bibliothek: Steam-Spiele deines Kontos, die das Steam auf deinem PC nicht kennt, erscheinen jetzt mit dem Namen von Steam.",
+   "fr": "- Mises à jour : GameHub consulte désormais d'abord le nouveau site arlequingamehub.com (mises à jour, BD publique, liste des serveurs, modèle audio), puis l'ancien.\n- Bibliothèque : les jeux Steam de ton compte que le Steam de ton PC ne connaît pas apparaissent maintenant avec le nom donné par Steam.",
+   "hi": "- अपडेट: GameHub अब पहले नई साइट arlequingamehub.com देखता है (अपडेट, सार्वजनिक DB, सर्वर सूची, ऑडियो मॉडल), फिर पुरानी।\n- लाइब्रेरी: आपके खाते के जो Steam गेम आपके PC का Steam नहीं पहचानता, वे अब Steam के दिए नाम से दिखते हैं।",
+   "id": "- Pembaruan: GameHub kini memeriksa situs baru arlequingamehub.com lebih dulu (pembaruan, DB publik, daftar server, model audio), baru yang lama.\n- Pustaka: game Steam di akunmu yang tidak dikenal Steam di PC-mu kini tampil dengan nama dari Steam.",
+   "it": "- Aggiornamenti: GameHub ora controlla prima il nuovo sito arlequingamehub.com (aggiornamenti, DB pubblico, elenco server, modello audio) e poi quello vecchio.\n- Libreria: i giochi Steam del tuo account che lo Steam del PC non conosce ora compaiono con il nome dato da Steam.",
+   "ja": "- アップデート: GameHub はまず新しいサイト arlequingamehub.com(アップデート、公開DB、サーバー一覧、音声モデル)を確認し、その後に旧サイトを確認します。\n- ライブラリ: PCのSteamが知らないアカウントのSteamゲームが、Steamが示す名前で表示されるようになりました。",
+   "ko": "- 업데이트: GameHub가 이제 새 사이트 arlequingamehub.com(업데이트, 공개 DB, 서버 목록, 오디오 모델)을 먼저 확인하고, 그다음 이전 사이트를 확인합니다.\n- 라이브러리: PC의 Steam이 모르는 계정의 Steam 게임이 이제 Steam이 알려 주는 이름으로 표시됩니다.",
+   "pl": "- Aktualizacje: GameHub najpierw sprawdza teraz nową stronę arlequingamehub.com (aktualizacje, publiczna BD, lista serwerów, model audio), a potem starą.\n- Biblioteka: gry Steam z twojego konta, których Steam na twoim PC nie zna, pokazują się teraz z nazwą podaną przez Steam.",
+   "pt-BR": "- Atualizações: o GameHub agora consulta primeiro o novo site arlequingamehub.com (atualizações, BD pública, lista de servidores, modelo de áudio) e depois o antigo.\n- Biblioteca: os jogos da Steam da sua conta que a Steam do seu PC não conhece agora aparecem com o nome que a Steam informa.",
+   "ru": "- Обновления: GameHub теперь сначала обращается к новому сайту arlequingamehub.com (обновления, публичная БД, список серверов, аудиомодель), а затем к старому.\n- Библиотека: игры Steam из твоего аккаунта, которых не знает Steam на твоём ПК, теперь отображаются с названием от Steam.",
+   "th": "- อัปเดต: ตอนนี้ GameHub ตรวจสอบเว็บใหม่ arlequingamehub.com ก่อน (อัปเดต, ฐานข้อมูลสาธารณะ, รายการเซิร์ฟเวอร์, โมเดลเสียง) แล้วจึงดูเว็บเดิม\n- คลังเกม: เกม Steam ในบัญชีของคุณที่ Steam บน PC ไม่รู้จัก จะแสดงด้วยชื่อที่ Steam ให้มา",
+   "tr": "- Güncellemeler: GameHub artık önce yeni site arlequingamehub.com'a (güncellemeler, herkese açık VT, sunucu listesi, ses modeli), sonra eskisine bakıyor.\n- Kütüphane: PC'ndeki Steam'in tanımadığı hesap Steam oyunların artık Steam'in verdiği adla görünüyor.",
+   "uk": "- Оновлення: GameHub тепер спершу звертається до нового сайту arlequingamehub.com (оновлення, публічна БД, список серверів, аудіомодель), а потім до старого.\n- Бібліотека: ігри Steam з твого акаунта, яких не знає Steam на твоєму ПК, тепер показуються з назвою від Steam.",
+   "zh-CN": "- 更新:GameHub 现在先检查新网站 arlequingamehub.com(更新、公开数据库、服务器列表、音频模型),再检查旧网站。\n- 库:你账号中电脑上的 Steam 不认识的 Steam 游戏,现在会以 Steam 提供的名称显示。"
+  }
+ },
+ {
   "name": "Arlequin GameHub 26.12.12",
   "tag_name": "v26.12.12",
   "published_at": "2026-12-20T16:27:07Z",
