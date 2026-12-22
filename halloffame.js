@@ -697,7 +697,7 @@
           ram && esc(ram),
           f.laptop ? esc(T.portatil) : '',
         ].filter(Boolean).join(' · ')
-        return '<li class="cristal' + (f.creator ? ' creador' : '') + '" data-pos="' + esc(f.position) + '" tabindex="0" title="' + esc(N.ver) + '">' +
+        return '<li class="cristal' + (f.creator ? ' creador' : '') + '" data-pos="' + esc(f.position) + '" tabindex="0" role="button" aria-haspopup="dialog" title="' + esc(N.ver) + '">' +
           '<span class="puesto' + (puesto <= 3 ? ' podio p' + puesto : '') + '">' + (puesto <= 3 ? '🏆' : puesto) + '</span>' +
           '<span class="quien"><b>' + (f.nickname ? esc(f.nickname) : '<i>' + T.anonimo + '</i>') + '</b>' +
             // El sistema, en color, a la derecha del nombre.
@@ -721,7 +721,7 @@
     caja.querySelectorAll('[data-pos]').forEach(function (li) {
       var abrirla = function () { var pos = Number(li.getAttribute('data-pos')); var f = todas.filter(function (x) { return x.position === pos })[0]; if (f) abrir(f) }
       li.onclick = abrirla
-      li.onkeydown = function (e) { if (e.key === 'Enter') abrirla() }
+      li.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrirla() } }
     })
     caja.querySelectorAll('[data-pestana]').forEach(function (b) { b.onclick = function () { estado.pestana = b.getAttribute('data-pestana'); guardar(); pintar() } })
     caja.querySelectorAll('[data-modo]').forEach(function (b) { b.onclick = function () { estado.modo = b.getAttribute('data-modo'); estado.antigua = ''; guardar(); pintar() } })

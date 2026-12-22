@@ -19,7 +19,8 @@
     ko: ['Linux용 GameHub는 자체 버전 번호를 사용합니다.', 'Windows {v} 버전 기반', '최신', '아직 없습니다.', '버전을 불러올 수 없습니다.'],
     uk: ['GameHub для Linux має власні версії.', 'На основі версії {v} для Windows', 'ОСТАННЯ', 'Поки немає.', 'Не вдалося завантажити версії.'],
     hi: ['Linux के लिए GameHub के अपने वर्शन हैं।', 'Windows {v} पर आधारित', 'नवीनतम', 'अभी कोई नहीं है।', 'वर्शन लोड नहीं हो सके।'],
-    th: ['GameHub สำหรับ Linux มีเลขเวอร์ชันของตัวเอง', 'อิงจากเวอร์ชัน {v} ของ Windows', 'ล่าสุด', 'ยังไม่มี', 'โหลดเวอร์ชันไม่ได้']
+    th: ['GameHub สำหรับ Linux มีเลขเวอร์ชันของตัวเอง', 'อิงจากเวอร์ชัน {v} ของ Windows', 'ล่าสุด', 'ยังไม่มี', 'โหลดเวอร์ชันไม่ได้'],
+    id: ['GameHub untuk Linux punya versinya sendiri.', 'Berdasarkan versi {v} untuk Windows', 'TERBARU', 'Belum ada.', 'Versi tidak dapat dimuat.'],
   }
   var windows = document.getElementById('versiones')
   if (!windows) return

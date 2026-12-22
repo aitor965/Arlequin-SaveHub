@@ -116,6 +116,9 @@
     }
     var cuantos = s.match(/^(\d+) (núcleos|hilos)$/)
     if (cuantos) return t('{n} ' + cuantos[2], { n: cuantos[1] })
+    // Los aparatos sin marca (lo pone Control Hub): se traduce la palabra, no el nombre.
+    var sinMarca = s.match(/^Genérico: (.+)$/)
+    if (sinMarca) return t('Genérico') + ': ' + sinMarca[1]
     return t(s.replace(/(\d+\.\d{2,})"/g, function (_, p) { return pulgadas(Number(p)) }))
   }
 
@@ -452,7 +455,11 @@
     caja.innerHTML = h
 
     caja.querySelectorAll('[data-pestana]').forEach(function (b) { b.onclick = function () { estado.seccion = b.getAttribute('data-pestana'); guardar(); pintar() } })
-    caja.querySelectorAll('[data-abrir]').forEach(function (b) { b.onclick = function () { detalle = b.getAttribute('data-abrir'); abiertas = {}; conAtras(); pintarDetalle() } })
+    caja.querySelectorAll('[data-abrir]').forEach(function (b) {
+      b.onclick = function () { detalle = b.getAttribute('data-abrir'); abiertas = {}; conAtras(); pintarDetalle() }
+      // Las tarjetas no son botones de verdad: con el teclado, Intro o Espacio.
+      if (b.tagName !== 'BUTTON') b.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); b.click() } }
+    })
     caja.querySelectorAll('[data-tipo]').forEach(function (b) { b.onclick = function () { estado.tipoTop = b.getAttribute('data-tipo') || null; guardar(); pintar() } })
     caja.querySelectorAll('[data-filtro]').forEach(function (sel) {
       sel.onchange = function () { var c = sel.getAttribute('data-filtro'); if (sel.value) estado.filtros[c] = sel.value; else delete estado.filtros[c]; guardar(); pintar() }
@@ -473,7 +480,7 @@
       var max = maxDe(filas)
       var total = filas.reduce(function (a, f) { return a + f.equipos }, 0)
       function fila(c, f, mx, sangria, extra, puesto) {
-        return '<div class="est-fila' + (sangria ? sangria > 1 ? ' sangria dos' : ' sangria' : '') + '"><span class="est-puesto">' + puesto + '</span><span class="est-valor" title="' + esc(f.valor) + '">' + nombreHtml(c, f.valor) + '</span>' +
+        return '<div class="est-fila' + (sangria ? sangria > 1 ? ' sangria dos' : ' sangria' : '') + '"><span class="est-puesto">' + puesto + '</span><span class="est-valor" title="' + esc(String(f.valor).replace(/^Genérico: /, t('Genérico') + ': ')) + '">' + nombreHtml(c, f.valor) + '</span>' +
           barra(f.porcentaje, colorMarca(c, f.valor) || s.color, mx, f.valor) + cifra(f) + (extra || (modelos ? '<span class="est-modelos"></span>' : '')) +
           (filtrable && !sangria && c === detalle && f.valor !== 'Otros' ? '<button type="button" class="est-embudo" data-filtrar="' + esc(f.valor) + '" title="' + esc(t('Filtrar por esto')) + '" aria-label="' + esc(t('Filtrar por esto')) + '">' + EMBUDO + '</button>' : filtrable ? '<span class="est-embudo"></span>' : '') + '</div>'
       }
@@ -550,9 +557,9 @@
   function categoria(c, todas, color) {
     var max = maxDe(todas)
     var num = puestosDe(todas)
-    return '<div class="cristal est-tarjeta" data-abrir="' + esc(c) + '" title="' + esc(t('Ver el detalle')) + '"><p class="est-tarjeta-titulo">' + esc(nombreCategoria(c)) + '</p>' +
+    return '<div class="cristal est-tarjeta" role="button" tabindex="0" aria-haspopup="dialog" data-abrir="' + esc(c) + '" title="' + esc(t('Ver el detalle')) + '"><p class="est-tarjeta-titulo">' + esc(nombreCategoria(c)) + '</p>' +
       todas.slice(0, VISIBLES).map(function (f, k) {
-        return '<div class="est-fila"><span class="est-puesto">' + num[k] + '</span><span class="est-valor" title="' + esc(f.valor) + '">' + nombreHtml(c, f.valor) + '</span>' +
+        return '<div class="est-fila"><span class="est-puesto">' + num[k] + '</span><span class="est-valor" title="' + esc(String(f.valor).replace(/^Genérico: /, t('Genérico') + ': ')) + '">' + nombreHtml(c, f.valor) + '</span>' +
           barra(f.porcentaje, colorMarca(c, f.valor) || color, max, f.valor) + cifra(f) + '</div>'
       }).join('') +
       (todas.length > VISIBLES ? '<span class="est-ver" style="color:' + color + '">' + esc(t('Ver todos ({n})', { n: todas.length })) + '</span>' : '') +

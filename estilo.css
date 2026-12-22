@@ -207,7 +207,7 @@ details p { color: var(--tenue); margin: 10px 0 0; font-size: 14.5px; }
 .tabla td:not(:first-child), .tabla th:not(:first-child) { text-align: center; width: 22%; }
 .tabla tr:last-child td { border-bottom: 0; }
 .tabla .si { color: var(--verde); font-weight: 800; }
-.tabla .no { color: #8a93b2aa; }
+.tabla .no { color: var(--tenue); }
 .tabla .medio { color: var(--amarillo); }
 .tabla .nuestra { background: rgb(46 230 160 / .06); }
 .tabla .pro { color: var(--naranja); font-weight: 800; }

@@ -16,6 +16,11 @@ Se puede probar su interfaz en el navegador sin instalar nada: https://arlequins
 - "Will it run on my PC?": real FPS measurement and graphics settings
 - BenchHub (CPU, RAM and GPU benchmarks with a Hall of Fame), AimHub (3D aim warm-up), ReplayHub (instant replay)
 - LootHub (limited-time free games), ShopHub (stores), DiskHub (disk space), FixHub (community fixes), Play Hub (full screen with a controller)
+- SocialHub: live streams and new videos from the Twitch, YouTube and Kick channels you follow
+- EmuHub: console games in the library, opened with their emulator, on Windows and Linux (direct download only)
+- TVHub: watch or play on your TV over the home network; RemoteHub: your phone as controller, mouse, keyboard and remote
+- ProtonHub (Linux only): manages Proton versions
+- POTATO MODE: a minimal window with just the list of games, for low-end PCs
 
 ## Screenshots and videos
 
@@ -29,7 +34,8 @@ Se puede probar su interfaz en el navegador sin instalar nada: https://arlequins
 - [Home and download (Spanish)](https://arlequinsavehub.com/)
 - [Home and download (English)](https://arlequinsavehub.com/en/)
 - [The story of Arlequin](https://arlequinsavehub.com/en/historia)
-- [All features](https://arlequinsavehub.com/funciones)
-- [Free and Pro](https://arlequinsavehub.com/pro)
-- [Linux](https://arlequinsavehub.com/linux)
-- [Support](https://arlequinsavehub.com/soporte)
+- [All features](https://arlequinsavehub.com/en/funciones) ([Spanish](https://arlequinsavehub.com/funciones))
+- [Free and Pro](https://arlequinsavehub.com/en/pro) ([Spanish](https://arlequinsavehub.com/pro))
+- [Linux](https://arlequinsavehub.com/en/linux) ([Spanish](https://arlequinsavehub.com/linux))
+- [Support](https://arlequinsavehub.com/en/soporte) ([Spanish](https://arlequinsavehub.com/soporte))
+- [Privacy policy](https://arlequinsavehub.com/en/privacy-policy) ([Spanish](https://arlequinsavehub.com/privacy-policy))

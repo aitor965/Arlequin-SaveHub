@@ -185,7 +185,7 @@
     var prefijos = { es: 'es', zh: 'zh-CN', ru: 'ru', pt: 'pt-BR', de: 'de', fr: 'fr', it: 'it', ja: 'ja', pl: 'pl', ar: 'ar', ca: 'ca', tr: 'tr', ko: 'ko', uk: 'uk', hi: 'hi', th: 'th', id: 'id' }
     var porNavegador = prefijos[navegador.slice(0, 2)] || 'en'
     var quiere = buscar(elegido) || (este[0] === 'es' ? buscar(porNavegador) : este)
-    if (quiere[0] !== este[0]) { location.replace(raiz + quiere[1] + archivo + location.hash); return }
+    if (quiere[0] !== este[0]) { location.replace(raiz + quiere[1] + archivo + location.search + location.hash); return }
   }
 
   var T = TEXTOS[este[0]]
@@ -484,6 +484,12 @@
         var capa = document.createElement('div')
         capa.className = 'zoom'
         capa.innerHTML = '<img alt="">'
+        // El foco pasa a la imagen ampliada (y vuelve a la captura al cerrarla).
+        capa.tabIndex = -1
+        capa.style.outline = 'none'
+        capa.setAttribute('role', 'dialog')
+        capa.setAttribute('aria-modal', 'true')
+        capa.setAttribute('aria-label', img.alt)
         capa.firstChild.src = img.currentSrc || img.src
         capa.firstChild.alt = img.alt
         // Si la captura tiene su clip en marcha, se amplía el vídeo (por donde iba), no la foto parada.
@@ -525,10 +531,15 @@
           cierra()
           if (history.state && history.state.zoomWeb) history.back()
         }
-        function tecla(e) { if (e.key === 'Escape') salir() }
+        function tecla(e) {
+          if (e.key === 'Escape' || e.key === 'Enter' || e.key === ' ') { e.preventDefault(); salir() }
+          else if (e.key === 'Tab') e.preventDefault() // dentro no hay nada más que enfocar
+        }
         capa.addEventListener('click', salir)
-        document.addEventListener('keydown', tecla)
         document.body.appendChild(capa)
+        capa.focus({ preventScroll: true })
+        // Tras esta pulsación: el Intro que la abre no la cierra.
+        setTimeout(function () { if (cierra) document.addEventListener('keydown', tecla) }, 0)
         // Con el dedo (móvil, tableta): a pantalla completa y, si la captura es apaisada, girada en horizontal.
         // Donde no se pueda (iPhone), se queda en la capa de siempre.
         if (window.matchMedia && window.matchMedia('(pointer: coarse)').matches && capa.requestFullscreen) {
@@ -548,6 +559,8 @@
   // idioma (img/clips/<clip>-<idioma>.mp4; con data-clip-unico, uno para todos). La captura sigue debajo: es lo que se ve mientras carga, si falla, con
   // «reducir movimiento» o con ahorro de datos, y lo que se amplía al pulsar. Solo se descarga y se mueve a la vista.
   // Se baja entero y se pone como blob: la web no sirve los vídeos por trozos y Safari (iPhone) los necesita así.
+  // Idiomas que aún no tienen los suyos: enseñan los de inglés, como sus capturas (al grabarlos, quitarlos de aquí).
+  var SIN_CLIPS = ['id']
   function clips() {
     var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)')
     if ((quieto && quieto.matches) || (navigator.connection && navigator.connection.saveData) || !window.IntersectionObserver || !window.fetch) return
@@ -570,7 +583,8 @@
       new IntersectionObserver(function (vistas) {
         aLaVista = vistas[vistas.length - 1].isIntersecting
         if (aLaVista && !bajada) {
-          var ruta = raiz + 'img/clips/' + caja.getAttribute('data-clip') + (este[1] && !caja.hasAttribute('data-clip-unico') ? '-' + este[1].slice(0, -1) : '')
+          var carpeta = SIN_CLIPS.indexOf(este[0]) < 0 ? este[1].slice(0, -1) : 'en'
+          var ruta = raiz + 'img/clips/' + caja.getAttribute('data-clip') + (carpeta && !caja.hasAttribute('data-clip-unico') ? '-' + carpeta : '')
           // La versión en 2K (<clip>-grande.mp4) solo se baja al ampliar; los de uno para todos ya van grandes.
           if (!caja.hasAttribute('data-clip-unico')) v.dataset.grande = ruta + '-grande.mp4'
           bajada = fetch(ruta + '.mp4')
