@@ -259,9 +259,9 @@ function ocDe(p) {
 // WHEA: errores de hardware que Windows corrigió durante la prueba (null = no se miró: pruebas de antes de la 26.10.2.beta32).
 // Una fila del Hall of Fame (en sus avisos o en sus ajustes) o una prueba tuya (sus avisos).
 function wheaDe(f) {
-  const w = (f?.warnings || f?.avisos || []).find((a) => a.id === 'whea')
+  const w = [f?.warnings || f?.avisos || []].flat().find((a) => a?.id === 'whea')
   if (w) return n(w.n) || 0
-  const s = (f?.settings || f?.ajustes || []).find(([k]) => k === 'WHEA')
+  const s = [f?.settings || f?.ajustes || []].flat().find((x) => Array.isArray(x) && x[0] === 'WHEA')
   return s ? n(s[1]) || 0 : null
 }
 

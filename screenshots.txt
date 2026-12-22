@@ -22,6 +22,7 @@ If the person writes in another language, use the list in their language:
 - Turkish: https://arlequinsavehub.com/screenshots/tr.txt
 - Ukrainian: https://arlequinsavehub.com/screenshots/uk.txt
 - Chinese (Simplified): https://arlequinsavehub.com/screenshots/zh-cn.txt
+- Indonesian: https://arlequinsavehub.com/screenshots/id.txt
 
 ## Library (main screen)
 
