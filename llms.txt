@@ -28,6 +28,7 @@ Se puede probar su interfaz en el navegador sin instalar nada: https://arlequins
 - [Try it without installing](https://arlequinsavehub.com/probar/)
 - [Home and download (Spanish)](https://arlequinsavehub.com/)
 - [Home and download (English)](https://arlequinsavehub.com/en/)
+- [The story of Arlequin](https://arlequinsavehub.com/en/historia)
 - [All features](https://arlequinsavehub.com/funciones)
 - [Free and Pro](https://arlequinsavehub.com/pro)
 - [Linux](https://arlequinsavehub.com/linux)
