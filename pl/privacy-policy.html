@@ -38,14 +38,14 @@
 
 <main class="contenedor legal">
   <h1>Polityka prywatności</h1>
-  <p class="fecha">Ostatnia aktualizacja: 22 grudnia 2026 · Dotyczy Arlequin GameHub (w tym SaveHub, części odpowiedzialnej za kopie zapisów) · To tłumaczenie <a href="../privacy-policy.html">wersji hiszpańskiej</a>, która ma pierwszeństwo w razie wątpliwości.</p>
+  <p class="fecha">Ostatnia aktualizacja: 23 grudnia 2026 · Dotyczy Arlequin GameHub (w tym SaveHub, części odpowiedzialnej za kopie zapisów) · To tłumaczenie <a href="../privacy-policy.html">wersji hiszpańskiej</a>, która ma pierwszeństwo w razie wątpliwości.</p>
 
   <div class="caja">
     <strong>W skrócie:</strong> Arlequin GameHub działa na twoim komputerze. Nie wymaga konta, nie pokazuje reklam, a twoje
     zapisy zostają na twoim komputerze, chyba że zdecydujesz się wysyłać kopie na własne konto Google Drive, OneDrive lub Dropbox.
     Przy pierwszym uruchomieniu zostanie ci zaproponowane <b>Pomóż ulepszyć Arlequin</b>, co anonimowo udostępnia ścieżki zapisów,
     sprzęt komputera, minuty gry każdego dnia (z grą i plikiem .exe każdej sesji) i, jeśli to włączysz, FPS z twoich sesji (sekcja 3). Pytanie pada z odpowiedzią Tak lub Nie
-    (nic nie jest wybrane z góry), a później możesz to zmienić w Opcjach.
+    (nic nie jest wybrane z góry), a później możesz to zmienić w Opcjach. Zawsze wysyłane są tylko dane do liczenia użytkowników i rozegrane minuty (sekcja 3.3).
   </div>
 
   <h2>1. Kto jest odpowiedzialny</h2>
@@ -74,21 +74,23 @@
       (<code>%APPDATA%\com.arlequin.gamehub</code>; otwiera się z <b>Opcje → Prywatność i dane → Twoje dane</b>).</li>
   </ul>
   <p>Nic z tego nie jest wysyłane do twórcy ani na żaden serwer projektu, poza tym, co opisano w sekcji 3, jeśli masz włączone
-  <b>Pomóż ulepszyć Arlequin</b>.</p>
+  <b>Pomóż ulepszyć Arlequin</b>. Zawsze wysyłane są tylko dane do liczenia użytkowników i rozegrane minuty (sekcja 3.3).</p>
 
   <h2>2.1 Połączenia z internetem</h2>
   <table>
     <thead><tr><th>Usługa</th><th>Kiedy</th><th>Co jest wysyłane</th></tr></thead>
     <tbody>
-      <tr><td>arlequinsavehub.com i GitHub</td><td>Przy sprawdzaniu aktualizacji (przy starcie i co 6 godzin, nigdy przy otwartej grze) oraz przy
+      <tr><td>arlequingamehub.com, arlequinsavehub.com i GitHub</td><td>Przy sprawdzaniu aktualizacji (przy starcie i co 6 godzin, nigdy przy otwartej grze) oraz przy
         pobieraniu danych społeczności (ścieżki zapisów, klasyfikacja gier, statystyki i unieważnione kody testowe): najpierw z arlequinsavehub.com (obsługiwanego przez Cloudflare), a awaryjnie z GitHuba. Gdy
-        włączysz pomiar FPS, pobierany jest PresentMon (a w Linuksie, gdy pobierasz GE-Proton w ProtonHub, także ta wersja) z ich oficjalnych stron na GitHubie.</td>
+        włączysz pomiar FPS, pobierany jest PresentMon (a w Linuksie, gdy pobierasz GE-Proton w ProtonHub, także ta wersja) z ich oficjalnych stron na GitHubie. Stamtąd pobierane są też narzędzie adb (przy instalowaniu aplikacji na TV z TVHub) oraz, w Windows, model „Zaawansowanego” usuwania szumów w ReplayHub.</td>
         <td>Zwykłe żądanie pobierania. Cloudflare i GitHub mogą widzieć twój adres IP zgodnie z własnymi politykami prywatności.</td></tr>
       <tr><td>Sklep Steam</td><td>Aby pokazywać okładki, strony i wymagania gier.</td>
         <td>ID lub nazwa wyszukiwanej gry.</td></tr>
       <tr><td>Sklep Epic Games</td><td>Aby pokazywać okładki twoich gier Epic i wymagania tych, których nie ma w
         sklepie Steam.</td>
         <td>Nazwa wyszukiwanej gry.</td></tr>
+      <tr><td>GOG</td><td>Przy zainstalowanych grach z GOG, aby wiedzieć, które foldery zapisów przechowuje ich chmura.</td>
+        <td>Identyfikator gry w GOG. Nic twojego nie jest wysyłane; ta strona może widzieć twój adres IP.</td></tr>
       <tr><td>Obrazy darmowych gier (LootHub)</td><td>Przy starcie GameHub i co 4 godziny, aby zapisać okładkę i tło darmowych gier z listy (ze sklepu Steam lub z adresu podanego na liście: sklepy takie jak Epic, GOG czy itch.io, albo GamerPower).</td>
         <td>Zwykłe żądanie pobierania; te strony widzą twój adres IP. GameHub nie odbiera gier ani nie wysyła niczego do sklepów.</td></tr>
       <tr><td>Sklepy Steam, GOG, Epic Games i Microsoft Store (ShopHub)</td><td>Tylko podczas korzystania z <b>ShopHub</b>.</td>
@@ -119,7 +121,7 @@
         <td>Nic twojego: pobierane są tylko publiczne listy nazw gier z <code>libretro-database</code> (na <code>raw.githubusercontent.com</code>) i okładki z <code>thumbnails.libretro.com</code>. Numer seryjny lub odcisk gry są porównywane na twoim PC.</td></tr>
       <tr><td>Supabase (opinie EmuHub)</td><td>Tylko gdy otwierasz lub wysyłasz <b>Opinie</b> o grze w EmuHub.</td>
         <td>Aby rozpoznać grę, kod pobrany z samej gry (jej numer seryjny, odcisk sha256 jej zawartości lub jej oczyszczona nazwa), jej region i oficjalna nazwa, nigdy ścieżki ani nazwy plików; twoja opinia (jak działa), emulator, jego rdzeń i wersja, twoje ustawienia, jeśli je wpiszesz, z twoim pseudonimem, oraz twoje głosy „Pomogło”; jeśli udostępnisz swój sprzęt (sekcja 3.2), wyniki twojej karty graficznej i procesora, bez ich modeli. Mogą to widzieć inni użytkownicy GameHub. Tak jak w FixHub, także zaszyfrowany skrót (sha256) identyfikatora instalacji, do limitów użycia i abyś mógł usuwać własne wpisy. To ten sam projekt co FixHub (Unia Europejska, Irlandia).</td></tr>
-      <tr><td>Supabase (liczba użytkowników)</td><td>Raz dziennie przy otwarciu GameHub i przy zmianie wersji, zawsze (także przy wyłączonym <b>Pomóż ulepszyć Arlequin</b>).</td>
+      <tr><td>Supabase (liczba użytkowników)</td><td>Raz dziennie przy otwarciu GameHub i przy zmianie wersji, zawsze (także przy wyłączonym <b>Pomóż ulepszyć Arlequin</b>). Jeśli są nowe rozegrane minuty, ponownie, najwyżej raz na godzinę.</td>
         <td>Tylko identyfikator instalacji, dzień, wersja GameHub, informacja, czy pochodzi ze Sklepu Microsoft czy ze strony, czy to Windows (10 lub 11) czy Linux (i jaka dystrybucja), twój kraj (z regionu systemu, nigdy według IP ani miasta), język systemu, typ urządzenia (laptop, komputer stacjonarny lub Steam Deck) oraz czy używasz Free czy Pro — aby policzyć, ilu ludzi używa GameHub, w jakich wersjach oraz z jakich krajów i w jakich językach. Nic o twoich grach ani o tym, co robisz. Z twojego komputera tylko kod, aby policzyć go tylko raz, nawet jeśli ponownie zainstalujesz GameHub: powstaje z odcisku karty sieciowej płyty głównej, a ja nie wysyłam adresu MAC twojego komputera ani żadnej jego części. Wyjątek: minuty gry każdego dnia (łącznie, dla każdej sesji i które sesje się pokrywały, bez godziny), z grą i plikiem .exe każdej sesji, do łącznej liczby godzin gry na stronie głównej.</td></tr>
       <tr><td>Google Drive, OneDrive, Dropbox</td><td>Tylko jeśli połączysz swoje konto w <b>SaveHub → Chmura</b> lub, tylko dla klipów, w ustawieniach klipów <b>ReplayHub</b>.</td>
         <td>Wysyłane kopie zapisów i indeks synchronizacji (sekcje 4 do 6). Jeśli wyślesz klip z ReplayHub, wideo trafia do folderu Clips w tej chmurze; na Google Drive widzi je każdy, kto ma link.</td></tr>
@@ -160,7 +162,7 @@
       <code>&lt;winDocuments&gt;/My Games/Game</code>), nigdy z twoją nazwą użytkownika ani własnymi folderami twojego komputera; jeśli
       ścieżki nie da się zanonimizować, nie jest wysyłana.</li>
     <li><b>Gry bez ścieżki:</b> nazwa, sklep i ID sklepu zainstalowanych gier, których baza nie zna lub dla których
-      nie ma ścieżki zapisu.</li>
+      nie ma ścieżki zapisu. W przypadku zainstalowanych gier, których baza danych jeszcze w pełni nie zna, także nazwa ich folderu instalacji i nazwy ich plików .exe.</li>
     <li><b>Gdzie trzyma ustawienia:</b> foldery ustawień i klucze <code>HKEY_CURRENT_USER\Software</code>,
       w których gra trzyma swoje ustawienia (tylko nazwa folderu, jako szablon, lub nazwa klucza, nigdy ich zawartość; jeśli
       zawierają twoją nazwę użytkownika lub numer konta, nie są wysyłane).</li>
@@ -207,7 +209,7 @@
     <li><b>Peryferia:</b> nazwa modelu, którą klawiatura i mysz zgłaszają Windows (na przykład „Razer Basilisk V3”), oraz marka i model kontrolerów i bezprzewodowych zestawów słuchawkowych (Bluetooth lub odbiornik USB), które były podłączone do tego PC (na przykład „DualSense” lub „SteelSeries Arctis 7”). Nigdy ich numer seryjny.</li>
     <li><b>Połączenie z internetem:</b> czy jest kablowe czy Wi-Fi, prędkość łącza oraz wynik testu prędkości
       (pobieranie, wysyłanie i ping) na serwerach Cloudflare (<code>speed.cloudflare.com</code>). Test trwa około
-      25 sekund (kilka połączeń naraz, aby dobrze zmierzyć szybkie łącza) i nigdy nie jest uruchamiany przy otwartej
+      20 sekund (kilka połączeń naraz, aby dobrze zmierzyć szybkie łącza) i nigdy nie jest uruchamiany przy otwartej
       grze: 5 minut po otwarciu GameHub, jeśli ostatni jest starszy niż 30 dni, lub przyciskiem w
       <b>Opcje → Twój PC</b>.</li>
     <li><b>Kraj</b>, według ustawień regionalnych Windows (nigdy z twojego adresu IP ani lokalizacji).</li>
@@ -233,7 +235,7 @@
 
   <h3 id="metricas">3.3 Każda metryka osobno</h3>
   <p>W <b>Opcje → Prywatność i dane</b> możesz wybrać, co udostępniasz: ścieżki zapisów i ustawień, sprzęt, ekrany, peryferia
-  (klawiaturę, mysz, kontrolery i słuchawki), internet, kraj, sesje z FPS, BenchHub i AimHub. To, czego nie udostępniasz, nie jest wysyłane. Nadal widzisz swoje dane w
+  (klawiaturę, mysz, kontrolery i słuchawki), internet, sesje z FPS, BenchHub i AimHub. To, czego nie udostępniasz, nie jest wysyłane. Nadal widzisz swoje dane w
   GameHub tak samo (Twój PC, twoje FPS i filtr „Działa na moim PC”). To, co jest wyliczane z danych społeczności (na
   przykład szacunki FPS z sesji innych graczy, porównania lub statystyki), jest pokazywane tylko tym, którzy udostępniają
   tę samą metrykę lub mają ArlequinPro.</p>
@@ -255,9 +257,9 @@
   <a href="mailto:arlequinsavehub@gmail.com">arlequinsavehub@gmail.com</a>; aby je zidentyfikować, podaj identyfikator
   instalacji znajdujący się w <code>contribuir.json</code>, w folderze danych GameHub.</p>
 
-  <h3 id="bench">3.5 BenchHub i BenchLab (Hall of Fame)</h3>
-  <p>BenchHub i BenchLab to testy wydajności GameHub. Jeśli udostępniasz <b>BenchHub</b> w
-  <b>Opcje → Prywatność i dane</b>, wysyłane są twoje czyste testy BenchHub i twój najlepszy test BenchLab, tylko gdy pobijają
+  <h3 id="bench">3.5 BenchHub (Hall of Fame)</h3>
+  <p>BenchHub to test wydajności GameHub. Jeśli udostępniasz <b>BenchHub</b> w
+  <b>Opcje → Prywatność i dane</b>, wysyłane są twoje czyste testy BenchHub, tylko gdy pobijają
   te, które już wysłałeś: wyniki każdego testu (punkty, FPS, prędkości, opóźnienia, temperatury, moc, zmierzone
   MHz, błędy sprzętowe poprawione przez Windows podczas testu, WHEA, oraz liczba zawieszeń sterownika graficznego), podzespoły, na których działał (model procesora, karty graficznej, pamięci i płyty głównej, wersja jej BIOS-u, ilość RAM, czy to laptop i czy test działał w Windows czy Linuksie),
   ustawienia, które GameHub zapisuje sam (limity mocy, napięcia, zegary i timingi RAM, wersja sterownika graficznego i
@@ -417,7 +419,7 @@
   </ul>
 
   <h2>8. Ta strona</h2>
-  <p>arlequinsavehub.com to statyczna strona informacyjna: nie używa plików cookie, formularzy ani analityki. Zapamiętuje w twojej przeglądarce tylko język wybrany w selektorze języka. Dostawca hostingu (Cloudflare) może rejestrować techniczne dane dostępu, takie jak adres IP, na podstawie własnych warunków. Ponadto strona główna i Hall of Fame odczytują publiczne liczby z Supabase.</p>
+  <p>arlequingamehub.com / arlequinsavehub.com to statyczna strona informacyjna: nie używa plików cookie, formularzy ani analityki. Zapamiętuje w twojej przeglądarce tylko język wybrany w selektorze języka. Dostawca hostingu (Cloudflare) może rejestrować techniczne dane dostępu, takie jak adres IP, na podstawie własnych warunków. Ponadto strona główna i Hall of Fame odczytują publiczne liczby z Supabase.</p>
 
   <h2>9. Osoby niepełnoletnie</h2>
   <p>GameHub nie jest skierowany specjalnie do osób niepełnoletnich i nie zbiera niczyich danych osobowych. Korzystanie z Google Drive, OneDrive, Dropbox, Discord i Steam podlega wymaganiom wiekowym każdej z tych usług.</p>

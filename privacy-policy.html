@@ -39,14 +39,14 @@
 
 <main class="contenedor legal">
   <h1>Política de privacidad</h1>
-  <p class="fecha">Última actualización: 22 de diciembre de 2026 · Aplicable a Arlequin GameHub (incluido SaveHub, su parte de copias de partidas)</p>
+  <p class="fecha">Última actualización: 23 de diciembre de 2026 · Aplicable a Arlequin GameHub (incluido SaveHub, su parte de copias de partidas)</p>
 
   <div class="caja">
     <strong>En resumen:</strong> Arlequin GameHub funciona en tu PC. No necesita cuenta, no muestra publicidad y tus
     partidas se quedan en tu equipo, salvo que tú decidas subir copias a tu propia cuenta de Google Drive, OneDrive o
     Dropbox. La primera vez que lo abres se te ofrece <b>Ayuda a mejorar Arlequin</b>, que comparte de forma anónima
     rutas de partidas, el hardware del equipo, los minutos jugados cada día (con el juego y el .exe de cada rato) y, si lo activas, los FPS de tus partidas (apartado 3). Se te pregunta con un
-    Sí o un No (no viene elegido de antemano) y puedes cambiarlo después en Opciones.
+    Sí o un No (no viene elegido de antemano) y puedes cambiarlo después en Opciones. Solo el recuento de uso y los minutos jugados se envían siempre (apartado 3.3).
   </div>
 
   <h2>1. Quién es responsable</h2>
@@ -75,15 +75,15 @@
       (<code>%APPDATA%\com.arlequin.gamehub</code>; se abre desde <b>Opciones → Privacidad y datos → Tus datos</b>).</li>
   </ul>
   <p>Nada de esto se envía al desarrollador ni a ningún servidor del proyecto, salvo lo descrito en el apartado 3 si
-  tienes activada <b>Ayuda a mejorar Arlequin</b>.</p>
+  tienes activada <b>Ayuda a mejorar Arlequin</b>. Solo el recuento de uso y los minutos jugados se envían siempre (apartado 3.3).</p>
 
   <h2>2.1 Conexiones a internet</h2>
   <table>
     <thead><tr><th>Servicio</th><th>Cuándo</th><th>Qué se envía</th></tr></thead>
     <tbody>
-      <tr><td>arlequinsavehub.com y GitHub</td><td>Al buscar actualizaciones (al arrancar y cada 6 horas, nunca con un juego abierto) y al
+      <tr><td>arlequingamehub.com, arlequinsavehub.com y GitHub</td><td>Al buscar actualizaciones (al arrancar y cada 6 horas, nunca con un juego abierto) y al
         descargar los datos de la comunidad (rutas de partidas, clasificación de juegos, estadísticas y códigos de
-        prueba anulados): primero de arlequinsavehub.com (servida por Cloudflare) y, de reserva, de GitHub. Al activar la medición de FPS se descarga PresentMon y, en Linux, al descargar GE-Proton en ProtonHub, esa versión, de sus páginas oficiales en GitHub.</td>
+        prueba anulados): primero de arlequinsavehub.com (servida por Cloudflare) y, de reserva, de GitHub. Al activar la medición de FPS se descarga PresentMon y, en Linux, al descargar GE-Proton en ProtonHub, esa versión, de sus páginas oficiales en GitHub. También se descargan de ahí la herramienta adb, al instalar la app de la TV desde TVHub, y, en Windows, el modelo del quitaruidos «Avanzado» de ReplayHub.</td>
         <td>Una petición de descarga normal. Cloudflare y GitHub pueden ver tu dirección IP según sus propias políticas de
         privacidad.</td></tr>
       <tr><td>Tienda de Steam</td><td>Para mostrar portadas, fichas y requisitos de los juegos.</td>
@@ -91,6 +91,8 @@
       <tr><td>Tienda de Epic Games</td><td>Para mostrar las portadas de tus juegos de Epic y los requisitos de los que no
         están en la tienda de Steam.</td>
         <td>El nombre del juego que se busca.</td></tr>
+      <tr><td>GOG</td><td>Con juegos de GOG instalados, para saber qué carpetas de partidas guarda su nube.</td>
+        <td>El identificador del juego en GOG. No se envía nada tuyo; esa web puede ver tu dirección IP.</td></tr>
       <tr><td>Imágenes de los juegos gratis (LootHub)</td><td>Al abrir GameHub y cada 4 horas, para guardar la portada y el fondo de los juegos gratis de la lista (de la tienda de Steam o de la dirección que da la lista: tiendas como Epic, GOG o itch.io, o GamerPower).</td>
         <td>Una petición de descarga normal; esos sitios pueden ver tu dirección IP. GameHub no reclama juegos ni envía nada a las tiendas.</td></tr>
       <tr><td>Tiendas de Steam, GOG, Epic Games y Microsoft Store (ShopHub)</td><td>Solo al usar <b>ShopHub</b>.</td>
@@ -121,8 +123,8 @@
         <td>Nada tuyo: solo se descargan las listas públicas de nombres de juegos de <code>libretro-database</code> (en <code>raw.githubusercontent.com</code>) y las carátulas de <code>thumbnails.libretro.com</code>. El número de serie o la huella del juego se comparan en tu PC.</td></tr>
       <tr><td>Supabase (opiniones de EmuHub)</td><td>Solo al abrir o enviar las <b>Opiniones</b> de un juego en EmuHub.</td>
         <td>Para reconocer el juego, un código sacado del propio juego (su número de serie, una huella sha256 del contenido o su nombre limpio), su región y su nombre oficial, nunca rutas ni nombres de archivo; tu opinión (cómo va), el emulador, su núcleo y su versión, tus ajustes si los escribes, con tu apodo, y tus votos «Me sirvió»; si compartes el hardware (apartado 3.2), los puntos de tu gráfica y tu procesador, sin sus modelos. Lo ven los demás usuarios de GameHub. Como en FixHub, también un resumen cifrado (sha256) del identificador de instalación, para los límites de uso y para que puedas borrar lo tuyo. Es el mismo proyecto que FixHub (Unión Europea, Irlanda).</td></tr>
-      <tr><td>Supabase (recuento de uso)</td><td>Una vez al día al abrir GameHub y al cambiar de versión, siempre (también con <b>Ayuda a mejorar Arlequin</b> desactivada).</td>
-        <td>Solo el identificador de instalación, el día, la versión de GameHub, si es de la Microsoft Store o de la web si es Windows (10 u 11) o Linux (y qué distribución), tu país (el de la región del sistema; nunca por IP ni ciudad), el idioma del sistema, el tipo de equipo (portátil, sobremesa o Steam Deck) y si usas Free o Pro, para contar cuántas personas usan GameHub, con qué versiones y desde qué países e idiomas. Nada de tus juegos ni de lo que haces. De tu PC, solo un código para contarlo una sola vez aunque reinstales GameHub: sale de una huella de la tarjeta de red de la placa, y no envío la dirección MAC de tu PC, ni una parte de ella. Excepción: los minutos jugados cada día (el total, los de cada rato y qué ratos coincidieron, sin la hora), con el juego y el .exe de cada rato, para el total de horas jugadas de la portada.</td></tr>
+      <tr><td>Supabase (recuento de uso)</td><td>Una vez al día al abrir GameHub y al cambiar de versión, siempre (también con <b>Ayuda a mejorar Arlequin</b> desactivada). Si hay minutos jugados nuevos, otra vez, como mucho cada hora.</td>
+        <td>Solo el identificador de instalación, el día, la versión de GameHub, si es de la Microsoft Store o de la web, si es Windows (10 u 11) o Linux (y qué distribución), tu país (el de la región del sistema; nunca por IP ni ciudad), el idioma del sistema, el tipo de equipo (portátil, sobremesa o Steam Deck) y si usas Free o Pro, para contar cuántas personas usan GameHub, con qué versiones y desde qué países e idiomas. Nada de tus juegos ni de lo que haces. De tu PC, solo un código para contarlo una sola vez aunque reinstales GameHub: sale de una huella de la tarjeta de red de la placa, y no envío la dirección MAC de tu PC, ni una parte de ella. Excepción: los minutos jugados cada día (el total, los de cada rato y qué ratos coincidieron, sin la hora), con el juego y el .exe de cada rato, para el total de horas jugadas de la portada.</td></tr>
       <tr><td>Google Drive, OneDrive, Dropbox</td><td>Solo si conectas tu cuenta en <b>SaveHub → Nube</b> o, solo para clips, en los ajustes de clips de <b>ReplayHub</b>.</td>
         <td>Las copias de partidas que subes y el índice de sincronización (apartados 4 a 6). Si subes un clip desde ReplayHub, ese vídeo va a la carpeta Clips de esa nube; en Google Drive queda visible para quien tenga el enlace.</td></tr>
       <tr><td>Discord, Steam (chat)</td><td>Solo si abres el Chat de GameHub.</td>
@@ -161,7 +163,7 @@
       <code>&lt;winDocuments&gt;/My Games/Juego</code>), nunca con tu nombre de usuario ni con carpetas propias de tu
       equipo; si una ruta no se puede anonimizar, no se envía.</li>
     <li><b>Juegos sin ruta:</b> el nombre, la tienda y el ID de tienda de los juegos instalados que la base de datos
-      no conoce o de los que no tiene ruta de guardado.</li>
+      no conoce o de los que no tiene ruta de guardado. De los juegos instalados que la base aún no conoce del todo, también el nombre de su carpeta de instalación y los de sus archivos .exe.</li>
     <li><b>Dónde guarda sus ajustes:</b> las carpetas de configuración y las claves de
       <code>HKEY_CURRENT_USER\Software</code> en las que el juego guarda sus ajustes (solo el nombre de la carpeta, como
       plantilla, o de la clave, nunca su contenido; si llevan tu nombre de usuario o un número de cuenta, no se envían).</li>
@@ -210,7 +212,7 @@
     <li><b>Periféricos:</b> el nombre del modelo de tu teclado y tu ratón que dan a Windows (por ejemplo "Razer Basilisk V3"), y la marca y el modelo de los mandos y de los cascos sin cable (Bluetooth o receptor USB) que se han conectado a ese PC (por ejemplo "DualSense" o "SteelSeries Arctis 7"). Nunca su número de serie.</li>
     <li><b>Conexión a internet:</b> si es por cable o Wi-Fi, la velocidad del enlace y el resultado de una prueba de
       velocidad (bajada, subida y ping) contra los servidores de Cloudflare (<code>speed.cloudflare.com</code>). La prueba
-      dura unos 25 segundos (varias conexiones a la vez, para medir bien las conexiones rápidas) y nunca se hace con un juego abierto: a los 5 minutos de abrir GameHub si la última tiene
+      dura unos 20 segundos (varias conexiones a la vez, para medir bien las conexiones rápidas) y nunca se hace con un juego abierto: a los 5 minutos de abrir GameHub si la última tiene
       más de 30 días, o con el botón de <b>Opciones → Tu PC</b>.</li>
     <li><b>País</b>, según la configuración regional de Windows (nunca por tu dirección IP ni tu ubicación).</li>
     <li><b>Memoria virtual</b> (archivo de paginación de Windows): cuánta hay y si la gestiona Windows.</li>
@@ -234,7 +236,7 @@
 
   <h3 id="metricas">3.3 Cada métrica por separado</h3>
   <p>En <b>Opciones → Privacidad y datos</b> puedes elegir qué compartes: las rutas de partidas y ajustes, el hardware, las pantallas, los
-  periféricos (teclado, ratón, mandos y cascos), internet, el país, las partidas con FPS, BenchHub y AimHub. Lo que no compartes no se envía. Tus propios datos los
+  periféricos (teclado, ratón, mandos y cascos), internet, las partidas con FPS, BenchHub y AimHub. Lo que no compartes no se envía. Tus propios datos los
   sigues viendo en GameHub igual (Tu PC, tus FPS y el filtro "Corre en mi PC"). Lo que se calcula con los datos de la
   comunidad (por ejemplo, estimaciones de FPS con partidas de otros jugadores, comparativas o estadísticas) solo se
   muestra a quien comparte esa misma métrica o tiene ArlequinPro.</p>
@@ -256,9 +258,9 @@
   identificador de la instalación que está en <code>contribuir.json</code>, dentro de la carpeta de datos de
   GameHub.</p>
 
-  <h3 id="bench">3.5 BenchHub y BenchLab (Hall of Fame)</h3>
-  <p>BenchHub y BenchLab son las pruebas de rendimiento de GameHub. Si compartes <b>BenchHub</b> en
-  <b>Opciones → Privacidad y datos</b>, se envían tus pruebas limpias de BenchHub y la mejor de BenchLab, solo si mejoran
+  <h3 id="bench">3.5 BenchHub (Hall of Fame)</h3>
+  <p>BenchHub es la prueba de rendimiento de GameHub. Si compartes <b>BenchHub</b> en
+  <b>Opciones → Privacidad y datos</b>, se envían tus pruebas limpias de BenchHub, solo si mejoran
   a las que ya enviaste: los resultados de cada prueba (puntos, FPS, velocidades, latencias, temperaturas, consumos, MHz
   medidos, los errores de hardware que Windows corrigió durante la prueba, WHEA, y las veces que se colgó el driver de la gráfica), las piezas con las que se pasó (modelo de procesador, gráfica, memoria y placa base, versión de su BIOS, cantidad de RAM, si es un
   portátil y si la prueba se pasó en Windows o en Linux), los ajustes que GameHub apunta solo (límites de consumo, voltajes, relojes y tiempos de la RAM, versión del
@@ -421,7 +423,7 @@
   </ul>
 
   <h2>8. Esta web</h2>
-  <p>arlequinsavehub.com es una web informativa estática: no usa cookies, formularios ni analítica. Solo recuerda en tu navegador el idioma que eliges en el selector de idioma. El proveedor de
+  <p>arlequingamehub.com / arlequinsavehub.com es una web informativa estática: no usa cookies, formularios ni analítica. Solo recuerda en tu navegador el idioma que eliges en el selector de idioma. El proveedor de
   alojamiento (Cloudflare) puede registrar datos técnicos de acceso, como la dirección IP, según sus propias
   condiciones. Además, la portada y el Hall of Fame leen cifras públicas de Supabase.</p>
 
