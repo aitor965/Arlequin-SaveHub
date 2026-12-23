@@ -288,9 +288,9 @@
         var es = lineas(v.body), tr = lineas(cuerpo(v))
         if (tr.length !== es.length) tr = es
         es.forEach(function (l, i) {
-            var m = l.match(/^([^:]{2,30}):\s*(.+)$/)
+            var m = l.match(/^([^:]{2,45}):\s*(.+)$/)
             var de, titulo = null, resto = tr[i]
-            var mt = tr[i].match(/^([^:：]{1,30})[:：]\s*(.+)$/)
+            var mt = tr[i].match(/^([^:：]{1,45})[:：]\s*(.+)$/)
             if (m) {
               resto = mt ? mt[2] : m[2]
               var s = SECCIONES.filter(function (x) { return x[3] && x[3].test(m[1]) })[0]
