@@ -70,13 +70,16 @@
     <p class="intro">Everything new in the current stable version compared to the previous one, by section.</p>
     <div class="cristal" style="padding: 22px 28px">
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
-        <li><b>Library</b>: fixed for the December Steam update, which had hidden uninstalled and Family Sharing Steam games, their covers and release dates, and the Steam Cloud rules. It works again.</li>
-        <li><b>Library (ideas from Jakub)</b>: "Library" in the sidebar shows installed/total, new "Installed first" sort and a "Full-colour covers" option, with a glow border on installed games. Uninstalled games show "Not installed" at the bottom, which turns into "Install" on hover.</li>
+        <li data-a="Biblioteca"><b>Library</b>: fixed for the December Steam update, which had hidden uninstalled and Family Sharing Steam games, their covers and release dates, and the Steam Cloud rules. It works again.</li>
+        <li data-a="Biblioteca (ideas de Jakub)"><b>Library (ideas from Jakub)</b>: "Library" in the sidebar shows installed/total.</li>
+        <li data-a="Biblioteca (ideas de Jakub)"><b>Library (ideas from Jakub)</b>: new "Installed first" sort.</li>
+        <li data-a="Biblioteca (ideas de Jakub)"><b>Library (ideas from Jakub)</b>: "Full-colour covers" option, with a glow border on installed games.</li>
+        <li data-a="Biblioteca (ideas de Jakub)"><b>Library (ideas from Jakub)</b>: uninstalled games show "Not installed" at the bottom, which turns into "Install" on hover.</li>
         <li><b>Steam</b>: when a download has finished and the files are being prepared, it shows "Updating files" with its %.</li>
-        <li><b>Library</b>: the EA app now also detects games installed in another folder or that only appear in installed programs, and "No launcher" no longer treats the recycle bin or system folders as games. With several Steam games queued, only the one actually downloading shows live progress, the others show as pending with their %, and with the download paused the last one shows as paused; a first install shows as "Installing".</li>
-        <li><b>Startup</b>: if the previous copy of GameHub is still closing, GameHub waits and tries again before opening in POTATO mode, and it no longer assumes WebView2 is installed when the registry says so but its files are missing.</li>
-        <li><b>Updates</b>: GameHub now checks the new site arlequingamehub.com first (updates, public DB, server list, audio model), then the old one.</li>
-        <li><b>Library</b>: Steam games from your account that Steam on your PC doesn't know now show up with the name Steam gives.</li>
+        <li data-a="Biblioteca"><b>Library</b>: the EA app now also detects games installed in another folder or that only appear in installed programs, and "No launcher" no longer treats the recycle bin or system folders as games. With several Steam games queued, only the one actually downloading shows live progress, the others show as pending with their %, and with the download paused the last one shows as paused; a first install shows as "Installing".</li>
+        <li data-a="Arranque"><b>Startup</b>: if the previous copy of GameHub is still closing, GameHub waits and tries again before opening in POTATO mode, and it no longer assumes WebView2 is installed when the registry says so but its files are missing.</li>
+        <li data-a="Actualizar"><b>Updates</b>: GameHub now checks the new site arlequingamehub.com first (updates, public DB, server list, audio model), then the old one.</li>
+        <li data-a="Biblioteca"><b>Library</b>: Steam games from your account that Steam on your PC doesn't know now show up with the name Steam gives.</li>
       </ul>
     </div>
   </section>
@@ -88,7 +91,7 @@
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
         <li><b>LootHub</b>: when you change language, game descriptions and genres show up in the new one.</li>
         <li><b>ShopHub</b>: if you change language with ShopHub open, the games are loaded again in the new one.</li>
-        <li><b>Options</b>: under Performance you can turn on “Memory saver”, and if your PC is short on memory GameHub uses it and tells you at the top.</li>
+        <li data-a="Opciones"><b>Options</b>: under Performance you can turn on “Memory saver”, and if your PC is short on memory GameHub uses it and tells you at the top.</li>
       </ul>
     </div>
   </section>
@@ -98,20 +101,20 @@
     <h2>What changes from 26.12.8 to 26.12.9</h2>
     <div class="cristal" style="padding: 22px 28px">
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
-        <li>🌐 <b>New language</b>: Thai (ไทย).</li>
-        <li><b>Library</b>: works with the new Epic launcher, separate Windows and Linux hours, your own cover and background, and extras no longer show up as games.</li>
-        <li><b>Statistics</b>: lots of news in “Your year”, now adding up Windows and Linux; no inflated hours and ties share the same number.</li>
+        <li data-a="Idioma nuevo">🌐 <b>New language</b>: Thai (ไทย).</li>
+        <li data-a="Biblioteca"><b>Library</b>: works with the new Epic launcher, separate Windows and Linux hours, your own cover and background, and extras no longer show up as games.</li>
+        <li data-a="Estadísticas"><b>Statistics</b>: lots of news in “Your year”, now adding up Windows and Linux; no inflated hours and ties share the same number.</li>
         <li><b>AimHub</b>: the room is rearranged around the Start button and you can copy your own setup.</li>
         <li><b>ReplayHub</b>: recording and clip settings together, in two columns.</li>
         <li><b>FPS</b>: you can delete a session report, and High priority warns you first.</li>
-        <li><b>Cloud</b>: what you play on Windows and Linux is added together, more switches and a notice if you change options on another PC.</li>
+        <li data-a="Nube"><b>Cloud</b>: what you play on Windows and Linux is added together, more switches and a notice if you change options on another PC.</li>
         <li><b>LootHub</b>: tells you the store app must be open and recognizes Epic’s “Deluxe Edition” giveaway.</li>
         <li><b>ShopHub</b>: special editions now show requirements and languages.</li>
         <li><b>DiskHub</b>: give each drive its own name.</li>
         <li><b>SocialHub</b>: streams of your games appear even if the most watched list fails.</li>
-        <li><b>Low memory</b>: saving mode on modest PCs, no black window and lighter covers.</li>
-        <li><b>Options</b>: Look, Side menu, Controller and Play Hub have their own pages.</li>
-        <li><b>Privacy</b>: the hours you send now say which game and which .exe.</li>
+        <li data-a="Poca memoria"><b>Low memory</b>: saving mode on modest PCs, no black window and lighter covers.</li>
+        <li data-a="Opciones"><b>Options</b>: Look, Side menu, Controller and Play Hub have their own pages.</li>
+        <li data-a="Privacidad"><b>Privacy</b>: the hours you send now say which game and which .exe.</li>
         <li><b>General</b>: fixes in game pages, SaveHub, the Tour and covers; shutting down Windows is no longer logged as an error.</li>
       </ul>
     </div>
@@ -144,18 +147,18 @@
     <h2>What changes from 26.11.5 to 26.12.1</h2>
     <div class="cristal" style="padding: 22px 28px">
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
-        <li><b>🌐 New language</b>: Ukrainian (Українська).</li>
-        <li><b>Library</b>: new Ankama Launcher 2, with account groups and your Dofus characters with their hours. "Play" no longer opens the game twice, and having only the launcher open no longer counts as playing.</li>
-        <li><b>Game page</b>: "Your FPS / Community" button, and closing or shutting down no longer loses the measured session.</li>
+        <li data-a="Idioma nuevo"><b>🌐 New language</b>: Ukrainian (Українська).</li>
+        <li data-a="Biblioteca"><b>Library</b>: new Ankama Launcher 2, with account groups and your Dofus characters with their hours. "Play" no longer opens the game twice, and having only the launcher open no longer counts as playing.</li>
+        <li data-a="Ficha del juego"><b>Game page</b>: "Your FPS / Community" button, and closing or shutting down no longer loses the measured session.</li>
         <li><b>SaveHub</b>: "Rebuild slot list" button if it can't be read.</li>
-        <li><b>HUD and crosshair</b>: no more false 16-pin connector warnings on the RTX 4060 and 5060.</li>
-        <li><b>Statistics</b>: monitors with inches, resolution and Hz.</li>
+        <li data-a="HUD y mirilla"><b>HUD and crosshair</b>: no more false 16-pin connector warnings on the RTX 4060 and 5060.</li>
+        <li data-a="Estadísticas"><b>Statistics</b>: monitors with inches, resolution and Hz.</li>
         <li><b>ShopHub</b>: it tells you when a game on your wishlist drops in price and where it's cheapest, and you can hide free games and other stores.</li>
         <li><b>SocialHub</b>: each game fills the whole width, and streams in your language come first.</li>
         <li><b>TVHub</b>: app for Google TV and Android TV with up to 120 FPS, and "1080p at 60 Hz" in Miracast.</li>
         <li><b>RemoteHub</b>: linking a phone must be accepted on the PC; controlling the stream and custom buttons are part of ArlequinPro.</li>
-        <li><b>Privacy</b>: with "Help improve Arlequin", the minutes you play each day are sent, without saying which games (turn it off in Options).</li>
-        <li><b>Stability</b>: if Windows can't create the window, GameHub keeps going in POTATO MODE, and it uses less while you play.</li>
+        <li data-a="Privacidad"><b>Privacy</b>: with "Help improve Arlequin", the minutes you play each day are sent, without saying which games (turn it off in Options).</li>
+        <li data-a="Estabilidad"><b>Stability</b>: if Windows can't create the window, GameHub keeps going in POTATO MODE, and it uses less while you play.</li>
       </ul>
     </div>
   </section>
@@ -165,16 +168,16 @@
     <h2>What changes from 26.10.8 to 26.10.9</h2>
     <div class="cristal" style="padding: 22px 28px">
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
-        <li><b>My summary</b>: now free for everyone (Free) and no longer flickers when you hover over it.</li>
+        <li data-a="Mi resumen"><b>My summary</b>: now free for everyone (Free) and no longer flickers when you hover over it.</li>
         <li><b>AimHub</b>: remembers your last settings, and «Your sensitivities» lets you save the current one with a name and apply it in one click.</li>
         <li><b>Hall of Fame</b>: «See all N» opens a window with every score: filters, search, jump to your position and compare up to 3.</li>
         <li><b>BenchHub</b>: the «With noise (×3)» option is now called «Precise (3 passes)».</li>
         <li><b>ReplayHub</b>: the mouse pointer shows in videos, the editor plays clips full screen, the recording notice also shows on the desktop, and with two graphics cards it offers the formats of the one driving your screen.</li>
         <li><b>LootHub</b>: «Refresh» button, choose which stores show up, count of new games in the menu, «Claimed» only once you claim it, and no more duplicates.</li>
-        <li><b>Library</b>: the grid no longer freezes with Dofus characters.</li>
+        <li data-a="Biblioteca"><b>Library</b>: the grid no longer freezes with Dofus characters.</li>
         <li><b>SaveHub</b>: what you share with the community now separates saves from settings.</li>
-        <li><b>Update</b>: checks for a new version and database every 30 minutes (while playing, after you close the game), and «Update now» always installs the newest one.</li>
-        <li><b>Options</b>: themes now color Options and the windows, and the Light theme is easier to read.</li>
+        <li data-a="Actualizar"><b>Update</b>: checks for a new version and database every 30 minutes (while playing, after you close the game), and «Update now» always installs the newest one.</li>
+        <li data-a="Opciones"><b>Options</b>: themes now color Options and the windows, and the Light theme is easier to read.</li>
       </ul>
     </div>
   </section>
@@ -198,17 +201,17 @@
         <li><b>ReplayHub</b>: new. Save what you just played with Alt + F10 and record manually with Alt + F9; in "Your clips" you can watch them, hear each track separately and, with Pro, trim them. In Free, clips of up to 5 minutes. Also: "Always record" (Pro) records every session of the games you choose, and in game you see whether it is recording, free space and "Clip saved".</li>
         <li><b>LootHub</b>: new. Games that stores give away for a limited time, whether they run on your PC, when they end, an "Owned" mark and optional alerts for new ones.</li>
         <li><b>DiskHub</b>: new. How much space each game and each folder takes on each drive, and leftovers from uninstalled games.</li>
-        <li><b>Library</b>: new stores (Riot, HoYoPlay, Wargaming, Ankama and Gameforge), Dofus characters by server, Steam and Epic download progress on the card, console games in their own section, and hours are no longer lost if the power goes out.</li>
+        <li data-a="Biblioteca"><b>Library</b>: new stores (Riot, HoYoPlay, Wargaming, Ankama and Gameforge), Dofus characters by server, Steam and Epic download progress on the card, console games in their own section, and hours are no longer lost if the power goes out.</li>
         <li><b>SaveHub</b>: choose how many backups to keep, it detects if the game closed badly and lets you go back to the previous backup, warns about games with no backup this month, and backups, restores and cloud are safer.</li>
         <li><b>Play Hub</b>: controller menu (search, filter, game page, shut down or sleep the PC), rows you can hide and reorder, and two different controllers at once.</li>
-        <li><b>HUD and crosshair</b>: import and copy CS2 and VALORANT crosshairs, "Always on screen", the game's FPS also while streaming, and battery for more headsets and mice.</li>
+        <li data-a="HUD y mirilla"><b>HUD and crosshair</b>: import and copy CS2 and VALORANT crosshairs, "Always on screen", the game's FPS also while streaming, and battery for more headsets and mice.</li>
         <li><b>BenchHub</b>: each value explains what it measures (ⓘ button), it looks better on wide screens and tests on integrated graphics now count. When comparing tests, each chart appears under its section.</li>
-        <li><b>Your PC</b>: the internet test is faster and has "Stop", and RAM, drives, integrated graphics and keyboards are recognised better. It reads Intel Arc and Iris Xe graphics (temperature, power, MHz…), reads the graphics card Windows uses if you have integrated and dedicated, and AMD watts no longer jump around.</li>
-        <li><b>Statistics</b>: Games tab by month, "My summary", filter by where GameHub was downloaded, RAM at stock and with OC separately, and drives by model.</li>
+        <li data-a="Tu PC"><b>Your PC</b>: the internet test is faster and has "Stop", and RAM, drives, integrated graphics and keyboards are recognised better. It reads Intel Arc and Iris Xe graphics (temperature, power, MHz…), reads the graphics card Windows uses if you have integrated and dedicated, and AMD watts no longer jump around.</li>
+        <li data-a="Estadísticas"><b>Statistics</b>: Games tab by month, "My summary", filter by where GameHub was downloaded, RAM at stock and with OC separately, and drives by model.</li>
         <li><b>Chat</b>: it has its own section in the menu and works better with Discord and TeamSpeak.</li>
         <li><b>POTATO MODE</b>: GameHub comes back when you close the game, option to turn it on when opening a game, and "Always start in POTATO MODE+".</li>
-        <li><b>Options</b>: GameHub in Russian, Portuguese (Brazil), German, French and Italian, and "GameHub backup" saves your options and playtime (also in your cloud).</li>
-        <li><b>Update</b>: "Stable versions only" option, it checks the signature before installing and does not update while ReplayHub is recording.</li>
+        <li data-a="Opciones"><b>Options</b>: GameHub in Russian, Portuguese (Brazil), German, French and Italian, and "GameHub backup" saves your options and playtime (also in your cloud).</li>
+        <li data-a="Actualizar"><b>Update</b>: "Stable versions only" option, it checks the signature before installing and does not update while ReplayHub is recording.</li>
         <li><b>General</b>: GameHub opens faster, the Hubs are grouped in the side menu with a "Bugs and suggestions" button, and when uninstalling you choose what to delete.</li>
       </ul>
     </div>
@@ -235,6 +238,7 @@
   </div>
 <footer data-pie></footer>
 </main>
+<script src="/novedades-apartados.js"></script>
 <script>
   // The latest published versions, with their notes, straight from GitHub.
   (function () {
@@ -265,17 +269,17 @@
     // Todo lo de las betas publicadas después de la última estable: una caja por beta con lo de cada apartado junto, y
     // botones para ver solo un apartado (las notas se escriben en español: «Apartado: lo que cambia»).
     var SECCIONES = [
-      ['todo', 'All', 'turquesa', null],
-      ['biblioteca', 'Library', 'azul', /biblioteca|caja de la suerte|car[aá]tula|portada|ficha|ajustes gr[aá]ficos|ubisoft|xbox|game pass|steam|epic|\bgog\b|itch\.io|rockstar|battle\.net|\bea app/i],
-      ['savehub', 'SaveHub', 'verde', /savehub|partidas?\b|\bcopias?\b|\bnube\b/i],
-      ['playhub', 'Play Hub', 'morado', /play hub|\bmandos?\b/i],
-      ['hud', 'HUD & crosshair', 'rosa', /\bhud\b|mirilla/i],
-      ['aimhub', 'AimHub', 'lima', /aimhub/i],
-      ['replayhub', 'ReplayHub', 'fucsia', /replayhub/i],
-      ['bench', 'BenchHub', 'amarillo', /benchhub|benchlab|hall of fame/i],
-      ['pc', 'Your PC', 'naranja', /tu pc|sensor|gr[aá]fica\b|procesador|\bram\b|whea|overclock|bater[ií]a|\bdiscos?\b|nvidia|\bamd\b|temperatura|monitor/i],
-      ['estadisticas', 'Statistics', 'rojo', /estad[ií]stica/i],
-      ['otros', 'Other', 'turquesa', null]
+      ['todo', 'All', '#1de9d0', null],
+      ['biblioteca', 'Library', '#ff9000', /biblioteca|caja de la suerte|car[aá]tula|portada|ficha|ajustes gr[aá]ficos|ubisoft|xbox|game pass|steam|epic|\bgog\b|itch\.io|rockstar|battle\.net|\bea app/i],
+      ['savehub', 'SaveHub', '#ff4d5e', /savehub|partidas?\b|\bcopias?\b|\bnube\b/i],
+      ['playhub', 'Play Hub', '#ff9000', /play hub|\bmandos?\b/i],
+      ['hud', 'HUD & crosshair', '#ff3b3b', /\bhud\b|mirilla/i],
+      ['aimhub', 'AimHub', '#b06bff', /aimhub/i],
+      ['replayhub', 'ReplayHub', '#ff6a3d', /replayhub/i],
+      ['bench', 'BenchHub', '#2ee6a0', /benchhub|benchlab|hall of fame/i],
+      ['pc', 'Your PC', '#3d9bff', /tu pc|sensor|gr[aá]fica\b|procesador|\bram\b|whea|overclock|bater[ií]a|\bdiscos?\b|nvidia|\bamd\b|temperatura|monitor/i],
+      ['estadisticas', 'Statistics', '#3d9bff', /estad[ií]stica/i],
+      ['otros', 'Other', '#1de9d0', null]
     ]
     function pintarNuevo(caja, lista, esBeta) {
       var estable = lista.filter(function (v) { return !esBeta(v) })[0]
@@ -289,25 +293,27 @@
         if (tr.length !== es.length) tr = es
         es.forEach(function (l, i) {
             var m = l.match(/^([^:]{2,45}):\s*(.+)$/)
-            var de, titulo = null, resto = tr[i]
+            var persona = '', de, titulo = null, resto = tr[i]
             var mt = tr[i].match(/^([^:：]{1,45})[:：]\s*(.+)$/)
             if (m) {
               resto = mt ? mt[2] : m[2]
               var s = SECCIONES.filter(function (x) { return x[3] && x[3].test(m[1]) })[0]
               de = [s ? s[0] : 'otros']
               if (!s) titulo = (mt ? mt[1] : m[1]).trim()
+              persona = NOVEDADES.deQuien(m[1])
+              if (persona) { de = ['otros']; titulo = NOVEDADES.titulo }
             } else {
               de = SECCIONES.filter(function (x) { return x[3] && x[3].test(l) }).map(function (x) { return x[0] })
               if (!de.length) de = ['otros']
             }
-            cosas.push({ texto: resto, beta: n, de: de, titulo: titulo })
+            cosas.push({ texto: persona ? { persona: persona, texto: resto } : NOVEDADES.linea(resto, !!m && NOVEDADES.sugerencia(m[1])), beta: n, de: de, titulo: titulo, color: titulo && NOVEDADES.color(persona ? 'Sugerencias de usuarios' : m[1]), sugerencia: !!persona || (!!m && NOVEDADES.sugerencia(m[1])) })
           })
       })
       if (!cosas.length) { caja.innerHTML = '<p class="nota">The betas have nothing new yet: the latest is already in the stable version.</p>'; return }
       var hay = SECCIONES.filter(function (s) { return s[0] === 'todo' || cosas.some(function (c) { return c.de.indexOf(s[0]) >= 0 }) })
       caja.innerHTML = '<div class="hall-pestanas" style="gap: 6px">' + hay.map(function (s, i) {
         var n = s[0] === 'todo' ? cosas.length : cosas.filter(function (c) { return c.de.indexOf(s[0]) >= 0 }).length
-        return '<button type="button" data-s="' + s[0] + '" class="' + (i ? '' : 'activa') + '" style="--c: var(--' + s[2] + '); font-size: 13px; padding: 6px 12px">' + texto(s[1]) + ' · ' + n + '</button>'
+        return '<button type="button" data-s="' + s[0] + '" class="' + (i ? '' : 'activa') + '" style="--c: ' + s[2] + '; font-size: 13px; padding: 6px 12px">' + texto(s[1]) + ' · ' + n + '</button>'
       }).join('') + '</div><div class="betas-cajas"></div>'
       var cajas = caja.querySelector('.betas-cajas')
       // Una caja por beta (la más nueva arriba) y dentro, lo de cada apartado junto.
@@ -322,7 +328,7 @@
             var g = grupos.filter(function (x) { return x.clave === clave })[0]
             if (!g) {
               var sec = SECCIONES.filter(function (x) { return x[0] === s })[0]
-              g = { clave: clave, orden: SECCIONES.indexOf(sec), titulo: c.titulo || sec[1], color: sec[2], lineas: [] }
+              g = { orden: SECCIONES.indexOf(sec) + (c.sugerencia ? 1 : 0), clave: clave, titulo: c.titulo || sec[1], color: c.color || sec[2], sugerencia: c.sugerencia, lineas: [] }
               grupos.push(g)
             }
             g.lineas.push(c.texto)
@@ -332,11 +338,7 @@
           var nombre = (v.name || v.tag_name).replace('Arlequin GameHub ', '')
           return '<div class="cristal version-publicada"' + (n === 0 ? ' style="box-shadow: inset 0 0 0 1px #ff900066"' : '') + '>' +
             '<h3>' + texto(nombre) + (n === 0 ? ' <span class="chip" style="--c: var(--naranja)">' + 'LATEST' + '</span>' : '') + ' <span class="fecha">' + texto(fecha) + '</span></h3>' +
-            grupos.map(function (g) {
-              return '<p style="margin: 14px 0 4px; font-weight: 800; color: var(--' + g.color + ')">' + texto(g.titulo) + '</p>' +
-                '<ul style="margin: 0; padding-left: 20px; line-height: 1.5; color: #c9cfe3">' +
-                g.lineas.map(function (l) { return '<li style="margin: 0 0 6px">' + texto(l) + '</li>' }).join('') + '</ul>'
-            }).join('') + '</div>'
+            grupos.map(NOVEDADES.lista).join('') + '</div>'
         }).join('')
         caja.querySelectorAll('[data-s]').forEach(function (b) { b.classList.toggle('activa', b.dataset.s === sel) })
       }
@@ -349,11 +351,7 @@
         var nombre = (v.name || v.tag_name).replace('Arlequin GameHub ', '')
         return '<div class="cristal version-publicada"' + (i === 0 ? ' style="box-shadow: inset 0 0 0 1px #1de9d066"' : '') + '>' +
           '<h3>' + texto(nombre) + (i === 0 ? ' <span class="chip" style="--c: var(--turquesa)">LATEST</span>' : '') + ' <span class="fecha">' + texto(fecha) + '</span></h3>' +
-          '<ul style="margin: 12px 0 0; padding-inline-start: 20px; line-height: 1.5; color: #c9cfe3">' +
-          lineas(cuerpo(v)).map(function (x) {
-            var m = x.match(/^([^:：]{2,40}[:：])\s*(.+)$/)
-            return '<li style="margin: 0 0 6px">' + (m ? '<b>' + texto(m[1]) + '</b> ' + texto(m[2]) : texto(x)) + '</li>'
-          }).join('') + '</ul></div>'
+          NOVEDADES.html(v.body, cuerpo(v)) + '</div>'
       }).join('')
     }
   })()

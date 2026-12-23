@@ -70,13 +70,16 @@
     <p class="intro">当前稳定版相对上一个稳定版的所有新内容，按分区列出。</p>
     <div class="cristal" style="padding: 22px 28px">
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
-        <li><b>游戏库</b>: 已适配 12 月的 Steam 更新。该更新导致未安装的 Steam 游戏和家庭共享游戏、它们的封面和发行日期以及 Steam 云规则都不再显示，现已恢复正常。</li>
-        <li><b>游戏库（来自 Jakub 的建议）</b>: 侧边栏的“游戏库”显示已安装/总数，新增“已安装的优先”排序和“全彩封面”选项，已安装的游戏带有发光边框。未安装的游戏底部显示“未安装”，鼠标悬停时变为“安装”。</li>
+        <li data-a="Biblioteca"><b>游戏库</b>: 已适配 12 月的 Steam 更新。该更新导致未安装的 Steam 游戏和家庭共享游戏、它们的封面和发行日期以及 Steam 云规则都不再显示，现已恢复正常。</li>
+        <li data-a="Biblioteca (ideas de Jakub)"><b>游戏库（来自 Jakub 的建议）</b>: 侧边栏的“游戏库”显示已安装/总数。</li>
+        <li data-a="Biblioteca (ideas de Jakub)"><b>游戏库（来自 Jakub 的建议）</b>: 新增“已安装的优先”排序。</li>
+        <li data-a="Biblioteca (ideas de Jakub)"><b>游戏库（来自 Jakub 的建议）</b>: 新增“全彩封面”选项，已安装的游戏带有发光边框。</li>
+        <li data-a="Biblioteca (ideas de Jakub)"><b>游戏库（来自 Jakub 的建议）</b>: 未安装的游戏底部显示“未安装”，鼠标悬停时变为“安装”。</li>
         <li><b>Steam</b>: 下载完成、正在准备文件时，显示“正在更新文件”及其百分比。</li>
-        <li><b>游戏库</b>: 现在也能识别 EA 应用中安装在其他文件夹、或只出现在已安装程序列表中的游戏，“无启动器”也不再把回收站和系统文件夹当作游戏。Steam 有多个游戏排队时，只有真正在下载的游戏显示实时进度，其余显示为等待并带有百分比；下载暂停时，最后停下的游戏显示为已暂停；首次安装显示为“正在安装”。</li>
-        <li><b>启动</b>: 如果上一个 GameHub 仍在关闭，GameHub 会先等待并重试，再进入 POTATO 模式；当注册表称已安装 WebView2 但其文件缺失时，也不再认为它已安装。</li>
-        <li><b>更新</b>: GameHub 现在先检查新网站 arlequingamehub.com(更新、公开数据库、服务器列表、音频模型),再检查旧网站。</li>
-        <li><b>库</b>: 你账号中电脑上的 Steam 不认识的 Steam 游戏,现在会以 Steam 提供的名称显示。</li>
+        <li data-a="Biblioteca"><b>游戏库</b>: 现在也能识别 EA 应用中安装在其他文件夹、或只出现在已安装程序列表中的游戏，“无启动器”也不再把回收站和系统文件夹当作游戏。Steam 有多个游戏排队时，只有真正在下载的游戏显示实时进度，其余显示为等待并带有百分比；下载暂停时，最后停下的游戏显示为已暂停；首次安装显示为“正在安装”。</li>
+        <li data-a="Arranque"><b>启动</b>: 如果上一个 GameHub 仍在关闭，GameHub 会先等待并重试，再进入 POTATO 模式；当注册表称已安装 WebView2 但其文件缺失时，也不再认为它已安装。</li>
+        <li data-a="Actualizar"><b>更新</b>: GameHub 现在先检查新网站 arlequingamehub.com(更新、公开数据库、服务器列表、音频模型),再检查旧网站。</li>
+        <li data-a="Biblioteca"><b>库</b>: 你账号中电脑上的 Steam 不认识的 Steam 游戏,现在会以 Steam 提供的名称显示。</li>
       </ul>
     </div>
   </section>
@@ -88,7 +91,7 @@
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
         <li><b>LootHub</b>：切换语言后，游戏简介和类型会以新语言显示。</li>
         <li><b>ShopHub</b>：在 ShopHub 打开时切换语言，游戏会以新语言重新加载。</li>
-        <li><b>选项</b>：可以在“性能”里开启“内存节省”；如果电脑内存不足，GameHub 会自动启用并在顶部提示你。</li>
+        <li data-a="Opciones"><b>选项</b>：可以在“性能”里开启“内存节省”；如果电脑内存不足，GameHub 会自动启用并在顶部提示你。</li>
       </ul>
     </div>
   </section>
@@ -98,21 +101,21 @@
     <h2>从 26.12.8 到 26.12.9 的变化</h2>
     <div class="cristal" style="padding: 22px 28px">
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
-        <li>🌐 <b>新增语言</b>：泰语（ไทย）。</li>
-        <li><b>游戏库</b>：兼容新版 Epic 启动器，Windows 与 Linux 游玩时长分开显示，可自定义封面和背景，附加内容不再显示为游戏。</li>
-        <li><b>统计</b>：“你的年度”新增许多内容，并合计 Windows 与 Linux；时长不再虚高，并列名次使用同一数字。</li>
+        <li data-a="Idioma nuevo">🌐 <b>新增语言</b>：泰语（ไทย）。</li>
+        <li data-a="Biblioteca"><b>游戏库</b>：兼容新版 Epic 启动器，Windows 与 Linux 游玩时长分开显示，可自定义封面和背景，附加内容不再显示为游戏。</li>
+        <li data-a="Estadísticas"><b>统计</b>：“你的年度”新增许多内容，并合计 Windows 与 Linux；时长不再虚高，并列名次使用同一数字。</li>
         <li><b>AimHub</b>：围绕“开始”按钮重新布局，也能复制自己的配置。</li>
         <li><b>ReplayHub</b>：录制与剪辑设置合并为两栏。</li>
         <li><b>FPS</b>：可删除单次游玩报告，设置高优先级前会先提醒。</li>
-        <li><b>云端</b>：Windows 与 Linux 的游玩记录相加，开关更多，在其他电脑上修改选项时会提示。</li>
+        <li data-a="Nube"><b>云端</b>：Windows 与 Linux 的游玩记录相加，开关更多，在其他电脑上修改选项时会提示。</li>
         <li><b>LootHub</b>：提示需要打开商店应用，并能识别 Epic 赠送的“Deluxe Edition”。</li>
         <li><b>ShopHub</b>：特别版现在显示配置要求和语言。</li>
         <li><b>DiskHub</b>：可为每个磁盘命名。</li>
         <li><b>SocialHub</b>：即使热门列表加载失败，你的游戏直播也会显示。</li>
-        <li><b>内存不足</b>：低配电脑启用节省模式，不再出现黑窗口，封面更省内存。</li>
-        <li><b>选项</b>：外观、侧边菜单、手柄和 Play Hub 有了独立页面。</li>
-        <li><b>隐私</b>：发送的游玩时长现在会注明游戏和 .exe。</li>
-        <li><b>常规</b>：修复游戏详情、SaveHub、导览和封面的问题；关闭 Windows 不再记为错误。</li>
+        <li data-a="Poca memoria"><b>内存不足</b>：低配电脑启用节省模式，不再出现黑窗口，封面更省内存。</li>
+        <li data-a="Opciones"><b>选项</b>：外观、侧边菜单、手柄和 Play Hub 有了独立页面。</li>
+        <li data-a="Privacidad"><b>隐私</b>：发送的游玩时长现在会注明游戏和 .exe。</li>
+        <li data-a="General"><b>常规</b>：修复游戏详情、SaveHub、导览和封面的问题；关闭 Windows 不再记为错误。</li>
       </ul>
     </div>
   </section>
@@ -144,18 +147,18 @@
     <h2>从 26.11.5 到 26.12.1 的变化</h2>
     <div class="cristal" style="padding: 22px 28px">
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
-        <li><b>🌐 新语言</b>： 乌克兰语（Українська）。</li>
-        <li><b>游戏库</b>： 支持新的 Ankama Launcher 2，可按账号组启动，并显示你的 Dofus 角色和时长。“开始游戏”不再重复打开游戏，只打开启动器不再算作游戏时间。</li>
-        <li><b>游戏页面</b>： 新增“你的 FPS / 社区”按钮；关闭程序或关机不再丢失已测量的游戏数据。</li>
+        <li data-a="Idioma nuevo"><b>🌐 新语言</b>： 乌克兰语（Українська）。</li>
+        <li data-a="Biblioteca"><b>游戏库</b>： 支持新的 Ankama Launcher 2，可按账号组启动，并显示你的 Dofus 角色和时长。“开始游戏”不再重复打开游戏，只打开启动器不再算作游戏时间。</li>
+        <li data-a="Ficha del juego"><b>游戏页面</b>： 新增“你的 FPS / 社区”按钮；关闭程序或关机不再丢失已测量的游戏数据。</li>
         <li><b>SaveHub</b>： 槽位列表无法读取时可点“重建槽位列表”。</li>
-        <li><b>HUD 和准星</b>： RTX 4060 和 5060 不再误报 16 针接口警告。</li>
-        <li><b>统计</b>： 显示器显示尺寸、分辨率和 Hz。</li>
+        <li data-a="HUD y mirilla"><b>HUD 和准星</b>： RTX 4060 和 5060 不再误报 16 针接口警告。</li>
+        <li data-a="Estadísticas"><b>统计</b>： 显示器显示尺寸、分辨率和 Hz。</li>
         <li><b>ShopHub</b>： 愿望单游戏降价时提醒你，并告诉你哪里最便宜；可隐藏免费游戏和其他商店。</li>
         <li><b>SocialHub</b>： 每个游戏占满整行，优先显示你的语言的直播。</li>
         <li><b>TVHub</b>： Google TV 和 Android TV 应用，最高 120 FPS；Miracast 新增“1080p 60 Hz”。</li>
         <li><b>RemoteHub</b>： 绑定手机需在电脑上确认；控制直播和自定义按钮属于 ArlequinPro。</li>
-        <li><b>隐私</b>： 开启“帮助改进 Arlequin”时会发送每天玩游戏的分钟数，不说明是哪些游戏（可在选项中关闭）。</li>
-        <li><b>稳定性</b>： 如果 Windows 无法创建窗口，GameHub 会继续以 POTATO MODE 运行；游戏时占用更少。</li>
+        <li data-a="Privacidad"><b>隐私</b>： 开启“帮助改进 Arlequin”时会发送每天玩游戏的分钟数，不说明是哪些游戏（可在选项中关闭）。</li>
+        <li data-a="Estabilidad"><b>稳定性</b>： 如果 Windows 无法创建窗口，GameHub 会继续以 POTATO MODE 运行；游戏时占用更少。</li>
       </ul>
     </div>
   </section>
@@ -165,16 +168,16 @@
     <h2>从 26.10.8 到 26.10.9 的变化</h2>
     <div class="cristal" style="padding: 22px 28px">
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
-        <li><b>我的概览</b>: 现在对所有人免费（Free），鼠标悬停时不再闪烁。</li>
+        <li data-a="Mi resumen"><b>我的概览</b>: 现在对所有人免费（Free），鼠标悬停时不再闪烁。</li>
         <li><b>AimHub</b>: 记住你上次的设置，「你的灵敏度」可以给当前灵敏度命名保存并一键使用。</li>
         <li><b>Hall of Fame</b>: 「查看全部 N 个」打开包含所有成绩的窗口：筛选、搜索、跳到你的名次，最多比较 3 个。</li>
         <li><b>BenchHub</b>: 「带噪声（×3）」选项改名为「精确（3 次）」。</li>
         <li><b>ReplayHub</b>: 视频中会显示鼠标指针，编辑器可全屏播放片段，桌面上也会显示录制提示，有两块显卡时提供连接屏幕那块显卡的格式。</li>
         <li><b>LootHub</b>: 「刷新」按钮、选择显示哪些商店、菜单中显示新游戏数量、领取后才标记「已获得」，不再重复。</li>
-        <li><b>游戏库</b>: 网格不再因 Dofus 角色而卡住。</li>
+        <li data-a="Biblioteca"><b>游戏库</b>: 网格不再因 Dofus 角色而卡住。</li>
         <li><b>SaveHub</b>: 与社区分享的内容现在会区分存档和设置。</li>
-        <li><b>更新</b>: 每 30 分钟检查新版本和数据库（游戏中则在关闭游戏后），「立即更新」总是安装最新版本。</li>
-        <li><b>选项</b>: 主题现在也会给选项和窗口上色，浅色主题更易阅读。</li>
+        <li data-a="Actualizar"><b>更新</b>: 每 30 分钟检查新版本和数据库（游戏中则在关闭游戏后），「立即更新」总是安装最新版本。</li>
+        <li data-a="Opciones"><b>选项</b>: 主题现在也会给选项和窗口上色，浅色主题更易阅读。</li>
       </ul>
     </div>
   </section>
@@ -198,18 +201,18 @@
         <li><b>ReplayHub</b>：全新。按 Alt + F10 保存刚刚玩过的内容，按 Alt + F9 手动录制；在“你的片段”中观看、单独收听每条音轨，Pro 还能剪辑。Free 版片段最长 5 分钟。 另外：“始终录制”（Pro）会完整录制所选游戏的每一局，游戏中可以看到是否在录制、剩余空间和“片段已保存”。</li>
         <li><b>LootHub</b>：全新。各商店限时赠送的游戏，是否能在你的电脑上运行、何时结束、“已领取”标记，以及可选的新游戏提醒。</li>
         <li><b>DiskHub</b>：全新。每个游戏和每个文件夹在每块磁盘上占用多少空间，以及已卸载游戏的残留。</li>
-        <li><b>游戏库</b>：新增商店（Riot、HoYoPlay、Wargaming、Ankama 和 Gameforge），Dofus 角色按服务器区分，卡片上显示 Steam 和 Epic 的下载进度，主机游戏有单独的分区，停电也不再丢失时长。</li>
+        <li data-a="Biblioteca"><b>游戏库</b>：新增商店（Riot、HoYoPlay、Wargaming、Ankama 和 Gameforge），Dofus 角色按服务器区分，卡片上显示 Steam 和 Epic 的下载进度，主机游戏有单独的分区，停电也不再丢失时长。</li>
         <li><b>SaveHub</b>：可选择保留多少份备份，能检测游戏异常关闭并让你回到上一份备份，提醒本月没有备份的游戏，备份、恢复和云端更安全。</li>
         <li><b>Play Hub</b>：手柄菜单（搜索、筛选、游戏详情、关机或睡眠），行可以隐藏和排序，并可同时使用两个不同的手柄。</li>
-        <li><b>HUD 和准星</b>：导入和复制 CS2 与 VALORANT 的准星，“始终显示”，直播时也显示游戏的 FPS，并支持更多耳机和鼠标的电量。</li>
+        <li data-a="HUD y mirilla"><b>HUD 和准星</b>：导入和复制 CS2 与 VALORANT 的准星，“始终显示”，直播时也显示游戏的 FPS，并支持更多耳机和鼠标的电量。</li>
         <li><b>BenchHub</b>：每项数据都会解释测的是什么（ⓘ 按钮），宽屏显示更好，集成显卡上的测试现在也计入。 对比测试时，每张图表显示在对应分区下方。</li>
-        <li><b>你的电脑</b>：网速测试更快并有“停止”按钮，更准确识别内存、磁盘、集成显卡和键盘。 可读取 Intel Arc 和 Iris Xe 显卡（温度、功耗、MHz…），有集成和独立显卡时读取 Windows 正在使用的那块，AMD 显卡的瓦数也不再乱跳。</li>
-        <li><b>统计</b>：按月份的游戏标签页、“我的概况”、按 GameHub 下载来源筛选、默认与超频内存分开显示，以及按型号的磁盘。</li>
-        <li><b>聊天</b>：在菜单中有自己的分区，与 Discord 和 TeamSpeak 配合更好。</li>
+        <li data-a="Tu PC"><b>你的电脑</b>：网速测试更快并有“停止”按钮，更准确识别内存、磁盘、集成显卡和键盘。 可读取 Intel Arc 和 Iris Xe 显卡（温度、功耗、MHz…），有集成和独立显卡时读取 Windows 正在使用的那块，AMD 显卡的瓦数也不再乱跳。</li>
+        <li data-a="Estadísticas"><b>统计</b>：按月份的游戏标签页、“我的概况”、按 GameHub 下载来源筛选、默认与超频内存分开显示，以及按型号的磁盘。</li>
+        <li data-a="Chat"><b>聊天</b>：在菜单中有自己的分区，与 Discord 和 TeamSpeak 配合更好。</li>
         <li><b>POTATO MODE</b>：关闭游戏后 GameHub 会回来，可在打开游戏时自动开启，并新增“始终以 POTATO MODE+ 启动”。</li>
-        <li><b>选项</b>：GameHub 支持俄语、葡萄牙语（巴西）、德语、法语和意大利语，“GameHub 备份”会保存你的选项和游玩时长（也可存到你的云端）。</li>
-        <li><b>更新</b>：新增“仅稳定版本”选项，安装前检查签名，ReplayHub 录制时不会更新。</li>
-        <li><b>通用</b>：GameHub 打开更快，侧边菜单中各 Hub 归在一起并有“错误和建议”按钮，卸载时可以选择删除哪些内容。</li>
+        <li data-a="Opciones"><b>选项</b>：GameHub 支持俄语、葡萄牙语（巴西）、德语、法语和意大利语，“GameHub 备份”会保存你的选项和游玩时长（也可存到你的云端）。</li>
+        <li data-a="Actualizar"><b>更新</b>：新增“仅稳定版本”选项，安装前检查签名，ReplayHub 录制时不会更新。</li>
+        <li data-a="General"><b>通用</b>：GameHub 打开更快，侧边菜单中各 Hub 归在一起并有“错误和建议”按钮，卸载时可以选择删除哪些内容。</li>
       </ul>
     </div>
   </section>
@@ -235,6 +238,7 @@
   </div>
 <footer data-pie></footer>
 </main>
+<script src="/novedades-apartados.js"></script>
 <script>
   // 最新发布的版本及其说明，直接来自 GitHub。
   (function () {
@@ -265,17 +269,17 @@
     // Todo lo de las betas publicadas después de la última estable: una caja por beta con lo de cada apartado junto, y
     // botones para ver solo un apartado (las notas se escriben en español: «Apartado: lo que cambia»).
     var SECCIONES = [
-      ['todo', '全部', 'turquesa', null],
-      ['biblioteca', '游戏库', 'azul', /biblioteca|caja de la suerte|car[aá]tula|portada|ficha|ajustes gr[aá]ficos|ubisoft|xbox|game pass|steam|epic|\bgog\b|itch\.io|rockstar|battle\.net|\bea app/i],
-      ['savehub', 'SaveHub', 'verde', /savehub|partidas?\b|\bcopias?\b|\bnube\b/i],
-      ['playhub', 'Play Hub', 'morado', /play hub|\bmandos?\b/i],
-      ['hud', 'HUD 和准星', 'rosa', /\bhud\b|mirilla/i],
-      ['aimhub', 'AimHub', 'lima', /aimhub/i],
-      ['replayhub', 'ReplayHub', 'fucsia', /replayhub/i],
-      ['bench', 'BenchHub', 'amarillo', /benchhub|benchlab|hall of fame/i],
-      ['pc', '你的电脑', 'naranja', /tu pc|sensor|gr[aá]fica\b|procesador|\bram\b|whea|overclock|bater[ií]a|\bdiscos?\b|nvidia|\bamd\b|temperatura|monitor/i],
-      ['estadisticas', '统计', 'rojo', /estad[ií]stica/i],
-      ['otros', '其他', 'turquesa', null]
+      ['todo', '全部', '#1de9d0', null],
+      ['biblioteca', '游戏库', '#ff9000', /biblioteca|caja de la suerte|car[aá]tula|portada|ficha|ajustes gr[aá]ficos|ubisoft|xbox|game pass|steam|epic|\bgog\b|itch\.io|rockstar|battle\.net|\bea app/i],
+      ['savehub', 'SaveHub', '#ff4d5e', /savehub|partidas?\b|\bcopias?\b|\bnube\b/i],
+      ['playhub', 'Play Hub', '#ff9000', /play hub|\bmandos?\b/i],
+      ['hud', 'HUD 和准星', '#ff3b3b', /\bhud\b|mirilla/i],
+      ['aimhub', 'AimHub', '#b06bff', /aimhub/i],
+      ['replayhub', 'ReplayHub', '#ff6a3d', /replayhub/i],
+      ['bench', 'BenchHub', '#2ee6a0', /benchhub|benchlab|hall of fame/i],
+      ['pc', '你的电脑', '#3d9bff', /tu pc|sensor|gr[aá]fica\b|procesador|\bram\b|whea|overclock|bater[ií]a|\bdiscos?\b|nvidia|\bamd\b|temperatura|monitor/i],
+      ['estadisticas', '统计', '#3d9bff', /estad[ií]stica/i],
+      ['otros', '其他', '#1de9d0', null]
     ]
     function pintarNuevo(caja, lista, esBeta) {
       var estable = lista.filter(function (v) { return !esBeta(v) })[0]
@@ -289,25 +293,27 @@
         if (tr.length !== es.length) tr = es
         es.forEach(function (l, i) {
             var m = l.match(/^([^:]{2,45}):\s*(.+)$/)
-            var de, titulo = null, resto = tr[i]
+            var persona = '', de, titulo = null, resto = tr[i]
             var mt = tr[i].match(/^([^:：]{1,45})[:：]\s*(.+)$/)
             if (m) {
               resto = mt ? mt[2] : m[2]
               var s = SECCIONES.filter(function (x) { return x[3] && x[3].test(m[1]) })[0]
               de = [s ? s[0] : 'otros']
               if (!s) titulo = (mt ? mt[1] : m[1]).trim()
+              persona = NOVEDADES.deQuien(m[1])
+              if (persona) { de = ['otros']; titulo = NOVEDADES.titulo }
             } else {
               de = SECCIONES.filter(function (x) { return x[3] && x[3].test(l) }).map(function (x) { return x[0] })
               if (!de.length) de = ['otros']
             }
-            cosas.push({ texto: resto, beta: n, de: de, titulo: titulo })
+            cosas.push({ texto: persona ? { persona: persona, texto: resto } : NOVEDADES.linea(resto, !!m && NOVEDADES.sugerencia(m[1])), beta: n, de: de, titulo: titulo, color: titulo && NOVEDADES.color(persona ? 'Sugerencias de usuarios' : m[1]), sugerencia: !!persona || (!!m && NOVEDADES.sugerencia(m[1])) })
           })
       })
       if (!cosas.length) { caja.innerHTML = '<p class="nota">测试版暂时没有新内容：最新的功能已经包含在稳定版中。</p>'; return }
       var hay = SECCIONES.filter(function (s) { return s[0] === 'todo' || cosas.some(function (c) { return c.de.indexOf(s[0]) >= 0 }) })
       caja.innerHTML = '<div class="hall-pestanas" style="gap: 6px">' + hay.map(function (s, i) {
         var n = s[0] === 'todo' ? cosas.length : cosas.filter(function (c) { return c.de.indexOf(s[0]) >= 0 }).length
-        return '<button type="button" data-s="' + s[0] + '" class="' + (i ? '' : 'activa') + '" style="--c: var(--' + s[2] + '); font-size: 13px; padding: 6px 12px">' + texto(s[1]) + ' · ' + n + '</button>'
+        return '<button type="button" data-s="' + s[0] + '" class="' + (i ? '' : 'activa') + '" style="--c: ' + s[2] + '; font-size: 13px; padding: 6px 12px">' + texto(s[1]) + ' · ' + n + '</button>'
       }).join('') + '</div><div class="betas-cajas"></div>'
       var cajas = caja.querySelector('.betas-cajas')
       // Una caja por beta (la más nueva arriba) y dentro, lo de cada apartado junto.
@@ -322,7 +328,7 @@
             var g = grupos.filter(function (x) { return x.clave === clave })[0]
             if (!g) {
               var sec = SECCIONES.filter(function (x) { return x[0] === s })[0]
-              g = { clave: clave, orden: SECCIONES.indexOf(sec), titulo: c.titulo || sec[1], color: sec[2], lineas: [] }
+              g = { orden: SECCIONES.indexOf(sec) + (c.sugerencia ? 1 : 0), clave: clave, titulo: c.titulo || sec[1], color: c.color || sec[2], sugerencia: c.sugerencia, lineas: [] }
               grupos.push(g)
             }
             g.lineas.push(c.texto)
@@ -332,11 +338,7 @@
           var nombre = (v.name || v.tag_name).replace('Arlequin GameHub ', '')
           return '<div class="cristal version-publicada"' + (n === 0 ? ' style="box-shadow: inset 0 0 0 1px #ff900066"' : '') + '>' +
             '<h3>' + texto(nombre) + (n === 0 ? ' <span class="chip" style="--c: var(--naranja)">' + '最新' + '</span>' : '') + ' <span class="fecha">' + texto(fecha) + '</span></h3>' +
-            grupos.map(function (g) {
-              return '<p style="margin: 14px 0 4px; font-weight: 800; color: var(--' + g.color + ')">' + texto(g.titulo) + '</p>' +
-                '<ul style="margin: 0; padding-left: 20px; line-height: 1.5; color: #c9cfe3">' +
-                g.lineas.map(function (l) { return '<li style="margin: 0 0 6px">' + texto(l) + '</li>' }).join('') + '</ul>'
-            }).join('') + '</div>'
+            grupos.map(NOVEDADES.lista).join('') + '</div>'
         }).join('')
         caja.querySelectorAll('[data-s]').forEach(function (b) { b.classList.toggle('activa', b.dataset.s === sel) })
       }
@@ -349,11 +351,7 @@
         var nombre = (v.name || v.tag_name).replace('Arlequin GameHub ', '')
         return '<div class="cristal version-publicada"' + (i === 0 ? ' style="box-shadow: inset 0 0 0 1px #1de9d066"' : '') + '>' +
           '<h3>' + texto(nombre) + (i === 0 ? ' <span class="chip" style="--c: var(--turquesa)">最新</span>' : '') + ' <span class="fecha">' + texto(fecha) + '</span></h3>' +
-          '<ul style="margin: 12px 0 0; padding-inline-start: 20px; line-height: 1.5; color: #c9cfe3">' +
-          lineas(cuerpo(v)).map(function (x) {
-            var m = x.match(/^([^:：]{2,40}[:：])\s*(.+)$/)
-            return '<li style="margin: 0 0 6px">' + (m ? '<b>' + texto(m[1]) + '</b> ' + texto(m[2]) : texto(x)) + '</li>'
-          }).join('') + '</ul></div>'
+          NOVEDADES.html(v.body, cuerpo(v)) + '</div>'
       }).join('')
     }
   })()

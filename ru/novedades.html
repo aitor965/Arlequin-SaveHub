@@ -70,13 +70,16 @@
     <p class="intro">Всё новое в текущей стабильной версии по сравнению с предыдущей, по разделам.</p>
     <div class="cristal" style="padding: 22px 28px">
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
-        <li><b>Библиотека</b>: исправлено под декабрьское обновление Steam, из-за которого пропали неустановленные игры Steam и игры из семейной библиотеки, их обложки и даты выхода, а также правила Steam Cloud. Снова работает.</li>
-        <li><b>Библиотека (идеи Jakub)</b>: «Библиотека» на боковой панели показывает установлено/всего, новая сортировка «Сначала установленные» и опция «Цветные обложки» со светящейся рамкой у установленных игр. У неустановленных игр внизу написано «Не установлено», а при наведении — «Установить».</li>
+        <li data-a="Biblioteca"><b>Библиотека</b>: исправлено под декабрьское обновление Steam, из-за которого пропали неустановленные игры Steam и игры из семейной библиотеки, их обложки и даты выхода, а также правила Steam Cloud. Снова работает.</li>
+        <li data-a="Biblioteca (ideas de Jakub)"><b>Библиотека (идеи Jakub)</b>: «Библиотека» на боковой панели показывает установлено/всего.</li>
+        <li data-a="Biblioteca (ideas de Jakub)"><b>Библиотека (идеи Jakub)</b>: новая сортировка «Сначала установленные».</li>
+        <li data-a="Biblioteca (ideas de Jakub)"><b>Библиотека (идеи Jakub)</b>: опция «Цветные обложки» со светящейся рамкой у установленных игр.</li>
+        <li data-a="Biblioteca (ideas de Jakub)"><b>Библиотека (идеи Jakub)</b>: у неустановленных игр внизу написано «Не установлено», а при наведении — «Установить».</li>
         <li><b>Steam</b>: когда загрузка завершена и файлы подготавливаются, отображается «Обновление файлов» с процентом.</li>
-        <li><b>Библиотека</b>: приложение EA теперь находит и игры, установленные в другой папке или присутствующие только в списке установленных программ, а «Без лаунчера» больше не принимает корзину и системные папки за игры. Если в очереди Steam несколько игр, живой прогресс показывает только та, что реально качается, остальные отображаются как ожидающие со своим %, а при паузе загрузки последняя остановленная отображается как «на паузе»; первая установка отображается как «Установка».</li>
-        <li><b>Запуск</b>: если предыдущая копия GameHub ещё закрывается, GameHub подождёт и повторит попытку, прежде чем открыться в режиме POTATO, и больше не считает WebView2 установленным, если так говорит реестр, но его файлов нет.</li>
-        <li><b>Обновления</b>: GameHub теперь сначала обращается к новому сайту arlequingamehub.com (обновления, публичная БД, список серверов, аудиомодель), а затем к старому.</li>
-        <li><b>Библиотека</b>: игры Steam из твоего аккаунта, которых не знает Steam на твоём ПК, теперь отображаются с названием от Steam.</li>
+        <li data-a="Biblioteca"><b>Библиотека</b>: приложение EA теперь находит и игры, установленные в другой папке или присутствующие только в списке установленных программ, а «Без лаунчера» больше не принимает корзину и системные папки за игры. Если в очереди Steam несколько игр, живой прогресс показывает только та, что реально качается, остальные отображаются как ожидающие со своим %, а при паузе загрузки последняя остановленная отображается как «на паузе»; первая установка отображается как «Установка».</li>
+        <li data-a="Arranque"><b>Запуск</b>: если предыдущая копия GameHub ещё закрывается, GameHub подождёт и повторит попытку, прежде чем открыться в режиме POTATO, и больше не считает WebView2 установленным, если так говорит реестр, но его файлов нет.</li>
+        <li data-a="Actualizar"><b>Обновления</b>: GameHub теперь сначала обращается к новому сайту arlequingamehub.com (обновления, публичная БД, список серверов, аудиомодель), а затем к старому.</li>
+        <li data-a="Biblioteca"><b>Библиотека</b>: игры Steam из твоего аккаунта, которых не знает Steam на твоём ПК, теперь отображаются с названием от Steam.</li>
       </ul>
     </div>
   </section>
@@ -88,7 +91,7 @@
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
         <li><b>LootHub</b>: при смене языка описания и жанры игр отображаются на новом.</li>
         <li><b>ShopHub</b>: если сменить язык при открытом ShopHub, игры загружаются заново на новом.</li>
-        <li><b>Настройки</b>: в разделе «Производительность» можно включить «Экономию памяти», а если на ПК мало памяти, GameHub включает её сам и сообщает об этом вверху.</li>
+        <li data-a="Opciones"><b>Настройки</b>: в разделе «Производительность» можно включить «Экономию памяти», а если на ПК мало памяти, GameHub включает её сам и сообщает об этом вверху.</li>
       </ul>
     </div>
   </section>
@@ -98,21 +101,21 @@
     <h2>Что изменилось с 26.12.8 до 26.12.9</h2>
     <div class="cristal" style="padding: 22px 28px">
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
-        <li>🌐 <b>Новый язык</b>: тайский (ไทย).</li>
-        <li><b>Библиотека</b>: работает с новым лаунчером Epic, часы в Windows и Linux отдельно, своя обложка и фон, дополнения больше не выдают себя за игры.</li>
-        <li><b>Статистика</b>: много нового в «Вашем годе», теперь с суммой Windows и Linux; часы без завышения, равные результаты под одним номером.</li>
+        <li data-a="Idioma nuevo">🌐 <b>Новый язык</b>: тайский (ไทย).</li>
+        <li data-a="Biblioteca"><b>Библиотека</b>: работает с новым лаунчером Epic, часы в Windows и Linux отдельно, своя обложка и фон, дополнения больше не выдают себя за игры.</li>
+        <li data-a="Estadísticas"><b>Статистика</b>: много нового в «Вашем годе», теперь с суммой Windows и Linux; часы без завышения, равные результаты под одним номером.</li>
         <li><b>AimHub</b>: экран перестроен вокруг кнопки «Запустить», можно скопировать и свои настройки.</li>
         <li><b>ReplayHub</b>: настройки записи и клипов вместе, в две колонки.</li>
         <li><b>FPS</b>: отчёт о сеансе можно удалить, а перед высоким приоритетом есть предупреждение.</li>
-        <li><b>Облако</b>: время в Windows и Linux складывается, больше переключателей и уведомление об изменении настроек на другом ПК.</li>
+        <li data-a="Nube"><b>Облако</b>: время в Windows и Linux складывается, больше переключателей и уведомление об изменении настроек на другом ПК.</li>
         <li><b>LootHub</b>: напоминает, что приложение магазина должно быть открыто, и узнаёт подарок «Deluxe Edition» от Epic.</li>
         <li><b>ShopHub</b>: у специальных изданий показаны требования и языки.</li>
         <li><b>DiskHub</b>: своё имя для каждого диска.</li>
         <li><b>SocialHub</b>: трансляции по вашим играм видны, даже если список популярных не загрузился.</li>
-        <li><b>Мало памяти</b>: режим экономии на слабых ПК, без чёрного окна и с лёгкими обложками.</li>
-        <li><b>Настройки</b>: «Внешний вид», «Боковое меню», «Геймпад» и Play Hub — на своих страницах.</li>
-        <li><b>Конфиденциальность</b>: отправляемые часы теперь указывают игру и .exe.</li>
-        <li><b>Общие</b>: исправления в карточках игр, SaveHub, туре и обложках; выключение Windows больше не считается ошибкой.</li>
+        <li data-a="Poca memoria"><b>Мало памяти</b>: режим экономии на слабых ПК, без чёрного окна и с лёгкими обложками.</li>
+        <li data-a="Opciones"><b>Настройки</b>: «Внешний вид», «Боковое меню», «Геймпад» и Play Hub — на своих страницах.</li>
+        <li data-a="Privacidad"><b>Конфиденциальность</b>: отправляемые часы теперь указывают игру и .exe.</li>
+        <li data-a="General"><b>Общие</b>: исправления в карточках игр, SaveHub, туре и обложках; выключение Windows больше не считается ошибкой.</li>
       </ul>
     </div>
   </section>
@@ -144,18 +147,18 @@
     <h2>Что изменилось с 26.11.5 до 26.12.1</h2>
     <div class="cristal" style="padding: 22px 28px">
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
-        <li><b>🌐 Новый язык</b>: украинский (Українська).</li>
-        <li><b>Библиотека</b>: новый Ankama Launcher 2 с группами аккаунтов и вашими персонажами Dofus с часами. «Играть» больше не открывает игру дважды, а один открытый лаунчер не считается игрой.</li>
-        <li><b>Страница игры</b>: кнопка «Ваш FPS / Сообщество»; закрытие или выключение больше не теряет измеренную сессию.</li>
+        <li data-a="Idioma nuevo"><b>🌐 Новый язык</b>: украинский (Українська).</li>
+        <li data-a="Biblioteca"><b>Библиотека</b>: новый Ankama Launcher 2 с группами аккаунтов и вашими персонажами Dofus с часами. «Играть» больше не открывает игру дважды, а один открытый лаунчер не считается игрой.</li>
+        <li data-a="Ficha del juego"><b>Страница игры</b>: кнопка «Ваш FPS / Сообщество»; закрытие или выключение больше не теряет измеренную сессию.</li>
         <li><b>SaveHub</b>: кнопка «Пересоздать список слотов», если его не прочитать.</li>
-        <li><b>HUD и прицел</b>: нет ложных предупреждений о 16-контактном разъёме на RTX 4060 и 5060.</li>
-        <li><b>Статистика</b>: мониторы с дюймами, разрешением и Гц.</li>
+        <li data-a="HUD y mirilla"><b>HUD и прицел</b>: нет ложных предупреждений о 16-контактном разъёме на RTX 4060 и 5060.</li>
+        <li data-a="Estadísticas"><b>Статистика</b>: мониторы с дюймами, разрешением и Гц.</li>
         <li><b>ShopHub</b>: сообщает, когда дешевеет желаемая игра и где дешевле; можно скрыть бесплатные и другие магазины.</li>
         <li><b>SocialHub</b>: каждая игра на всю ширину, сначала стримы на вашем языке.</li>
         <li><b>TVHub</b>: приложение для Google TV и Android TV до 120 FPS и «1080p при 60 Гц» в Miracast.</li>
         <li><b>RemoteHub</b>: привязку телефона нужно подтвердить на ПК; управление стримом и свои кнопки входят в ArlequinPro.</li>
-        <li><b>Конфиденциальность</b>: с «Помочь улучшить Arlequin» отправляются минуты игры за день, без указания игр (отключается в Настройках).</li>
-        <li><b>Стабильность</b>: если Windows не создаёт окно, GameHub работает в POTATO MODE; меньше нагрузка во время игры.</li>
+        <li data-a="Privacidad"><b>Конфиденциальность</b>: с «Помочь улучшить Arlequin» отправляются минуты игры за день, без указания игр (отключается в Настройках).</li>
+        <li data-a="Estabilidad"><b>Стабильность</b>: если Windows не создаёт окно, GameHub работает в POTATO MODE; меньше нагрузка во время игры.</li>
       </ul>
     </div>
   </section>
@@ -165,16 +168,16 @@
     <h2>Что изменилось с 26.10.8 до 26.10.9</h2>
     <div class="cristal" style="padding: 22px 28px">
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
-        <li><b>Моя сводка</b>: теперь бесплатно для всех (Free) и больше не мерцает при наведении мыши.</li>
+        <li data-a="Mi resumen"><b>Моя сводка</b>: теперь бесплатно для всех (Free) и больше не мерцает при наведении мыши.</li>
         <li><b>AimHub</b>: запоминает последние настройки, а «Ваши чувствительности» позволяют сохранить текущую с именем и включить её одним щелчком.</li>
         <li><b>Hall of Fame</b>: «Смотреть все N» открывает окно со всеми результатами: фильтры, поиск, переход к своему месту и сравнение до 3.</li>
         <li><b>BenchHub</b>: опция «С шумом (×3)» теперь называется «Точная (3 прохода)».</li>
         <li><b>ReplayHub</b>: указатель мыши виден на видео, редактор показывает клипы на весь экран, уведомление о записи видно и на рабочем столе, а с двумя видеокартами предлагаются форматы той, что выводит изображение.</li>
         <li><b>LootHub</b>: кнопка «Обновить», выбор магазинов, число новых игр в меню, «Получено» только после получения и без повторов.</li>
-        <li><b>Библиотека</b>: сетка больше не зависает с персонажами Dofus.</li>
+        <li data-a="Biblioteca"><b>Библиотека</b>: сетка больше не зависает с персонажами Dofus.</li>
         <li><b>SaveHub</b>: то, чем вы делитесь с сообществом, теперь разделяет сохранения и настройки.</li>
-        <li><b>Обновление</b>: проверяет новую версию и базу каждые 30 минут (во время игры — после её закрытия), а «Обновить сейчас» всегда ставит самую новую.</li>
-        <li><b>Настройки</b>: темы окрашивают и Настройки, и окна, а светлая тема стала читабельнее.</li>
+        <li data-a="Actualizar"><b>Обновление</b>: проверяет новую версию и базу каждые 30 минут (во время игры — после её закрытия), а «Обновить сейчас» всегда ставит самую новую.</li>
+        <li data-a="Opciones"><b>Настройки</b>: темы окрашивают и Настройки, и окна, а светлая тема стала читабельнее.</li>
       </ul>
     </div>
   </section>
@@ -198,18 +201,18 @@
         <li><b>ReplayHub</b>: новинка. Сохраняйте только что сыгранное по Alt + F10 и записывайте вручную по Alt + F9; в «Ваших клипах» их можно смотреть, слушать каждую дорожку отдельно и, с Pro, обрезать. В Free клипы до 5 минут. Также: «Записывать всегда» (Pro) записывает целиком каждую сессию выбранных игр, а в игре видно, идёт ли запись, свободное место и «Клип сохранён».</li>
         <li><b>LootHub</b>: новинка. Игры, которые магазины раздают на ограниченное время: пойдут ли они на вашем ПК, когда заканчивается раздача, отметка «Получено» и необязательные уведомления о новых.</li>
         <li><b>DiskHub</b>: новинка. Сколько места занимает каждая игра и каждая папка на каждом диске, и остатки удалённых игр.</li>
-        <li><b>Библиотека</b>: новые магазины (Riot, HoYoPlay, Wargaming, Ankama и Gameforge), персонажи Dofus по серверам, прогресс загрузок Steam и Epic на карточке, консольные игры в отдельном разделе, а часы больше не теряются при отключении света.</li>
+        <li data-a="Biblioteca"><b>Библиотека</b>: новые магазины (Riot, HoYoPlay, Wargaming, Ankama и Gameforge), персонажи Dofus по серверам, прогресс загрузок Steam и Epic на карточке, консольные игры в отдельном разделе, а часы больше не теряются при отключении света.</li>
         <li><b>SaveHub</b>: выбор числа хранимых копий, распознаёт аварийное закрытие игры и позволяет вернуться к прошлой копии, предупреждает об играх без копии в этом месяце; копирование, восстановление и облако стали надёжнее.</li>
         <li><b>Play Hub</b>: меню для геймпада (поиск, фильтры, страница игры, выключение или сон ПК), строки можно скрывать и упорядочивать, и два разных геймпада одновременно.</li>
-        <li><b>HUD и прицел</b>: импорт и копирование прицелов CS2 и VALORANT, «Всегда поверх», FPS игры и во время трансляции, и заряд большего числа гарнитур и мышей.</li>
+        <li data-a="HUD y mirilla"><b>HUD и прицел</b>: импорт и копирование прицелов CS2 и VALORANT, «Всегда поверх», FPS игры и во время трансляции, и заряд большего числа гарнитур и мышей.</li>
         <li><b>BenchHub</b>: каждый показатель объясняет, что он измеряет (кнопка ⓘ), лучше смотрится на широких экранах, а тест на встроенной графике теперь засчитывается. При сравнении тестов каждый график показан под своим разделом.</li>
-        <li><b>Ваш ПК</b>: тест интернета быстрее и с кнопкой «Стоп», лучше распознаются ОЗУ, диски, встроенная графика и клавиатуры. Читает видеокарты Intel Arc и Iris Xe (температура, потребление, МГц…), при встроенной и дискретной читает ту, что использует Windows, а ватты AMD больше не скачут.</li>
-        <li><b>Статистика</b>: вкладка «Игры» по месяцам, «Моя сводка», фильтр по источнику загрузки GameHub, ОЗУ штатно и с разгоном отдельно, и диски по моделям.</li>
-        <li><b>Чат</b>: свой раздел в меню и лучше работает с Discord и TeamSpeak.</li>
+        <li data-a="Tu PC"><b>Ваш ПК</b>: тест интернета быстрее и с кнопкой «Стоп», лучше распознаются ОЗУ, диски, встроенная графика и клавиатуры. Читает видеокарты Intel Arc и Iris Xe (температура, потребление, МГц…), при встроенной и дискретной читает ту, что использует Windows, а ватты AMD больше не скачут.</li>
+        <li data-a="Estadísticas"><b>Статистика</b>: вкладка «Игры» по месяцам, «Моя сводка», фильтр по источнику загрузки GameHub, ОЗУ штатно и с разгоном отдельно, и диски по моделям.</li>
+        <li data-a="Chat"><b>Чат</b>: свой раздел в меню и лучше работает с Discord и TeamSpeak.</li>
         <li><b>POTATO MODE</b>: GameHub возвращается после закрытия игры, опция включать его при запуске игры и «Всегда запускать в POTATO MODE+».</li>
-        <li><b>Настройки</b>: GameHub на русском, португальском (Бразилия), немецком, французском и итальянском, а «Копия GameHub» сохраняет ваши настройки и наигранное время (и в вашем облаке).</li>
-        <li><b>Обновление</b>: опция «Только стабильные версии», проверка подписи перед установкой и без обновления, пока ReplayHub записывает.</li>
-        <li><b>Общее</b>: GameHub открывается быстрее, хабы собраны в боковом меню с кнопкой «Ошибки и предложения», а при удалении вы выбираете, что стереть.</li>
+        <li data-a="Opciones"><b>Настройки</b>: GameHub на русском, португальском (Бразилия), немецком, французском и итальянском, а «Копия GameHub» сохраняет ваши настройки и наигранное время (и в вашем облаке).</li>
+        <li data-a="Actualizar"><b>Обновление</b>: опция «Только стабильные версии», проверка подписи перед установкой и без обновления, пока ReplayHub записывает.</li>
+        <li data-a="General"><b>Общее</b>: GameHub открывается быстрее, хабы собраны в боковом меню с кнопкой «Ошибки и предложения», а при удалении вы выбираете, что стереть.</li>
       </ul>
     </div>
   </section>
@@ -235,6 +238,7 @@
   </div>
 <footer data-pie></footer>
 </main>
+<script src="/novedades-apartados.js"></script>
 <script>
   // The latest published versions, with their notes, straight from GitHub.
   (function () {
@@ -265,17 +269,17 @@
     // Todo lo de las betas publicadas después de la última estable: una caja por beta con lo de cada apartado junto, y
     // botones para ver solo un apartado (las notas se escriben en español: «Apartado: lo que cambia»).
     var SECCIONES = [
-      ['todo', 'Все', 'turquesa', null],
-      ['biblioteca', 'Библиотека', 'azul', /biblioteca|caja de la suerte|car[aá]tula|portada|ficha|ajustes gr[aá]ficos|ubisoft|xbox|game pass|steam|epic|\bgog\b|itch\.io|rockstar|battle\.net|\bea app/i],
-      ['savehub', 'SaveHub', 'verde', /savehub|partidas?\b|\bcopias?\b|\bnube\b/i],
-      ['playhub', 'Play Hub', 'morado', /play hub|\bmandos?\b/i],
-      ['hud', 'HUD и прицел', 'rosa', /\bhud\b|mirilla/i],
-      ['aimhub', 'AimHub', 'lima', /aimhub/i],
-      ['replayhub', 'ReplayHub', 'fucsia', /replayhub/i],
-      ['bench', 'BenchHub', 'amarillo', /benchhub|benchlab|hall of fame/i],
-      ['pc', 'Ваш ПК', 'naranja', /tu pc|sensor|gr[aá]fica\b|procesador|\bram\b|whea|overclock|bater[ií]a|\bdiscos?\b|nvidia|\bamd\b|temperatura|monitor/i],
-      ['estadisticas', 'Статистика', 'rojo', /estad[ií]stica/i],
-      ['otros', 'Другое', 'turquesa', null]
+      ['todo', 'Все', '#1de9d0', null],
+      ['biblioteca', 'Библиотека', '#ff9000', /biblioteca|caja de la suerte|car[aá]tula|portada|ficha|ajustes gr[aá]ficos|ubisoft|xbox|game pass|steam|epic|\bgog\b|itch\.io|rockstar|battle\.net|\bea app/i],
+      ['savehub', 'SaveHub', '#ff4d5e', /savehub|partidas?\b|\bcopias?\b|\bnube\b/i],
+      ['playhub', 'Play Hub', '#ff9000', /play hub|\bmandos?\b/i],
+      ['hud', 'HUD и прицел', '#ff3b3b', /\bhud\b|mirilla/i],
+      ['aimhub', 'AimHub', '#b06bff', /aimhub/i],
+      ['replayhub', 'ReplayHub', '#ff6a3d', /replayhub/i],
+      ['bench', 'BenchHub', '#2ee6a0', /benchhub|benchlab|hall of fame/i],
+      ['pc', 'Ваш ПК', '#3d9bff', /tu pc|sensor|gr[aá]fica\b|procesador|\bram\b|whea|overclock|bater[ií]a|\bdiscos?\b|nvidia|\bamd\b|temperatura|monitor/i],
+      ['estadisticas', 'Статистика', '#3d9bff', /estad[ií]stica/i],
+      ['otros', 'Другое', '#1de9d0', null]
     ]
     function pintarNuevo(caja, lista, esBeta) {
       var estable = lista.filter(function (v) { return !esBeta(v) })[0]
@@ -289,25 +293,27 @@
         if (tr.length !== es.length) tr = es
         es.forEach(function (l, i) {
             var m = l.match(/^([^:]{2,45}):\s*(.+)$/)
-            var de, titulo = null, resto = tr[i]
+            var persona = '', de, titulo = null, resto = tr[i]
             var mt = tr[i].match(/^([^:：]{1,45})[:：]\s*(.+)$/)
             if (m) {
               resto = mt ? mt[2] : m[2]
               var s = SECCIONES.filter(function (x) { return x[3] && x[3].test(m[1]) })[0]
               de = [s ? s[0] : 'otros']
               if (!s) titulo = (mt ? mt[1] : m[1]).trim()
+              persona = NOVEDADES.deQuien(m[1])
+              if (persona) { de = ['otros']; titulo = NOVEDADES.titulo }
             } else {
               de = SECCIONES.filter(function (x) { return x[3] && x[3].test(l) }).map(function (x) { return x[0] })
               if (!de.length) de = ['otros']
             }
-            cosas.push({ texto: resto, beta: n, de: de, titulo: titulo })
+            cosas.push({ texto: persona ? { persona: persona, texto: resto } : NOVEDADES.linea(resto, !!m && NOVEDADES.sugerencia(m[1])), beta: n, de: de, titulo: titulo, color: titulo && NOVEDADES.color(persona ? 'Sugerencias de usuarios' : m[1]), sugerencia: !!persona || (!!m && NOVEDADES.sugerencia(m[1])) })
           })
       })
       if (!cosas.length) { caja.innerHTML = '<p class="nota">В бетах пока ничего нового: последняя уже есть в стабильной версии.</p>'; return }
       var hay = SECCIONES.filter(function (s) { return s[0] === 'todo' || cosas.some(function (c) { return c.de.indexOf(s[0]) >= 0 }) })
       caja.innerHTML = '<div class="hall-pestanas" style="gap: 6px">' + hay.map(function (s, i) {
         var n = s[0] === 'todo' ? cosas.length : cosas.filter(function (c) { return c.de.indexOf(s[0]) >= 0 }).length
-        return '<button type="button" data-s="' + s[0] + '" class="' + (i ? '' : 'activa') + '" style="--c: var(--' + s[2] + '); font-size: 13px; padding: 6px 12px">' + texto(s[1]) + ' · ' + n + '</button>'
+        return '<button type="button" data-s="' + s[0] + '" class="' + (i ? '' : 'activa') + '" style="--c: ' + s[2] + '; font-size: 13px; padding: 6px 12px">' + texto(s[1]) + ' · ' + n + '</button>'
       }).join('') + '</div><div class="betas-cajas"></div>'
       var cajas = caja.querySelector('.betas-cajas')
       // Una caja por beta (la más nueva arriba) y dentro, lo de cada apartado junto.
@@ -322,7 +328,7 @@
             var g = grupos.filter(function (x) { return x.clave === clave })[0]
             if (!g) {
               var sec = SECCIONES.filter(function (x) { return x[0] === s })[0]
-              g = { clave: clave, orden: SECCIONES.indexOf(sec), titulo: c.titulo || sec[1], color: sec[2], lineas: [] }
+              g = { orden: SECCIONES.indexOf(sec) + (c.sugerencia ? 1 : 0), clave: clave, titulo: c.titulo || sec[1], color: c.color || sec[2], sugerencia: c.sugerencia, lineas: [] }
               grupos.push(g)
             }
             g.lineas.push(c.texto)
@@ -332,11 +338,7 @@
           var nombre = (v.name || v.tag_name).replace('Arlequin GameHub ', '')
           return '<div class="cristal version-publicada"' + (n === 0 ? ' style="box-shadow: inset 0 0 0 1px #ff900066"' : '') + '>' +
             '<h3>' + texto(nombre) + (n === 0 ? ' <span class="chip" style="--c: var(--naranja)">' + 'ПОСЛЕДНЯЯ' + '</span>' : '') + ' <span class="fecha">' + texto(fecha) + '</span></h3>' +
-            grupos.map(function (g) {
-              return '<p style="margin: 14px 0 4px; font-weight: 800; color: var(--' + g.color + ')">' + texto(g.titulo) + '</p>' +
-                '<ul style="margin: 0; padding-left: 20px; line-height: 1.5; color: #c9cfe3">' +
-                g.lineas.map(function (l) { return '<li style="margin: 0 0 6px">' + texto(l) + '</li>' }).join('') + '</ul>'
-            }).join('') + '</div>'
+            grupos.map(NOVEDADES.lista).join('') + '</div>'
         }).join('')
         caja.querySelectorAll('[data-s]').forEach(function (b) { b.classList.toggle('activa', b.dataset.s === sel) })
       }
@@ -349,11 +351,7 @@
         var nombre = (v.name || v.tag_name).replace('Arlequin GameHub ', '')
         return '<div class="cristal version-publicada"' + (i === 0 ? ' style="box-shadow: inset 0 0 0 1px #1de9d066"' : '') + '>' +
           '<h3>' + texto(nombre) + (i === 0 ? ' <span class="chip" style="--c: var(--turquesa)">ПОСЛЕДНЯЯ</span>' : '') + ' <span class="fecha">' + texto(fecha) + '</span></h3>' +
-          '<ul style="margin: 12px 0 0; padding-inline-start: 20px; line-height: 1.5; color: #c9cfe3">' +
-          lineas(cuerpo(v)).map(function (x) {
-            var m = x.match(/^([^:：]{2,40}[:：])\s*(.+)$/)
-            return '<li style="margin: 0 0 6px">' + (m ? '<b>' + texto(m[1]) + '</b> ' + texto(m[2]) : texto(x)) + '</li>'
-          }).join('') + '</ul></div>'
+          NOVEDADES.html(v.body, cuerpo(v)) + '</div>'
       }).join('')
     }
   })()

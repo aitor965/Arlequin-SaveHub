@@ -70,7 +70,10 @@
     <div class="cristal" style="padding: 22px 28px">
       <ul style="margin: 0; padding-left: 20px; display: grid; gap: 10px">
         <li><b>Biblioteca</b>: arreglado para la actualización de Steam de diciembre, que hacía desaparecer los juegos de Steam sin instalar y los de la familia, sus portadas y fechas, y las reglas de Steam Cloud. Vuelve a funcionar.</li>
-        <li><b>Biblioteca (ideas de Jakub)</b>: «Biblioteca» en la barra lateral dice instalados/total, nuevo orden «Instalados primero» y opción «Portadas a todo color», con un borde de luz en los instalados. Los juegos sin instalar llevan «Sin instalar» abajo, que pasa a «Instalar» al pasar el ratón.</li>
+        <li><b>Biblioteca (ideas de Jakub)</b>: «Biblioteca» en la barra lateral dice instalados/total.</li>
+        <li><b>Biblioteca (ideas de Jakub)</b>: nuevo orden «Instalados primero».</li>
+        <li><b>Biblioteca (ideas de Jakub)</b>: opción «Portadas a todo color», con un borde de luz en los instalados.</li>
+        <li><b>Biblioteca (ideas de Jakub)</b>: los juegos sin instalar llevan «Sin instalar» abajo, que pasa a «Instalar» al pasar el ratón.</li>
         <li><b>Steam</b>: cuando la descarga ya ha acabado y se preparan los archivos, sale «Actualizando archivos» con su %.</li>
         <li><b>Biblioteca</b>: la app de EA detecta también los juegos instalados en otra carpeta o que solo salen en programas instalados, y «Sin launcher» ya no toma la papelera ni carpetas del sistema por juegos. Con varios juegos de Steam en cola, solo el que de verdad descarga muestra el progreso en directo, los demás salen pendientes con su %, y con la descarga pausada el último parado sale en pausa; una primera instalación sale como «Instalando».</li>
         <li><b>Arranque</b>: si la copia anterior de GameHub aún se está cerrando, GameHub espera y vuelve a intentarlo antes de abrirse en modo POTATO, y ya no da WebView2 por instalado cuando el registro lo dice pero faltan sus archivos.</li>
@@ -234,6 +237,7 @@
   </div>
 <footer data-pie></footer>
 </main>
+<script src="/novedades-apartados.js"></script>
 <script>
   // Las últimas versiones publicadas, con sus notas, de descargas/versiones.json de esta web (lo pone publicar_web.py de GameHub): las estables y las betas por separado.
   (function () {
@@ -264,17 +268,17 @@
     // Todo lo de las betas publicadas después de la última estable: una caja por beta con lo de cada apartado junto, y
     // botones para ver solo un apartado (las notas se escriben en español: «Apartado: lo que cambia»).
     var SECCIONES = [
-      ['todo', 'Todo', 'turquesa', null],
-      ['biblioteca', 'Biblioteca', 'azul', /biblioteca|caja de la suerte|car[aá]tula|portada|ficha|ajustes gr[aá]ficos|ubisoft|xbox|game pass|steam|epic|\bgog\b|itch\.io|rockstar|battle\.net|\bea app/i],
-      ['savehub', 'SaveHub', 'verde', /savehub|partidas?\b|\bcopias?\b|\bnube\b/i],
-      ['playhub', 'Play Hub', 'morado', /play hub|\bmandos?\b/i],
-      ['hud', 'HUD y mirilla', 'rosa', /\bhud\b|mirilla/i],
-      ['aimhub', 'AimHub', 'lima', /aimhub/i],
-      ['replayhub', 'ReplayHub', 'fucsia', /replayhub/i],
-      ['bench', 'BenchHub', 'amarillo', /benchhub|benchlab|hall of fame/i],
-      ['pc', 'Tu PC', 'naranja', /tu pc|sensor|gr[aá]fica\b|procesador|\bram\b|whea|overclock|bater[ií]a|\bdiscos?\b|nvidia|\bamd\b|temperatura|monitor/i],
-      ['estadisticas', 'Estadísticas', 'rojo', /estad[ií]stica/i],
-      ['otros', 'Otras cosas', 'turquesa', null]
+      ['todo', 'Todo', '#1de9d0', null],
+      ['biblioteca', 'Biblioteca', '#ff9000', /biblioteca|caja de la suerte|car[aá]tula|portada|ficha|ajustes gr[aá]ficos|ubisoft|xbox|game pass|steam|epic|\bgog\b|itch\.io|rockstar|battle\.net|\bea app/i],
+      ['savehub', 'SaveHub', '#ff4d5e', /savehub|partidas?\b|\bcopias?\b|\bnube\b/i],
+      ['playhub', 'Play Hub', '#ff9000', /play hub|\bmandos?\b/i],
+      ['hud', 'HUD y mirilla', '#ff3b3b', /\bhud\b|mirilla/i],
+      ['aimhub', 'AimHub', '#b06bff', /aimhub/i],
+      ['replayhub', 'ReplayHub', '#ff6a3d', /replayhub/i],
+      ['bench', 'BenchHub', '#2ee6a0', /benchhub|benchlab|hall of fame/i],
+      ['pc', 'Tu PC', '#3d9bff', /tu pc|sensor|gr[aá]fica\b|procesador|\bram\b|whea|overclock|bater[ií]a|\bdiscos?\b|nvidia|\bamd\b|temperatura|monitor/i],
+      ['estadisticas', 'Estadísticas', '#3d9bff', /estad[ií]stica/i],
+      ['otros', 'Otras cosas', '#1de9d0', null]
     ]
     function pintarNuevo(caja, lista, esBeta) {
       var estable = lista.filter(function (v) { return !esBeta(v) })[0]
@@ -288,25 +292,27 @@
         if (tr.length !== es.length) tr = es
         es.forEach(function (l, i) {
             var m = l.match(/^([^:]{2,45}):\s*(.+)$/)
-            var de, titulo = null, resto = tr[i]
+            var persona = '', de, titulo = null, resto = tr[i]
             var mt = tr[i].match(/^([^:：]{1,45})[:：]\s*(.+)$/)
             if (m) {
               resto = mt ? mt[2] : m[2]
               var s = SECCIONES.filter(function (x) { return x[3] && x[3].test(m[1]) })[0]
               de = [s ? s[0] : 'otros']
               if (!s) titulo = (mt ? mt[1] : m[1]).trim()
+              persona = NOVEDADES.deQuien(m[1])
+              if (persona) { de = ['otros']; titulo = NOVEDADES.titulo }
             } else {
               de = SECCIONES.filter(function (x) { return x[3] && x[3].test(l) }).map(function (x) { return x[0] })
               if (!de.length) de = ['otros']
             }
-            cosas.push({ texto: resto, beta: n, de: de, titulo: titulo })
+            cosas.push({ texto: persona ? { persona: persona, texto: resto } : NOVEDADES.linea(resto, !!m && NOVEDADES.sugerencia(m[1])), beta: n, de: de, titulo: titulo, color: titulo && NOVEDADES.color(persona ? 'Sugerencias de usuarios' : m[1]), sugerencia: !!persona || (!!m && NOVEDADES.sugerencia(m[1])) })
           })
       })
       if (!cosas.length) { caja.innerHTML = '<p class="nota">Las betas aún no traen nada nuevo: lo último ya está en la estable.</p>'; return }
       var hay = SECCIONES.filter(function (s) { return s[0] === 'todo' || cosas.some(function (c) { return c.de.indexOf(s[0]) >= 0 }) })
       caja.innerHTML = '<div class="hall-pestanas" style="gap: 6px">' + hay.map(function (s, i) {
         var n = s[0] === 'todo' ? cosas.length : cosas.filter(function (c) { return c.de.indexOf(s[0]) >= 0 }).length
-        return '<button type="button" data-s="' + s[0] + '" class="' + (i ? '' : 'activa') + '" style="--c: var(--' + s[2] + '); font-size: 13px; padding: 6px 12px">' + texto(s[1]) + ' · ' + n + '</button>'
+        return '<button type="button" data-s="' + s[0] + '" class="' + (i ? '' : 'activa') + '" style="--c: ' + s[2] + '; font-size: 13px; padding: 6px 12px">' + texto(s[1]) + ' · ' + n + '</button>'
       }).join('') + '</div><div class="betas-cajas"></div>'
       var cajas = caja.querySelector('.betas-cajas')
       // Una caja por beta (la más nueva arriba) y dentro, lo de cada apartado junto.
@@ -321,7 +327,7 @@
             var g = grupos.filter(function (x) { return x.clave === clave })[0]
             if (!g) {
               var sec = SECCIONES.filter(function (x) { return x[0] === s })[0]
-              g = { clave: clave, orden: SECCIONES.indexOf(sec), titulo: c.titulo || sec[1], color: sec[2], lineas: [] }
+              g = { orden: SECCIONES.indexOf(sec) + (c.sugerencia ? 1 : 0), clave: clave, titulo: c.titulo || sec[1], color: c.color || sec[2], sugerencia: c.sugerencia, lineas: [] }
               grupos.push(g)
             }
             g.lineas.push(c.texto)
@@ -331,11 +337,7 @@
           var nombre = (v.name || v.tag_name).replace('Arlequin GameHub ', '')
           return '<div class="cristal version-publicada"' + (n === 0 ? ' style="box-shadow: inset 0 0 0 1px #ff900066"' : '') + '>' +
             '<h3>' + texto(nombre) + (n === 0 ? ' <span class="chip" style="--c: var(--naranja)">' + 'LA ÚLTIMA' + '</span>' : '') + ' <span class="fecha">' + texto(fecha) + '</span></h3>' +
-            grupos.map(function (g) {
-              return '<p style="margin: 14px 0 4px; font-weight: 800; color: var(--' + g.color + ')">' + texto(g.titulo) + '</p>' +
-                '<ul style="margin: 0; padding-left: 20px; line-height: 1.5; color: #c9cfe3">' +
-                g.lineas.map(function (l) { return '<li style="margin: 0 0 6px">' + texto(l) + '</li>' }).join('') + '</ul>'
-            }).join('') + '</div>'
+            grupos.map(NOVEDADES.lista).join('') + '</div>'
         }).join('')
         caja.querySelectorAll('[data-s]').forEach(function (b) { b.classList.toggle('activa', b.dataset.s === sel) })
       }
@@ -348,11 +350,7 @@
         var nombre = (v.name || v.tag_name).replace('Arlequin GameHub ', '')
         return '<div class="cristal version-publicada"' + (i === 0 ? ' style="box-shadow: inset 0 0 0 1px #1de9d066"' : '') + '>' +
           '<h3>' + texto(nombre) + (i === 0 ? ' <span class="chip" style="--c: var(--turquesa)">LA ÚLTIMA</span>' : '') + ' <span class="fecha">' + texto(fecha) + '</span></h3>' +
-          '<ul style="margin: 12px 0 0; padding-inline-start: 20px; line-height: 1.5; color: #c9cfe3">' +
-          lineas(cuerpo(v)).map(function (x) {
-            var m = x.match(/^([^:：]{2,40}[:：])\s*(.+)$/)
-            return '<li style="margin: 0 0 6px">' + (m ? '<b>' + texto(m[1]) + '</b> ' + texto(m[2]) : texto(x)) + '</li>'
-          }).join('') + '</ul></div>'
+          NOVEDADES.html(v.body, cuerpo(v)) + '</div>'
       }).join('')
     }
   })()
