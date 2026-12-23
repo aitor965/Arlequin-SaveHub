@@ -1,5 +1,30 @@
 [
  {
+  "name": "Arlequin GameHub 26.12.15.beta5",
+  "tag_name": "v26.12.16-beta.5",
+  "published_at": "2026-12-23T08:57:12Z",
+  "body": "- LootHub: los vídeos y capturas ya salen en los juegos en los que faltaban, los de Epic enseñan los de su propia página y «Bunnyhop» ya no sale con los datos de otro juego.",
+  "body_idiomas": {
+   "en": "- LootHub: videos and screenshots now show up again in games that were missing them, Epic games use the ones from their own page, and “Bunnyhop” no longer shows another game’s details.",
+   "de": "- LootHub: Videos und Screenshots erscheinen jetzt auch bei Spielen, denen sie fehlten, Epic-Spiele zeigen die von ihrer eigenen Seite, und „Bunnyhop“ zeigt nicht mehr die Daten eines anderen Spiels.",
+   "fr": "- LootHub : les vidéos et captures s’affichent maintenant dans les jeux où elles manquaient, les jeux Epic montrent celles de leur propre page et « Bunnyhop » n’affiche plus les données d’un autre jeu.",
+   "it": "- LootHub: ora video e screenshot compaiono anche nei giochi in cui mancavano, i giochi Epic mostrano quelli della loro pagina e «Bunnyhop» non mostra più i dati di un altro gioco.",
+   "pt-BR": "- LootHub: vídeos e capturas agora aparecem nos jogos em que faltavam, os jogos da Epic mostram os da própria página e “Bunnyhop” não mostra mais os dados de outro jogo.",
+   "ru": "- LootHub: видео и скриншоты теперь появляются в играх, где их не было, у игр Epic они берутся с их собственной страницы, а «Bunnyhop» больше не показывает данные другой игры.",
+   "zh-CN": "- LootHub: 之前缺少视频和截图的游戏现在可以正常显示，Epic 游戏使用其自身页面的视频和截图，“Bunnyhop”不再显示其他游戏的信息。",
+   "ja": "- LootHub: 動画やスクリーンショットが出なかったゲームでも表示されるようになり、Epic のゲームは自身のページのものを表示し、「Bunnyhop」に別のゲームの情報が出なくなりました。",
+   "pl": "- LootHub: filmy i zrzuty ekranu pojawiają się już w grach, w których ich brakowało, gry Epic pokazują te ze swojej strony, a „Bunnyhop” nie pokazuje już danych innej gry.",
+   "ca": "- LootHub: els vídeos i les captures ja surten als jocs on faltaven, els jocs d’Epic mostren els de la seva pròpia pàgina i «Bunnyhop» ja no surt amb les dades d’un altre joc.",
+   "ko": "- LootHub: 동영상과 스크린샷이 나오지 않던 게임에도 이제 표시되고, Epic 게임은 자체 페이지의 것을 보여 주며, ‘Bunnyhop’에 다른 게임의 정보가 더 이상 나오지 않습니다.",
+   "tr": "- LootHub: videolar ve ekran görüntüleri artık eksik oldukları oyunlarda da çıkıyor, Epic oyunları kendi sayfalarındakileri gösteriyor ve “Bunnyhop” artık başka bir oyunun bilgilerini göstermiyor.",
+   "uk": "- LootHub: відео та знімки екрана тепер з’являються в іграх, де їх не було, ігри Epic показують ті, що на їхній власній сторінці, а «Bunnyhop» більше не показує дані іншої гри.",
+   "hi": "- LootHub: जिन गेम में वीडियो और स्क्रीनशॉट नहीं दिखते थे, उनमें अब दिखते हैं, Epic गेम अपने ही पेज वाले दिखाते हैं, और “Bunnyhop” में अब किसी दूसरे गेम की जानकारी नहीं दिखती।",
+   "th": "- LootHub: วิดีโอและภาพหน้าจอแสดงในเกมที่เคยไม่มีแล้ว เกม Epic ใช้ของจากหน้าของเกมเอง และ “Bunnyhop” ไม่แสดงข้อมูลของเกมอื่นอีกต่อไป",
+   "ar": "- LootHub: أصبحت الفيديوهات ولقطات الشاشة تظهر في الألعاب التي كانت تنقصها، وتعرض ألعاب Epic ما في صفحتها الخاصة، ولم تعد «Bunnyhop» تعرض بيانات لعبة أخرى.",
+   "id": "- LootHub: video dan tangkapan layar kini muncul di game yang sebelumnya tidak menampilkannya, game Epic memakai yang ada di halamannya sendiri, dan “Bunnyhop” tidak lagi menampilkan data game lain."
+  }
+ },
+ {
   "name": "Arlequin GameHub 26.12.15.beta4",
   "tag_name": "v26.12.16-beta.4",
   "published_at": "2026-12-23T08:00:27Z",

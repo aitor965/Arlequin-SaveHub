@@ -10,7 +10,7 @@
   // estable que se suba a la Store.
   var TIENDA_MS = ['26.12.13', '2026-12-21']
   // La última versión de descarga directa (versión, día, bytes del instalador de descargas/): cambiarla al publicar.
-  var DIRECTA = ['26.12.15.beta4', '2026-12-23', 23181785]
+  var DIRECTA = ['26.12.15.beta5', '2026-12-23', 23184535]
   // La versión de Linux del botón «Linux (beta)» (versión, día, bytes de la AppImage, que está en una release de GitHub):
   // la cambia publicar_linux_web.py de GameHub. null = aún no hay AppImage: el botón no sale.
   var LINUX = ['26.12.0.beta28', '2026-12-22', 202967544]
