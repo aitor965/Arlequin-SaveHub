@@ -90,18 +90,17 @@
         <td>A normal download request. Cloudflare and GitHub may see your IP address under their own privacy policies.</td></tr>
       <tr><td>Steam store</td><td>To show games' covers, pages and requirements.</td>
         <td>The ID or name of the game being looked up.</td></tr>
-      <tr><td>Epic Games store</td><td>To show the covers of your Epic games and the requirements of those that are not in
-        the Steam store.</td>
-        <td>The name of the game being looked up.</td></tr>
+      <tr><td>Epic Games store</td><td>To show the covers of your Epic games and, for games that are not in the Steam store, the description, screenshots, videos and requirements. Also the videos of games that have none on Steam.</td>
+        <td>The name of the game or its Epic identifier. Nothing of yours is sent; that site can see your IP address.</td></tr>
       <tr><td>GOG</td><td>With GOG games installed, to know which save folders their cloud keeps. Also for the requirements of games that have none on Steam.</td>
         <td>The game's name or its GOG identifier. Nothing of yours is sent; that site may see your IP address.</td></tr>
       <tr><td>Microsoft Store</td><td>For the requirements of your Xbox app games.</td>
         <td>The game's identifier. Nothing of yours is sent; that site may see your IP address.</td></tr>
       <tr><td>Internet Archive (web.archive.org)</td><td>Only for the requirements of games that Steam has withdrawn and that are not found in other stores.</td>
         <td>The game's Steam number. Nothing of yours is sent; that site may see your IP address.</td></tr>
-      <tr><td>Free game images (LootHub)</td><td>When GameHub starts and every 4 hours, to save the cover and background of the free games on the list (from the Steam store or from the address the list gives: stores such as Epic, GOG or itch.io, or GamerPower).</td>
+      <tr><td>Free game images (LootHub)</td><td>When GameHub starts and every 4 hours, to save the cover and background of the free games on the list (from the Steam store or from the address the list gives: stores such as Epic, GOG or itch.io, or GamerPower). For Epic games that are not on Steam, also the description, screenshots, videos and requirements (Epic only receives the game’s identifier).</td>
         <td>A normal download request; those sites can see your IP address. GameHub does not claim games or send anything to the stores.</td></tr>
-      <tr><td>Steam, GOG, Epic Games and Microsoft Store stores (ShopHub)</td><td>Only when using <b>ShopHub</b>.</td>
+      <tr><td>Steam, GOG, Epic Games and Microsoft Store stores (ShopHub)</td><td>Only when using <b>ShopHub</b>. With wishlist alerts on, also every 6 hours while GameHub is open, to see whether the games on your wishlist have dropped in price, now have a price or are out.</td>
         <td>The searches, filters and games you look at, to fetch prices, images and store pages. For your Steam wishlist, the SteamID of the active Steam account (it only works if your profile is public). Your Arlequin wishlist is stored only on your PC.</td></tr>
       <tr><td>SteamGridDB (covers and backgrounds)</td><td>Only if you press the cover or background arrows on a game’s page.</td>
         <td>The game’s Steam ID or name, to an Arlequin server on Cloudflare that asks SteamGridDB for the images; nothing is stored. The images are downloaded straight from SteamGridDB, which can see your IP address.</td></tr>

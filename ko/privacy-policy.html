@@ -79,17 +79,17 @@
         <td>일반적인 다운로드 요청입니다. Cloudflare와 GitHub는 각자의 개인정보 처리방침에 따라 IP 주소를 볼 수 있습니다.</td></tr>
       <tr><td>Steam 스토어</td><td>게임의 커버, 페이지, 요구 사양을 보여 주기 위해서입니다.</td>
         <td>조회 중인 게임의 ID 또는 이름.</td></tr>
-      <tr><td>Epic Games 스토어</td><td>Epic 게임의 커버와, Steam 스토어에 없는 게임의 요구 사양을 보여 주기 위해서입니다.</td>
-        <td>조회 중인 게임의 이름.</td></tr>
+      <tr><td>Epic Games 스토어</td><td>Epic 게임의 커버와, Steam 스토어에 없는 게임의 설명, 스크린샷, 동영상, 요구 사양을 보여 주기 위해서입니다. Steam에 동영상이 없는 게임의 동영상도 포함됩니다.</td>
+        <td>게임 이름 또는 Epic에서의 식별자. 사용자의 정보는 전송되지 않으며, 해당 사이트는 IP 주소를 볼 수 있습니다.</td></tr>
       <tr><td>GOG</td><td>GOG 게임이 설치되어 있을 때, 해당 클라우드가 어떤 세이브 폴더를 보관하는지 확인하기 위해. Steam에 요구 사양이 없는 게임의 요구 사양을 확인할 때도 사용합니다.</td>
         <td>게임의 이름 또는 GOG 식별자. 개인 정보는 전송되지 않으며, 해당 사이트는 IP 주소를 볼 수 있습니다.</td></tr>
       <tr><td>Microsoft Store</td><td>Xbox 앱 게임의 요구 사양을 확인하기 위해서입니다.</td>
         <td>게임의 식별자. 개인 정보는 전송되지 않으며, 해당 사이트는 IP 주소를 볼 수 있습니다.</td></tr>
       <tr><td>Internet Archive (web.archive.org)</td><td>Steam에서 내려갔고 다른 스토어에도 없는 게임의 요구 사양을 확인할 때만 사용합니다.</td>
         <td>게임의 Steam 번호. 개인 정보는 전송되지 않으며, 해당 사이트는 IP 주소를 볼 수 있습니다.</td></tr>
-      <tr><td>무료 게임 이미지(LootHub)</td><td>GameHub를 시작할 때와 4시간마다, 목록에 있는 무료 게임의 커버와 배경을 저장하기 위해서입니다(Steam 스토어 또는 목록이 알려 주는 주소에서 가져옴: Epic, GOG, itch.io 같은 스토어나 GamerPower).</td>
+      <tr><td>무료 게임 이미지(LootHub)</td><td>GameHub를 시작할 때와 4시간마다, 목록에 있는 무료 게임의 커버와 배경을 저장하기 위해서입니다(Steam 스토어 또는 목록이 알려 주는 주소에서 가져옴: Epic, GOG, itch.io 같은 스토어나 GamerPower). Steam에 없는 Epic 게임은 설명, 스크린샷, 동영상, 요구 사양도 가져옵니다(Epic에는 게임 식별자만 전달됩니다).</td>
         <td>일반적인 다운로드 요청이며, 해당 사이트는 IP 주소를 볼 수 있습니다. GameHub는 게임을 대신 받거나 스토어에 아무것도 보내지 않습니다.</td></tr>
-      <tr><td>Steam, GOG, Epic Games, Microsoft Store 스토어(ShopHub)</td><td><b>ShopHub</b>를 사용할 때만.</td>
+      <tr><td>Steam, GOG, Epic Games, Microsoft Store 스토어(ShopHub)</td><td><b>ShopHub</b>를 사용할 때만. 찜 목록 알림이 켜져 있으면 GameHub가 열려 있는 동안 6시간마다, 찜한 게임의 가격이 내렸는지, 가격이 나왔는지, 출시됐는지도 확인합니다.</td>
         <td>가격, 이미지, 스토어 페이지를 가져오기 위한 검색어, 필터, 사용자가 보는 게임. Steam 위시리스트의 경우 활성 Steam 계정의 SteamID(프로필이 공개일 때만 작동). Arlequin 위시리스트는 사용자의 PC에만 저장됩니다.</td></tr>
       <tr><td>SteamGridDB (표지와 배경)</td><td>게임 상세 페이지에서 표지나 배경의 화살표를 누를 때만.</td>
         <td>게임의 Steam ID 또는 이름을 Cloudflare에 있는 Arlequin 서버로 보내며, 이 서버가 SteamGridDB에 이미지를 요청합니다. 아무것도 저장하지 않습니다. 이미지는 SteamGridDB에서 직접 내려받으며, SteamGridDB는 사용자의 IP 주소를 볼 수 있습니다.</td></tr>

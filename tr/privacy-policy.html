@@ -77,17 +77,17 @@
         <td>Normal bir indirme isteği. Cloudflare ve GitHub, kendi gizlilik politikaları uyarınca IP adresini görebilir.</td></tr>
       <tr><td>Steam mağazası</td><td>Oyunların kapaklarını, sayfalarını ve gereksinimlerini göstermek için.</td>
         <td>Aranan oyunun kimliği veya adı.</td></tr>
-      <tr><td>Epic Games mağazası</td><td>Epic oyunlarının kapaklarını ve Steam mağazasında olmayanların gereksinimlerini göstermek için.</td>
-        <td>Aranan oyunun adı.</td></tr>
+      <tr><td>Epic Games mağazası</td><td>Epic oyunlarının kapaklarını ve Steam mağazasında olmayan oyunların açıklamasını, ekran görüntülerini, videolarını ve gereksinimlerini göstermek için. Ayrıca Steam’de videosu olmayan oyunların videoları.</td>
+        <td>Oyunun adı veya Epic’teki kimliği. Sana ait hiçbir şey gönderilmez; o site IP adresini görebilir.</td></tr>
       <tr><td>GOG</td><td>GOG oyunları kuruluyken, bulutlarının hangi kayıt klasörlerini sakladığını öğrenmek için. Ayrıca Steam'de gereksinimleri bulunmayan oyunların gereksinimleri için.</td>
         <td>Oyunun adı veya GOG kimliği. Sana ait hiçbir şey gönderilmez; o site IP adresini görebilir.</td></tr>
       <tr><td>Microsoft Store</td><td>Xbox uygulamasındaki oyunlarının gereksinimleri için.</td>
         <td>Oyunun kimliği. Sana ait hiçbir şey gönderilmez; o site IP adresini görebilir.</td></tr>
       <tr><td>Internet Archive (web.archive.org)</td><td>Yalnızca Steam'in kaldırdığı ve diğer mağazalarda bulunmayan oyunların gereksinimleri için.</td>
         <td>Oyunun Steam numarası. Sana ait hiçbir şey gönderilmez; o site IP adresini görebilir.</td></tr>
-      <tr><td>Ücretsiz oyun görselleri (LootHub)</td><td>GameHub açılırken ve her 4 saatte bir, listedeki ücretsiz oyunların kapağını ve arka planını kaydetmek için (Steam mağazasından veya listenin verdiği adresten: Epic, GOG, itch.io gibi mağazalar ya da GamerPower).</td>
+      <tr><td>Ücretsiz oyun görselleri (LootHub)</td><td>GameHub açılırken ve her 4 saatte bir, listedeki ücretsiz oyunların kapağını ve arka planını kaydetmek için (Steam mağazasından veya listenin verdiği adresten: Epic, GOG, itch.io gibi mağazalar ya da GamerPower). Steam’de olmayan Epic oyunları için açıklama, ekran görüntüleri, videolar ve gereksinimler de (Epic’e yalnızca oyunun kimliği ulaşır).</td>
         <td>Normal bir indirme isteği; o siteler IP adresini görebilir. GameHub oyunları almaz ve mağazalara hiçbir şey göndermez.</td></tr>
-      <tr><td>Steam, GOG, Epic Games ve Microsoft Store mağazaları (ShopHub)</td><td>Yalnızca <b>ShopHub</b> kullanırken.</td>
+      <tr><td>Steam, GOG, Epic Games ve Microsoft Store mağazaları (ShopHub)</td><td>Yalnızca <b>ShopHub</b> kullanırken. İstek listesi bildirimleri açıksa, GameHub açıkken her 6 saatte bir de, listendeki oyunların fiyatı düştü mü, fiyatı belli oldu mu veya çıktı mı diye bakılır.</td>
         <td>Fiyatları, görselleri ve mağaza sayfalarını getirmek için yaptığın aramalar, filtreler ve baktığın oyunlar. Steam istek listen için, etkin Steam hesabının SteamID'si (yalnızca profilin herkese açıksa çalışır). Arlequin istek listen yalnızca bilgisayarında saklanır.</td></tr>
       <tr><td>SteamGridDB (kapaklar ve arka planlar)</td><td>Yalnızca bir oyunun sayfasında kapak veya arka plan oklarına bastığında.</td>
         <td>Oyunun Steam kimliği veya adı, Cloudflare üzerindeki bir Arlequin sunucusuna gider; sunucu görselleri SteamGridDB’den ister ve hiçbir şey saklanmaz. Görseller doğrudan SteamGridDB’den indirilir; SteamGridDB IP adresini görebilir.</td></tr>
