@@ -1,7 +1,7 @@
 # Arlequin GameHub
 
 > Free PC game launcher with no ads: all your games from every store in one place, your saves backed up automatically,
-> and much more. For Windows 10 and 11 (64-bit) and Linux (beta). Available in 18 languages.
+> and much more. For Windows 10 and 11 (64-bit) and Linux (beta). Available in 18 languages (19 in the Linux beta, with Vietnamese).
 
 You can try its interface in the browser without installing anything: https://arlequinsavehub.com/probar/
 It is a read-only look with a copy of the data from the author's PC: it does not launch games, back up saves or connect
@@ -20,6 +20,7 @@ Se puede probar su interfaz en el navegador sin instalar nada: https://arlequins
 - EmuHub: console games in the library, opened with their emulator, on Windows and Linux (direct download only)
 - TVHub: watch or play on your TV over the home network; RemoteHub: your phone as controller, mouse, keyboard and remote
 - ProtonHub (Linux only): manages Proton versions
+- Launchers (Linux only): installs, opens, closes and deletes Ubisoft Connect, EA app, Battle.net and GOG Galaxy with Proton, without Lutris or Steam
 - POTATO MODE: a minimal window with just the list of games, for low-end PCs
 
 ## Screenshots and videos
