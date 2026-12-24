@@ -41,9 +41,10 @@
     uk: ['/uk/', 'Такої сторінки не існує', 'Можливо, посилання застаріле або в ньому помилка.', 'На головну'],
     hi: ['/hi/', 'यह पेज मौजूद नहीं है', 'हो सकता है कि लिंक पुराना हो या गलत लिखा गया हो।', 'होम पेज पर जाएँ'],
     th: ['/th/', 'ไม่มีหน้านี้', 'ลิงก์อาจเก่าไปแล้วหรือพิมพ์ผิด', 'ไปหน้าแรก'],
-    id: ['/id/', 'Halaman ini tidak ada', 'Tautannya mungkin sudah lama atau salah ketik.', 'Ke beranda']
+    id: ['/id/', 'Halaman ini tidak ada', 'Tautannya mungkin sudah lama atau salah ketik.', 'Ke beranda'],
+    vi: ['/vi/', 'Trang này không tồn tại', 'Có thể liên kết đã cũ hoặc bị gõ sai.', 'Về trang chủ']
   }
-  var pref = { es: 'es', zh: 'zh-CN', ru: 'ru', pt: 'pt-BR', de: 'de', fr: 'fr', it: 'it', ja: 'ja', pl: 'pl', ar: 'ar', ca: 'ca', tr: 'tr', ko: 'ko', uk: 'uk', hi: 'hi', th: 'th', id: 'id' }
+  var pref = { es: 'es', zh: 'zh-CN', ru: 'ru', pt: 'pt-BR', de: 'de', fr: 'fr', it: 'it', ja: 'ja', pl: 'pl', ar: 'ar', ca: 'ca', tr: 'tr', ko: 'ko', uk: 'uk', hi: 'hi', th: 'th', id: 'id', vi: 'vi' }
   var id = null
   try { id = localStorage.getItem('idioma') } catch (e) { /* sin almacenamiento */ }
   if (!T[id]) {

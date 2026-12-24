@@ -312,6 +312,23 @@
       conApodo: 'Dengan nama panggilan', sinOc: 'Tanpa OC', ventiladores: 'Kipas', apodoInfo: 'Dengan nama panggilan: hanya orang yang mengatur nama panggilan. Semua: yang anonim juga.',
       actualizado: function (f) { return 'Diperbarui pada ' + f },
     },
+    vi: {
+      cargando: 'Đang tải kết quả của cộng đồng…', error: 'Không tải được kết quả. Hãy thử tải lại trang.',
+      vacio: 'Chưa có bài thử nào được công bố.', nadie: 'Không có gì khớp với các bộ lọc này.',
+      pestanas: { total: 'Tổng', cpu: 'Bộ xử lý', ram: 'RAM', gpu: 'Đồ họa' },
+      modos: { hub: 'BenchHub', lab: 'BenchHub' },
+      hubInfo: 'BenchHub: bài thử nhanh bộ xử lý, RAM và đồ họa. Mỗi máy hiện bài thử tốt nhất ở từng phần.',
+      labInfo: 'BenchHub: mỗi máy hiện tổng điểm tốt nhất.',
+      antiguas: 'Phiên bản cũ', antiguasInfo: 'Các bài thử chạy bằng phiên bản trước, với điểm gốc của chúng: không so được với các bài hiện tại.',
+      version: function (a, g, lab) { return [a && (lab ? 'BenchHub' : 'Bộ xử lý và RAM') + ' v' + a, g && 'Đồ họa v' + g].filter(Boolean).join(' · ') },
+      partes: function (c, r, g) { return 'Bộ xử lý ' + c + ' · RAM ' + r + ' · Đồ họa ' + g },
+      tipos: { todos: 'Tất cả', sobremesa: 'Máy bàn', portatil: 'Laptop' },
+      marcaCpu: 'Hãng bộ xử lý', modeloCpu: 'Mẫu bộ xử lý', marcaGpu: 'Hãng đồ họa', modeloGpu: 'Mẫu đồ họa',
+      todas: 'Tất cả', todos: 'Tất cả', quitar: 'Xóa bộ lọc', anonimo: 'Ẩn danh', creador: 'Người tạo ra Arlequin GameHub',
+      portatil: 'Laptop', sistema: 'Hệ thống', puestos: function (n) { return n + ' máy' },
+      conApodo: 'Có biệt danh', sinOc: 'Không OC', ventiladores: 'Quạt', apodoInfo: 'Có biệt danh: chỉ những người đã đặt biệt danh. Tất cả: cả người ẩn danh.',
+      actualizado: function (f) { return 'Cập nhật ngày ' + f },
+    },
   }
   var lang = document.documentElement.lang
   var T = TEXTOS[lang] || TEXTOS.en
@@ -466,6 +483,14 @@
       info: 'Setiap latihan menunjukkan apa yang dipakai: game dan sensitivitas, DPI, FOV, dan Hz layar. Reaksi: rata-rata 5 ronde (makin rendah makin baik).',
       nadie: 'Belum ada siapa pun di mode ini.', precision: 'akurasi', porDiana: 'per target', enDiana: 'di target', mejor: 'terbaik', vertical: 'vertikal',
       jugadores: function (n) { return n + ' pemain' },
+    },
+    vi: {
+      titulo: 'Những tay ngắm giỏi nhất cộng đồng',
+      lema: 'Những lượt chơi <b>AimHub</b> tốt nhất (Hubs → AimHub trong GameHub): lượt tốt nhất của mỗi người chơi ở từng chế độ và thời lượng, được xem xét trước khi công bố.',
+      beta: 'beta', modos: { rejilla: 'Lưới', flick: 'Flick', micro: 'Vi chỉnh', orden: 'Theo thứ tự', seguimiento: 'Tracking', reaccion: 'Phản xạ' },
+      info: 'Mỗi lượt cho biết đã chơi với những gì: game và độ nhạy, DPI, FOV và Hz của màn hình. Phản xạ: trung bình của 5 vòng (càng thấp càng tốt).',
+      nadie: 'Chưa có ai ở chế độ này.', precision: 'chính xác', porDiana: 'mỗi mục tiêu', enDiana: 'trên mục tiêu', mejor: 'tốt nhất', vertical: 'dọc',
+      jugadores: function (n) { return n + ' người chơi' },
     },
   }
   var A = AIM[lang] || AIM.en
@@ -966,6 +991,27 @@
         fps: 'FPS', fps_1: '1% low', fps_01: '0,1% low', fps_vatio: 'FPS per watt', mhz: 'MHz', temp: 'suhu puncak', vatios: 'daya puncak',
         hotspot: 'hotspot', vram_temp: 'suhu memori', voltaje: 'tegangan puncak' },
     },
+    vi: {
+      ver: 'Xem các bài thử và so sánh', titulo: 'Bài thử Hall of Fame', anadir: '+ Thêm bài khác để so sánh', max: 'Tối đa 4 bài cùng lúc.',
+      buscar: 'Tìm theo biệt danh, bộ xử lý hoặc card đồ họa', quitar: 'Bỏ', cerrar: 'Đóng',
+      ayuda: 'Màu xanh lá: giá trị tốt nhất ở mỗi dòng; % so với bài đầu tiên; màu vàng: những gì khác nhau.',
+      g: { puntos: 'Điểm', piezas: 'Linh kiện', cpu: 'Bộ xử lý', ram: 'RAM', gpu: 'Đồ họa', ajustes: 'Thiết lập' },
+      f: { total: 'Tổng', cpu: 'Bộ xử lý', ram: 'RAM', gpu: 'Đồ họa', nucleos: 'Nhân / luồng', vram: 'VRAM', ramTxt: 'RAM', fabrica: 'RAM mặc định',
+        portatil: 'Laptop', si: 'Có', no: 'Không', fecha: 'Ngày', version: 'Phiên bản', isa: 'Tập lệnh', driver: 'Driver',
+        uno: '1 nhân', todos: 'Mọi nhân', mhz1: 'MHz với 1 nhân', mhzN: 'MHz với mọi nhân', limite: 'Bị giới hạn bởi nhiệt hoặc điện năng', temp: 'Nhiệt độ cao nhất',
+        vatios: 'Điện năng cao nhất', lectura: 'Đọc', escritura: 'Ghi', copia: 'Sao chép', latencia: 'Độ trễ', cache: 'Độ trễ tại', fps: 'FPS',
+        fps1: '1% thấp nhất', fps01: '0,1% thấp nhất', mhz: 'MHz', mhzMem: 'MHz bộ nhớ', consumoPct: 'Điện năng (% mức tối đa)', uso: 'Mức dùng',
+        hilo1: '1 luồng', hilosN: 'mọi luồng', hilos: 'luồng', escalado: 'Mức mở rộng', nucleo: 'Nhân', ancho: 'Đọc bằng' },
+      pruebas: { comprimir: 'Nén', resumenes: 'Mã hóa và băm', fisica: 'Vật lý', logica: 'Logic', juego: 'Game', vectorial: 'Vector' },
+      datos: { un_nucleo: '1 nhân (cả 5 bài)', todos: 'Mọi nhân (cả 5 bài)', mhz_1: 'MHz với 1 luồng', entre_nucleos: 'Độ trễ giữa các nhân (trung bình)',
+        entre_nucleos_max: 'Độ trễ giữa các nhân (tệ nhất)', entre_nucleos_ccd: 'Độ trễ giữa các nhân trong một CCD', pts_vatio: 'Điểm mỗi watt',
+        lectura: 'Đọc', escritura: 'Ghi', copia: 'Sao chép', latencia: 'Độ trễ (1 GB)', latencia_carga: 'Độ trễ khi có tải', l1: 'Bộ nhớ đệm L1', l2: 'Bộ nhớ đệm L2', l3: 'Bộ nhớ đệm L3',
+        lectura_1ccd: 'Đọc trên một CCD', escritura_1ccd: 'Ghi trên một CCD', copia_1ccd: 'Sao chép trên một CCD',
+        'vram.lectura': 'VRAM: đọc', 'vram.escritura': 'VRAM: ghi', 'vram.copia': 'VRAM: sao chép', 'vram.latencia': 'VRAM: độ trễ', 'vram.errores': 'VRAM: lỗi',
+        tflops: 'Tính toán thuần (FP32)', 'pcie.subida': 'PCIe: từ máy đến card', 'pcie.bajada': 'PCIe: từ card về máy',
+        fps: 'FPS', fps_1: '1% thấp nhất', fps_01: '0,1% thấp nhất', fps_vatio: 'FPS mỗi watt', mhz: 'MHz', temp: 'nhiệt độ cao nhất', vatios: 'điện năng cao nhất',
+        hotspot: 'điểm nóng', vram_temp: 'nhiệt độ bộ nhớ', voltaje: 'điện áp cao nhất' },
+    },
   }
   var N = NOMBRES[lang] || NOMBRES.en
   var ISA = { avx512: 'AVX-512', avx2: 'AVX2', sse2: 'SSE2' }
@@ -1000,6 +1046,13 @@
       'Gráfica frenada por': 'Grafis dibatasi oleh', 'Límite de consumo de la gráfica': 'Batas daya grafis', 'Gráfica temp. máx.': 'Suhu grafis maks.',
       'Gráfica punto caliente máx.': 'Hotspot grafis maks.', 'Gráfica temp. memoria máx.': 'Suhu memori grafis maks.', 'Gráfica voltaje máx.': 'Tegangan grafis maks.',
       'Gráfica consumo máx.': 'Daya grafis maks.', 'Gráfica ventilador máx.': 'Kecepatan kipas grafis maks.', 'Ventiladores de la placa': 'Kipas motherboard' },
+    vi: { 'Plan de energía': 'Gói nguồn điện', 'Integridad de memoria': 'Tính toàn vẹn bộ nhớ', 'Modo de juego': 'Chế độ chơi game', 'Programación de GPU por hardware': 'Lập lịch GPU tăng tốc phần cứng',
+      'Núcleos / hilos': 'Nhân / luồng', 'Instrucciones': 'Tập lệnh', 'Capacidad': 'Dung lượng', 'Módulos': 'Số thanh', 'RAM de fábrica': 'RAM mặc định',
+      'MHz todos': 'MHz mọi nhân', 'Vcore máx.': 'Vcore tối đa', 'Temp. máx.': 'Nhiệt độ tối đa', 'Consumo máx.': 'Điện năng tối đa', 'Temp. VRM máx.': 'Nhiệt độ VRM tối đa',
+      'PPT usado': 'PPT đã dùng', 'TDC usado': 'TDC đã dùng', 'EDC usado': 'EDC đã dùng', 'Temp. RAM máx.': 'Nhiệt độ RAM tối đa', 'Gráfica MHz': 'MHz của GPU',
+      'Gráfica frenada por': 'GPU bị giới hạn bởi', 'Límite de consumo de la gráfica': 'Giới hạn điện năng GPU', 'Gráfica temp. máx.': 'Nhiệt độ GPU tối đa',
+      'Gráfica punto caliente máx.': 'Điểm nóng GPU tối đa', 'Gráfica temp. memoria máx.': 'Nhiệt độ bộ nhớ GPU tối đa', 'Gráfica voltaje máx.': 'Điện áp GPU tối đa',
+      'Gráfica consumo máx.': 'Điện năng GPU tối đa', 'Gráfica ventilador máx.': 'Tốc độ quạt GPU tối đa', 'Ventiladores de la placa': 'Quạt bo mạch chủ' },
   }
   function nombreAjuste(n) { return (AJ[lang] || (lang === 'es' ? {} : AJ.en))[n] || n }
   function json(t) { if (t == null || typeof t !== 'string') return t; try { return JSON.parse(t) } catch (e) { return null } }

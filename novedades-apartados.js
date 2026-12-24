@@ -45,6 +45,7 @@
     hi: 'Arlequin यूज़र के सुझाव',
     th: 'ข้อเสนอแนะจากผู้ใช้ Arlequin',
     id: 'Saran dari pengguna Arlequin',
+    vi: 'Đề xuất từ người dùng Arlequin',
   }
   // Las notas ya publicadas lo decían en el título de otro apartado: «Biblioteca (ideas de Jakub)» → 'Jakub'.
   const deQuien = (apartado) => (/\(ideas? de ([^()]+)\)$/i.exec(apartado) || [])[1] || ''

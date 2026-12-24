@@ -21,6 +21,7 @@
     hi: ['Linux के लिए GameHub के अपने वर्शन हैं।', 'Windows {v} पर आधारित', 'नवीनतम', 'अभी कोई नहीं है।', 'वर्शन लोड नहीं हो सके।'],
     th: ['GameHub สำหรับ Linux มีเลขเวอร์ชันของตัวเอง', 'อิงจากเวอร์ชัน {v} ของ Windows', 'ล่าสุด', 'ยังไม่มี', 'โหลดเวอร์ชันไม่ได้'],
     id: ['GameHub untuk Linux punya versinya sendiri.', 'Berdasarkan versi {v} untuk Windows', 'TERBARU', 'Belum ada.', 'Versi tidak dapat dimuat.'],
+    vi: ['GameHub cho Linux có các phiên bản riêng.', 'Dựa trên phiên bản {v} cho Windows', 'MỚI NHẤT', 'Chưa có.', 'Không tải được các phiên bản.'],
   }
   var windows = document.getElementById('versiones')
   if (!windows) return

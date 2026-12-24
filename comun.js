@@ -37,6 +37,7 @@
     ['hi', 'hi/', 'हि', 'हिन्दी', 'linear-gradient(135deg, #ff9000, #2ee6a0 140%)'],
     ['th', 'th/', 'ไท', 'ไทย', 'linear-gradient(135deg, #ff4d5e, #3d9bff 140%)'],
     ['id', 'id/', 'ID', 'Indonesia', 'linear-gradient(135deg, #ff3b3b, #f4f5f8 140%)'],
+    ['vi', 'vi/', 'VI', 'Tiếng Việt', 'linear-gradient(135deg, #ff3b3b, #ffd23f 140%)'],
   ]
   // Bandera de cada idioma, dibujada aquí (en Windows los emojis de banderas salen como letras).
   var BANDERAS = {
@@ -58,6 +59,7 @@
     'hi': "<rect width='30' height='6.7' fill='#ff9933'/><rect y='6.7' width='30' height='6.7' fill='#fff'/><rect y='13.3' width='30' height='6.7' fill='#138808'/><circle cx='15' cy='10' r='3' fill='none' stroke='#000080' stroke-width='.6'/><path d='M15,7V13M12,10H18M12.9,7.9 17.1,12.1M17.1,7.9 12.9,12.1M13.85,7.2 16.15,12.8M16.15,7.2 13.85,12.8M12.2,8.85 17.8,11.15M17.8,8.85 12.2,11.15' stroke='#000080' stroke-width='.25'/>",
     'th': "<rect width='30' height='20' fill='#a51931'/><rect y='3.33' width='30' height='13.34' fill='#f4f5f8'/><rect y='6.67' width='30' height='6.66' fill='#2d2a4a'/>",
     'id': "<rect width='30' height='20' fill='#f4f5f8'/><rect width='30' height='10' fill='#e70011'/>",
+    'vi': "<rect width='30' height='20' fill='#da251d'/><polygon points='15,4 16.35,8.15 20.71,8.15 17.18,10.71 18.53,14.85 15,12.29 11.47,14.85 12.82,10.71 9.29,8.15 13.65,8.15' fill='#ffff00'/>",
   }
   function bandera(codigo) {
     return '<svg class="bandera" viewBox="0 0 30 20" aria-hidden="true">' + BANDERAS[codigo] + '</svg>'
@@ -117,6 +119,9 @@
     id: { linux: '🐧 Unduh untuk Linux (beta)', soloDirecta: 'Hanya unduhan langsung', general: 'Umum', hubs: 'Hubs', estadisticas: 'Statistik', inicio: 'Beranda', funciones: 'Fitur', hud: 'HUD dan crosshair', comunidad: 'Komunitas', pro: 'Free dan Pro', novedades: 'Yang baru',
       soporte: 'Dukungan', descargar: '⬇ Unduh', menu: 'Menu', paginas: 'Halaman', logoInicio: 'Arlequin GameHub: beranda',
       privacidad: 'Kebijakan privasi', condiciones: 'Ketentuan layanan', historia: 'Kisah Arlequin', contacto: 'Kontak', idioma: 'Bahasa', version: 'Versi' },
+    vi: { linux: '🐧 Tải cho Linux (beta)', soloDirecta: 'Chỉ có ở bản tải trực tiếp', general: 'Chung', hubs: 'Hubs', estadisticas: 'Thống kê', inicio: 'Trang chủ', funciones: 'Tính năng', hud: 'HUD và tâm ngắm', comunidad: 'Cộng đồng', pro: 'Free và Pro', novedades: 'Có gì mới',
+      soporte: 'Hỗ trợ', descargar: '⬇ Tải xuống', menu: 'Menu', paginas: 'Trang', logoInicio: 'Arlequin GameHub: trang chủ',
+      privacidad: 'Chính sách quyền riêng tư', condiciones: 'Điều khoản dịch vụ', historia: 'Câu chuyện của Arlequin', contacto: 'Liên hệ', idioma: 'Ngôn ngữ', version: 'Phiên bản' },
   }
   // Menú «Funciones»: [página, icono, color, beta (true), «directa» (solo en la descarga directa) o etiqueta] y, por idioma, «todas» y el nombre de cada una (null = el de HUD).
   var FUNCIONES = [
@@ -164,6 +169,7 @@
     "hi": ["सभी फ़ीचर", "लाइब्रेरी", "SaveHub", "LootHub", "ShopHub", "SocialHub", "FixHub", "EmuHub", "ReplayHub", "BenchHub", "AimHub", "DiskHub", "ProtonHub", "Play Hub", "TVHub", "RemoteHub", "हर गेम का पेज", "ग्राफ़िक्स सेटिंग्स", "आपके FPS", "आपका PC", null, "चैट", "लकी बॉक्स", "POTATO MODE", "आपके अंदाज़ में"],
     "th": ["ฟีเจอร์ทั้งหมด", "คลังเกม", "SaveHub", "LootHub", "ShopHub", "SocialHub", "FixHub", "EmuHub", "ReplayHub", "BenchHub", "AimHub", "DiskHub", "ProtonHub", "Play Hub", "TVHub", "RemoteHub", "หน้าของแต่ละเกม", "การตั้งค่ากราฟิก", "FPS ของคุณ", "พีซีของคุณ", null, "แชท", "กล่องสุ่มโชค", "POTATO MODE", "ตามใจคุณ"],
     "id": ["Semua fitur", "Pustaka", "SaveHub", "LootHub", "ShopHub", "SocialHub", "FixHub", "EmuHub", "ReplayHub", "BenchHub", "AimHub", "DiskHub", "ProtonHub", "Play Hub", "TVHub", "RemoteHub", "Halaman tiap game", "Pengaturan grafis", "FPS Anda", "PC Anda", null, "Chat", "Kotak hoki", "POTATO MODE", "Sesuai gaya Anda"],
+    "vi": ["Tất cả tính năng", "Thư viện", "SaveHub", "LootHub", "ShopHub", "SocialHub", "FixHub", "EmuHub", "ReplayHub", "BenchHub", "AimHub", "DiskHub", "ProtonHub", "Play Hub", "TVHub", "RemoteHub", "Trang của từng game", "Thiết lập đồ họa", "FPS của bạn", "Máy của bạn", null, "Trò chuyện", "Hộp may mắn", "POTATO MODE", "Theo ý bạn"],
   }
   var lang = document.documentElement.lang
   var este = IDIOMAS.filter(function (i) { return i[0] === lang })[0] || IDIOMAS[0]
@@ -182,7 +188,7 @@
   if (!robot) {
     var navegador = String((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase()
     // Los de la web por su prefijo (pt = Brasil); si no, inglés.
-    var prefijos = { es: 'es', zh: 'zh-CN', ru: 'ru', pt: 'pt-BR', de: 'de', fr: 'fr', it: 'it', ja: 'ja', pl: 'pl', ar: 'ar', ca: 'ca', tr: 'tr', ko: 'ko', uk: 'uk', hi: 'hi', th: 'th', id: 'id' }
+    var prefijos = { es: 'es', zh: 'zh-CN', ru: 'ru', pt: 'pt-BR', de: 'de', fr: 'fr', it: 'it', ja: 'ja', pl: 'pl', ar: 'ar', ca: 'ca', tr: 'tr', ko: 'ko', uk: 'uk', hi: 'hi', th: 'th', id: 'id', vi: 'vi' }
     var porNavegador = prefijos[navegador.slice(0, 2)] || 'en'
     var quiere = buscar(elegido) || (este[0] === 'es' ? buscar(porNavegador) : este)
     if (quiere[0] !== este[0]) { location.replace(raiz + quiere[1] + archivo + location.search + location.hash); return }
@@ -385,7 +391,8 @@
       "uk": ["Як встановити на Linux і Steam Deck", "Завантажте AppImage кнопкою вище.", "Дозвольте запуск: у KDE і на Steam Deck про це запитають під час подвійного клацання; у GNOME — правий клац → Властивості → «Дозволити запуск як програми».", "Відкрийте подвійним клацанням: GameHub сам встановиться у вашу домашню теку й додасть значок у меню та на стільницю.", "Далі відкривайте його з меню або зі стільниці.", "На Steam Deck робіть усе це в режимі стільниці (кнопка STEAM → Живлення → Перейти до стільниці).", "Завантажувати знову не потрібно: програма оновлюється сама.", "Щоб видалити: Параметри → Загальні → Видалити."],
       "hi": ["Linux और Steam Deck पर इसे कैसे इंस्टॉल करें", "ऊपर दिए बटन से AppImage डाउनलोड करें।", "इसे चलने की अनुमति दें: KDE और Steam Deck पर डबल-क्लिक करने पर आपसे पूछा जाता है; GNOME में राइट-क्लिक → Properties → “Allow executing as program”।", "इस पर डबल-क्लिक करें: GameHub खुद को आपके होम फ़ोल्डर में इंस्टॉल करता है और मेनू व डेस्कटॉप पर अपना आइकन जोड़ता है।", "इसके बाद इसे मेनू या डेस्कटॉप से खोलें।", "Steam Deck पर यह सब Desktop Mode में करें (STEAM बटन → Power → Switch to Desktop)।", "आपको इसे दोबारा डाउनलोड करने की ज़रूरत नहीं है: यह खुद अपडेट होता है।", "अनइंस्टॉल करने के लिए: विकल्प → सामान्य → अनइंस्टॉल करें।"],
       "th": ["วิธีติดตั้งบน Linux และ Steam Deck", "ดาวน์โหลด AppImage ด้วยปุ่มด้านบน", "อนุญาตให้ไฟล์ทำงาน: บน KDE และ Steam Deck จะถามเมื่อดับเบิลคลิก ส่วนบน GNOME ให้คลิกขวา → Properties → “Allow executing as program”", "ดับเบิลคลิกที่ไฟล์: GameHub จะติดตั้งตัวเองในโฟลเดอร์ส่วนตัวของคุณ และเพิ่มไอคอนในเมนูกับเดสก์ท็อป", "หลังจากนั้นให้เปิดจากเมนูหรือเดสก์ท็อป", "บน Steam Deck ให้ทำทั้งหมดใน Desktop Mode (ปุ่ม STEAM → Power → Switch to Desktop)", "ไม่ต้องดาวน์โหลดใหม่อีก: โปรแกรมอัปเดตตัวเอง", "ถอนการติดตั้ง: ตัวเลือก → ทั่วไป → ถอนการติดตั้ง"],
-      "id": ["Cara menginstalnya di Linux dan Steam Deck", "Unduh AppImage dengan tombol di atas.", "Izinkan untuk berjalan: di KDE dan Steam Deck Anda ditanya saat mengeklik dua kali; di GNOME, klik kanan → Properties → “Allow executing as program”.", "Klik dua kali: GameHub menginstal dirinya di folder home Anda dan menambahkan ikonnya ke menu dan desktop.", "Sejak itu, buka dari menu atau desktop.", "Di Steam Deck, lakukan semua ini di Desktop Mode (tombol STEAM → Power → Switch to Desktop).", "Anda tidak perlu mengunduhnya lagi: GameHub memperbarui dirinya sendiri.", "Untuk mencopotnya: Opsi → Umum → Copot instalasi."]
+      "id": ["Cara menginstalnya di Linux dan Steam Deck", "Unduh AppImage dengan tombol di atas.", "Izinkan untuk berjalan: di KDE dan Steam Deck Anda ditanya saat mengeklik dua kali; di GNOME, klik kanan → Properties → “Allow executing as program”.", "Klik dua kali: GameHub menginstal dirinya di folder home Anda dan menambahkan ikonnya ke menu dan desktop.", "Sejak itu, buka dari menu atau desktop.", "Di Steam Deck, lakukan semua ini di Desktop Mode (tombol STEAM → Power → Switch to Desktop).", "Anda tidak perlu mengunduhnya lagi: GameHub memperbarui dirinya sendiri.", "Untuk mencopotnya: Opsi → Umum → Copot instalasi."],
+      "vi": ["Cách cài trên Linux và Steam Deck", "Tải AppImage bằng nút phía trên.", "Cho phép nó chạy: trên KDE và Steam Deck bạn được hỏi khi nhấp đúp; trên GNOME, nhấp chuột phải → Properties → “Allow executing as program”.", "Nhấp đúp để mở: GameHub tự cài vào thư mục cá nhân của bạn và thêm biểu tượng vào menu và màn hình nền.", "Từ đó, hãy mở nó từ menu hoặc màn hình nền.", "Trên Steam Deck, làm tất cả ở Desktop Mode (nút STEAM → Power → Switch to Desktop).", "Bạn không cần tải lại: nó tự cập nhật.", "Để gỡ cài đặt: Tùy chọn → Chung → Gỡ cài đặt."]
       }
       var t = I[document.documentElement.lang] || I.en
       var caja = a.closest('.acciones') || a
@@ -573,7 +580,7 @@
   // «reducir movimiento» o con ahorro de datos, y lo que se amplía al pulsar. Solo se descarga y se mueve a la vista.
   // Se baja entero y se pone como blob: la web no sirve los vídeos por trozos y Safari (iPhone) los necesita así.
   // Idiomas que aún no tienen los suyos: enseñan los de inglés, como sus capturas (al grabarlos, quitarlos de aquí).
-  var SIN_CLIPS = ['id']
+  var SIN_CLIPS = ['id', 'vi']
   function clips() {
     var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)')
     if ((quieto && quieto.matches) || (navigator.connection && navigator.connection.saveData) || !window.IntersectionObserver || !window.fetch) return
@@ -631,6 +638,7 @@
     hi: ['Arlequin के कुल इंस्टॉल {n}', 'पिछले 30 दिनों में नए इंस्टॉल {n}', 'पिछले 30 दिनों में सक्रिय यूज़र {n}', 'Arlequin के साथ {n} घंटे खेले गए', 'डेटाबेस में {n} गेम'],
     th: ['ติดตั้ง Arlequin ทั้งหมด {n} ครั้ง', 'ติดตั้งใหม่ใน 30 วันล่าสุด {n} ครั้ง', 'ผู้ใช้งานใน 30 วันล่าสุด {n} คน', 'เล่นผ่าน Arlequin แล้ว {n} ชม.', '{n} เกมในฐานข้อมูล'],
     id: ['Total instalasi Arlequin {n}', 'Instalasi baru dalam 30 hari terakhir {n}', 'Pengguna aktif dalam 30 hari terakhir {n}', '{n} jam bermain dengan Arlequin', '{n} game di basis data'],
+    vi: ['Tổng số lượt cài Arlequin {n}', 'Lượt cài mới trong 30 ngày qua {n}', 'Người dùng hoạt động trong 30 ngày qua {n}', 'Đã chơi {n} giờ cùng Arlequin', '{n} game trong cơ sở dữ liệu'],
   }
   function cifras() {
     var caja = document.querySelector('[data-cifras]')

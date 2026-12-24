@@ -23,6 +23,7 @@ If the person writes in another language, use the list in their language:
 - Ukrainian: https://arlequinsavehub.com/screenshots/uk.txt
 - Chinese (Simplified): https://arlequinsavehub.com/screenshots/zh-cn.txt
 - Indonesian: https://arlequinsavehub.com/screenshots/id.txt
+- Vietnamese: https://arlequinsavehub.com/screenshots/vi.txt
 
 ## Library (main screen)
 

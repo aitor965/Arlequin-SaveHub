@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HUD và tâm ngắm — Arlequin GameHub</title>
+<meta name="description" content="HUD và tâm ngắm của Arlequin GameHub: FPS, CPU, GPU, nhiệt độ và điện năng tiêu thụ hiện trên game, tâm ngắm chỉnh được đến một phần mười pixel và bộ canh chừng đầu nối 16 chân của card đồ họa.">
+<meta property="og:title" content="HUD và tâm ngắm — Arlequin GameHub">
+<meta property="og:description" content="HUD và tâm ngắm của Arlequin GameHub: FPS, CPU, GPU, nhiệt độ và điện năng tiêu thụ hiện trên game, tâm ngắm chỉnh được đến một phần mười pixel và bộ canh chừng đầu nối 16 chân của card đồ họa.">
+<meta property="og:url" content="https://arlequinsavehub.com/vi/hud">
+<meta property="og:image" content="https://arlequinsavehub.com/img/gamehub/biblioteca-en.jpg">
+<link rel="canonical" href="https://arlequinsavehub.com/vi/hud">
+<link rel="alternate" hreflang="es" href="https://arlequinsavehub.com/hud">
+<link rel="alternate" hreflang="en" href="https://arlequinsavehub.com/en/hud">
+<link rel="alternate" hreflang="zh-CN" href="https://arlequinsavehub.com/zh-cn/hud">
+<link rel="alternate" hreflang="ru" href="https://arlequinsavehub.com/ru/hud">
+<link rel="alternate" hreflang="pt-BR" href="https://arlequinsavehub.com/pt-br/hud">
+<link rel="alternate" hreflang="de" href="https://arlequinsavehub.com/de/hud">
+<link rel="alternate" hreflang="fr" href="https://arlequinsavehub.com/fr/hud">
+<link rel="alternate" hreflang="it" href="https://arlequinsavehub.com/it/hud">
+<link rel="alternate" hreflang="ja" href="https://arlequinsavehub.com/ja/hud">
+<link rel="alternate" hreflang="pl" href="https://arlequinsavehub.com/pl/hud">
+<link rel="alternate" hreflang="vi" href="https://arlequinsavehub.com/vi/hud">
+<link rel="alternate" hreflang="id" href="https://arlequinsavehub.com/id/hud">
+<link rel="alternate" hreflang="th" href="https://arlequinsavehub.com/th/hud">
+<link rel="alternate" hreflang="hi" href="https://arlequinsavehub.com/hi/hud">
+<link rel="alternate" hreflang="uk" href="https://arlequinsavehub.com/uk/hud">
+<link rel="alternate" hreflang="ar" href="https://arlequinsavehub.com/ar/hud">
+<link rel="alternate" hreflang="ca" href="https://arlequinsavehub.com/ca/hud">
+<link rel="alternate" hreflang="tr" href="https://arlequinsavehub.com/tr/hud">
+<link rel="alternate" hreflang="ko" href="https://arlequinsavehub.com/ko/hud">
+<link rel="alternate" hreflang="x-default" href="https://arlequinsavehub.com/en/hud">
+<meta name="theme-color" content="#07080f">
+<link rel="icon" href="../icono.ico">
+<link rel="preload" href="/fonts/fuentes.css" as="style">
+<link rel="stylesheet" href="/fonts/fuentes.css">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body data-pagina="hud">
+<div class="fondo"></div>
+<header data-cabecera></header>
+<script src="../comun.js"></script>
+
+<main class="contenedor">
+  <div class="cabeza-pagina">
+    <span class="chip" style="--c: var(--rosa)">✦ HUD VÀ TÂM NGẮM</span>
+    <h1>Những gì bạn cần, ngay trên game</h1>
+    <p class="lema">Một <b>HUD</b> với FPS, nhiệt độ và điện năng tiêu thụ, cùng một <b>tâm ngắm</b> theo ý bạn. Không can thiệp vào bên trong game: không rắc rối với hệ thống chống gian lận.</p>
+  </div>
+  <section style="padding-top: 34px">
+    <div class="indice">
+      <a class="chip-indice" style="--c: var(--rosa)" href="#hud">📟 HUD</a>
+      <a class="chip-indice" style="--c: var(--turquesa)" href="#datos">🌡️ What it shows</a>
+      <a class="chip-indice" style="--c: var(--rojo)" href="#mirilla">🎯 Crosshair</a>
+      <a class="chip-indice" style="--c: var(--amarillo)" href="#conector">🔌 Connector watchdog</a>
+      <a class="chip-indice" style="--c: var(--morado)" href="#perfiles">💾 Save and share</a>
+    </div>
+  </section>
+  <section id="hud" class="detalle">
+    <div class="cristal funcion-larga" style="--c: var(--rosa)">
+      <div class="cabeza"><div class="icono">📟</div><div><h2>HUD: thông số của bạn trong lúc chơi</h2><p class="entradilla">FPS, CPU, GPU, bộ nhớ và giờ ở một góc của game, theo cách bạn muốn.</p></div></div>
+      <div class="cuerpo">
+        <div class="texto">
+        <p>Mỗi dòng là một nhóm (FPS, GPU, CPU, bộ nhớ đồ họa, RAM và giờ) với nhãn và màu riêng, và bạn chọn mỗi nhóm hiện những thông số nào. Bạn sắp xếp tùy thích và tắt riêng từng nhóm.</p>
+        <p>Bạn chọn góc, lề, mỗi mục một dòng hay tất cả trên một dòng, cỡ và kiểu chữ, chữ đậm, màu, nền, viền chữ để đọc được mà không cần nền, và tần suất cập nhật (từ 0,25 đến 2 giây).</p>
+        <p>Nó còn hiện được pin của thiết bị không dây, mỗi thiết bị một dòng (⚡ khi đang sạc, màu đỏ khi sắp hết): tay cầm PlayStation, Xbox, Switch và 8BitDo; tai nghe Corsair, Razer, SteelSeries, HyperX và Logitech; chuột và bàn phím Logitech, cùng những gì bạn kết nối qua Bluetooth.</p>
+        <p>Trong lúc chỉnh, bạn thấy bản xem trước với thông số thật của máy ngay lúc đó. Nó chỉ đọc thông số khi đang hiện: khi HUD ẩn, nó không tốn gì cả.</p>
+        <p>HUD cũng đặt được ở giữa phía dưới, có một dòng cho pin laptop (và có đang sạc hay không) và dòng bộ nhớ đồ họa có thể hiện nhiệt độ của nó. Nó đọc được pin của ngày càng nhiều thiết bị, như tai nghe Razer BlackShark V3 Pro hay chuột VXE, ATK và Pulsar có đầu thu.</p>
+        <p>Nếu bạn phát trực tiếp bằng Discord, OBS hoặc Streamlabs, HUD hiện FPS của game chứ không phải của khung xem trước, và nếu tệp của nó bị hỏng, bạn không còn mất các HUD và tâm ngắm đã lưu.</p>
+        <p>HUD hiện FPS của game đang mở kể cả khi game không ở phía trước, có thể luôn nằm trên màn hình (cả ngoài màn hình nền) và, nếu có nhiều màn hình, bạn chọn hiện ở đâu.</p>
+        </div>
+        <div>
+        <div class="uso">
+          <p class="titulo-uso">Cách dùng</p>
+          <ul>
+          <li>Công cụ → HUD và tâm ngắm → HUD.</li>
+          <li>“Thử trên màn hình” hiện nó ngay lập tức, bên trên mọi thứ.</li>
+          <li>Nó tự hiện khi bạn chơi; <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> để ẩn và hiện lại.</li>
+          </ul>
+        </div>
+        </div>
+      </div>
+      <div class="captura captura-funcion" data-clip="hud" style="max-width: 1040px"><img src="../img/gamehub/hud-hud-en.jpg" alt="Những gì bạn cần, ngay trên game" width="2560" height="1400" loading="lazy"></div>
+    </div>
+  </section>
+  <section id="datos" class="detalle">
+    <div class="cristal funcion-larga" style="--c: var(--turquesa)">
+      <div class="cabeza"><div class="icono">🌡️</div><div><h2>Những gì nó hiện</h2><p class="entradilla">Windows cho các thông số cơ bản; nhiệt độ và điện năng lấy từ chương trình cảm biến của bạn.</p></div></div>
+      <div class="cuerpo">
+        <div class="texto">
+        <p><b>Không cần cài gì</b> (cùng dữ liệu mà Task Manager dùng): FPS và thời gian khung hình, mức dùng CPU và MHz thật, mức dùng, MHz, nhiệt độ và quạt của GPU, bộ nhớ đồ họa và RAM đang dùng (kèm tổng số, nếu muốn).</p>
+        <p><b>Khi mở một chương trình cảm biến</b>: nhiệt độ và điện năng CPU, nhiệt độ RAM, điểm nóng và nhiệt độ bộ nhớ của GPU, cùng điện năng tính bằng watt (với AMD là TBP, của cả card). Windows không cung cấp dữ liệu này nếu không có driver đặc biệt: GameHub đọc nó từ chương trình bạn đang dùng. Ở bản tải trực tiếp, bạn cũng có thể bật “Cảm biến nâng cao” (không bắt buộc, cần Windows cho phép) để có dữ liệu mà không phải mở chương trình khác; ở bản Microsoft Store, hãy dùng chương trình cảm biến.</p>
+        <p>Nếu bạn mở nhiều chương trình, mỗi giá trị lấy từ chương trình đầu tiên có nó, và nếu một chương trình đóng, nó chuyển sang chương trình kế tiếp mà bạn không nhận ra. Trong trình chỉnh sửa, rê chuột lên một giá trị để xem nó đến từ đâu. Nếu không có chương trình nào, các giá trị đó hiện là “—” (hoặc ẩn đi, nếu bạn chọn vậy).</p>
+        </div>
+        <div>
+        <div class="uso">
+          <p class="titulo-uso">Cách dùng</p>
+          <ul>
+          <li><b>HWiNFO</b>: đánh dấu “Shared Memory Support” trong Settings của nó (ở bản miễn phí, mục này tự tắt sau mỗi 12 giờ).</li>
+          <li><b>LibreHardwareMonitor</b>: Options → Remote Web Server → Run.</li>
+          <li><b>MSI Afterburner</b>: chỉ cần để nó mở (có RTSS thì có cả FPS).</li>
+          </ul>
+        </div>
+        <div class="uso">
+          <p class="titulo-uso">Không dùng được</p>
+          <ul>
+          <li>HWMonitor: nó không chia sẻ dữ liệu với chương trình khác.</li>
+          </ul>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="mirilla" class="detalle">
+    <div class="cristal funcion-larga" style="--c: var(--rojo)">
+      <div class="cabeza"><div class="icono">🎯</div><div><h2>Tâm ngắm theo ý bạn</h2><p class="entradilla">Mặc định ở chính giữa và chỉnh được đến một phần mười pixel.</p></div></div>
+      <div class="cuerpo">
+        <div class="texto">
+        <p>Với trình chỉnh sửa, bạn chọn hình dạng (chữ thập, chữ T, chấm hoặc vòng tròn), độ dày, độ dài, khoảng hở, bán kính, chấm giữa, màu, độ mờ và viền với màu riêng. Bạn xem nó trong khung phóng to, mỗi ô vuông là một pixel, và một khung ở kích thước thật.</p>
+        <p>Nó hiện ở chính giữa màn hình và bạn có thể dời từng pixel, hoặc theo bước 0,1 pixel: với số lẻ, nó được trải trên hai pixel, như các game kinh điển từng làm, để rơi đúng điểm (kém sắc nét hơn một chút, vì màn hình không có nửa pixel).</p>
+        <p>Nhiều người dùng nó trong các trận bình thường, nhưng ở giải đấu và một số trận xếp hạng, tâm ngắm ngoài có thể bị cấm: hãy xem luật của game bạn chơi.</p>
+        </div>
+        <div>
+        <div class="uso">
+          <p class="titulo-uso">Cách dùng</p>
+          <ul>
+          <li>Công cụ → HUD và tâm ngắm → Tâm ngắm.</li>
+          <li>Mũi tên trên màn hình hoặc bàn phím để dời nó (<kbd>Shift</kbd>: 10 px).</li>
+          <li>Nó tự hiện khi bạn chơi; <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd> để ẩn và hiện lại.</li>
+          </ul>
+        </div>
+        </div>
+      </div>
+      <div class="captura captura-funcion" style="max-width: 1040px"><img src="../img/gamehub/hud-en.jpg" alt="Những gì bạn cần, ngay trên game" width="2560" height="1400" loading="lazy"></div>
+    </div>
+  </section>
+  <section id="conector" class="detalle">
+    <div class="cristal funcion-larga" style="--c: var(--amarillo)">
+      <div class="cabeza"><div class="icono">🔌</div><div><h2>Bộ canh chừng đầu nối card đồ họa</h2><p class="entradilla">Cảnh báo bạn trước khi đầu nối 16 chân của card đồ họa bị cháy.</p></div></div>
+      <div class="cuerpo">
+        <div class="texto">
+        <p>Một số card đồ họa có đầu nối 16 chân (12VHPWR / 12V-2x6) đã bị cháy đầu nối vì tiếp xúc kém. Trong lúc bạn chơi, GameHub theo dõi những gì card cung cấp qua HWiNFO và, nếu có gì bất thường kéo dài vài giây (không phải một cú nhảy đơn lẻ), nó cảnh báo bằng thông báo của Windows và một dòng đỏ hiện trên game.</p>
+<ul><li><b>ASUS ROG Astral và ROG Matrix</b> (RTX 4090, 5080, 5090): dòng điện trên từng chân. Nó cảnh báo nếu một chân quá tải hoặc nếu một chân không có dòng trong khi các chân khác có (không tiếp xúc).</li><li><b>Các card NVIDIA RTX 40 và 50 khác có 16 chân</b>: điện áp của đầu nối. Nếu nó sụt trong thời gian dài, tiếp xúc kém hoặc dây cáp đang xuống cấp.</li><li><b>Các card khác</b> (như Sapphire NITRO+ RX 9070 XT PhantomLink): đã sẵn sàng cho lúc HWiNFO đọc được cảm biến đầu nối của chúng.</li></ul>
+        <p>Nó không tắt máy hay đóng game của bạn: nó cho biết chuyện gì đang xảy ra và phải làm gì (lưu, đóng game và kiểm tra cáp đã cắm hết cỡ, không bị gập gắt gần đầu nối).</p>
+        </div>
+        <div>
+        <div class="uso">
+          <p class="titulo-uso">Cách dùng</p>
+          <ul>
+          <li>Nó tự hoạt động khi HWiNFO đang mở (và chia sẻ dữ liệu).</li>
+          <li>Card đồ họa có đầu nối 8 chân không cần đến nó.</li>
+          </ul>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="perfiles" class="detalle">
+    <div class="cristal funcion-larga" style="--c: var(--morado)">
+      <div class="cabeza"><div class="icono">💾</div><div><h2>Lưu, khôi phục và chia sẻ</h2><p class="entradilla">HUD và tâm ngắm của bạn, đúng như lúc bạn để lại.</p></div></div>
+      <div class="cuerpo">
+        <div class="texto">
+        <p>Lưu HUD hoặc tâm ngắm với một cái tên (“Thi đấu”, “Valorant xanh”…) và quay lại bất cứ lúc nào. Mỗi lần bạn lưu một cái khác, cái trước đó nằm lại trong “Trước” (20 cái gần nhất), phòng khi cần: bạn có thể xem, lấy lại hoặc xóa chúng.</p>
+        <p>Chọn để chúng hiện trong mọi game hay chỉ trong những game bạn chọn: không phải game nào cũng là game bắn súng. Và chia sẻ bằng một mã (<code>ARLQ-MIRA-…</code> hoặc <code>ARLQ-HUD-…</code>) để bạn bè dùng thử: tạo mã thuộc ArlequinPro, còn nhập mã thì miễn phí cho mọi người.</p>
+        </div>
+        <div>
+        <div class="uso">
+          <p class="titulo-uso">Cách dùng</p>
+          <ul>
+          <li>“Tâm ngắm của tôi” / “HUD của tôi” và “Trước” trong trình chỉnh sửa.</li>
+          <li>“Xuất mã” (ArlequinPro) và “Nhập mã” (miễn phí).</li>
+          <li>“Nhập mã” cũng nhận mã tâm ngắm của CS2 và VALORANT, lấy tâm ngắm CS2 từ máy của bạn, và “Thử trong AimHub” hiện nó trên nhiều nền khác nhau.</li>
+          <li>“Sao chép cho CS2 hoặc VALORANT” (ArlequinPro) sao chép tâm ngắm của bạn để nhập vào game.</li>
+          </ul>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="aviso">Giống mọi thứ đặt trên game, HUD và tâm ngắm hiện được ở chế độ <b>toàn màn hình không viền/cửa sổ</b> hoặc <b>cửa sổ không viền</b>, cách mà hầu hết game ngày nay chạy. Ở chế độ toàn màn hình độc quyền của một số game cũ, chúng không hiện.</div>
+  </section>
+  <div class="cristal final">
+    <h2>Dùng thử nhé?</h2>
+    <a class="boton neon" href="https://arlequinsavehub.com/descargas/Arlequin-GameHub-Setup.exe">⬇ Tải trực tiếp</a>
+    <a class="boton fantasma tienda-ms" href="https://apps.microsoft.com/detail/9NWMXCLZTNNL">🛍️ Tải từ Microsoft Store</a>
+    <p class="nota">Windows 10 và 11 (64-bit) · Miễn phí · Tự cập nhật</p>
+  </div>
+<footer data-pie></footer>
+</main>
+</body>
+</html>
