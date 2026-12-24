@@ -580,7 +580,7 @@
   // «reducir movimiento» o con ahorro de datos, y lo que se amplía al pulsar. Solo se descarga y se mueve a la vista.
   // Se baja entero y se pone como blob: la web no sirve los vídeos por trozos y Safari (iPhone) los necesita así.
   // Idiomas que aún no tienen los suyos: enseñan los de inglés, como sus capturas (al grabarlos, quitarlos de aquí).
-  var SIN_CLIPS = ['id', 'vi']
+  var SIN_CLIPS = ['id']
   function clips() {
     var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)')
     if ((quieto && quieto.matches) || (navigator.connection && navigator.connection.saveData) || !window.IntersectionObserver || !window.fetch) return
