@@ -95,7 +95,7 @@
     // En los vatios la marca va delante de la gráfica, no de los vatios.
     if (c === 'Vatios de gráficas NVIDIA de portátil') return esc(soloModelo(c, v)).replace('· ', '· <b style="color:#76b900">NVIDIA</b> ')
     var color = (c === 'Procesador (modelo)' || c === 'Gráfica (modelo)') && colorMarca(c, v)
-    return (color ? '<b style="color:' + color + '">' + NOMBRE_MARCA[color] + '</b> ' : '') + esc(soloModelo(c, v))
+    return (color ? '<b style="color:' + (color === '#0071c5' ? '#3d9bff' : color) + '">' + NOMBRE_MARCA[color] + '</b> ' : '') + esc(soloModelo(c, v))
   }
   var pulgadas = function (p) { return Math.round(p * 10) / 10 + '"' }
   // Solo el modelo (la marca ya la dice el color), como GameHub; el nombre completo, al pasar el ratón.
@@ -328,7 +328,10 @@
     if (valor === SIN_BARRA) return '<span class="est-barra vacia"></span>'
     return '<span class="est-barra"><span style="width:' + Math.max(3, pct / (max || 100) * 100) + '%;background:' + color + '"></span></span>'
   }
-  function cifra(f) { return '<span class="est-cifra"><b>' + esc(f.porcentaje) + '%</b> · ' + esc(f.equipos) + '</span>' }
+  // Con la coma o el punto de cada idioma (cifras de siempre, como las de al lado).
+  var nfPct = new Intl.NumberFormat(lang + '-u-nu-latn', { maximumFractionDigits: 1 })
+  function pct(v) { return esc(nfPct.format(v) + '%') }
+  function cifra(f) { return '<span class="est-cifra"><b>' + pct(f.porcentaje) + '</b> · ' + esc(f.equipos) + '</span>' }
 
   var detalle = null, abiertas = {}
   function pintar() {
@@ -502,7 +505,7 @@
       }).join('')
       var h2 = '<div class="hall-capa-caja cristal est-detalle" role="dialog" aria-modal="true" aria-label="' + esc(nombreCategoria(detalle)) + '"><div class="hall-capa-cabeza"><b>' + esc(nombreCategoria(detalle)) + '</b>' +
         '<button type="button" class="hall-capa-x" data-cerrar aria-label="' + esc(t('Cerrar')) + '">✕</button></div>' +
-        '<p class="hall-capa-ayuda">' + esc(tp('1 respuesta', '{n} respuestas', total) + ' · ' + tp('1 valor distinto', '{n} valores distintos', filas.length)) + '</p><div class="est-detalle-lista' + (junto ? ' dos' : '') + '">'
+        '<p class="hall-capa-ayuda">' + esc(tp('1 respuesta', '{n} respuestas', total) + ' · ' + tp('1 valor distinto', '{n} valores distintos', filas.length)) + '</p><div class="est-detalle-lista' + (junto ? ' dos' : '') + '" tabindex="0">'
       if (junto) {
         var mj = Math.max.apply(null, junto.map(function (f) { return f.porcentaje }))
         var numJunto = puestosDe(junto)
@@ -524,12 +527,15 @@
       }
       capa2.innerHTML = h2
       capa2.querySelector('[data-cerrar]').onclick = cerrar
-      if (nueva) capa2.querySelector('[data-cerrar]').focus()
-      capa2.querySelectorAll('[data-marca]').forEach(function (b) { b.onclick = function () { var m = b.getAttribute('data-marca'); abiertas[m] = !abiertas[m]; pintarDetalle() } })
+      // Al repintar (abrir una marca), el foco sigue en su botón y no se cae a la página de detrás.
+      var enfocar = !nueva && marcaPulsada != null && [].filter.call(capa2.querySelectorAll('[data-marca]'), function (b) { return b.getAttribute('data-marca') === marcaPulsada })[0]
+      marcaPulsada = null
+      ;(enfocar || capa2.querySelector('[data-cerrar]')).focus()
+      capa2.querySelectorAll('[data-marca]').forEach(function (b) { b.onclick = function () { var m = b.getAttribute('data-marca'); abiertas[m] = !abiertas[m]; marcaPulsada = m; pintarDetalle() } })
       capa2.querySelectorAll('[data-filtrar]').forEach(function (b) { b.onclick = function () { estado.filtros[detalle] = b.getAttribute('data-filtrar'); detalle = null; sinAtras(); guardar(); pintar() } })
     }
   }
-  var volverA = null
+  var volverA = null, marcaPulsada = null
   function quitarCapa() {
     detalle = null
     var c = document.querySelector('.est-capa')
@@ -543,7 +549,7 @@
   function conAtras() { if (!(history.state && history.state.estDetalle)) history.pushState({ estDetalle: 1 }, '') }
   function sinAtras() { if (history.state && history.state.estDetalle) history.back() }
   window.addEventListener('popstate', function () { if (detalle) quitarCapa() })
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && detalle) cerrar() })
+  document.addEventListener('keydown', function (e) { if (!detalle) return; if (e.key === 'Escape') cerrar(); else if (window.tabDentro) window.tabDentro(e, document.querySelector('.est-capa')) })
 
   // El número de cada fila: lo empatado lleva el mismo y no se salta ninguno (1, 2, 2, 3), como en GameHub.
   function puestos(filas, valor) {
@@ -569,12 +575,14 @@
   function masUsado(c, filas, color, junto) {
     var top = filas.filter(function (f) { return !sinValor(f.valor) })[0]
     if (!top) return ''
-    var otro = junto && junto.filter(function (f) { return !sinValor(f.valor) })[0]
+    // Lo más común es no tener discos de ese tipo: «Ninguno», no «Cantidad 0 · Tamaño Ninguno».
+    var sinDisco = !!junto && String(top.valor) === '0'
+    var otro = !sinDisco && junto && junto.filter(function (f) { return !sinValor(f.valor) && f.valor !== 'Ninguno' })[0]
     var empatados = filas.filter(function (f) { return f !== top && !sinValor(f.valor) && f.equipos === top.equipos }).length
     return '<button type="button" class="est-linea" data-abrir="' + esc(c) + '" title="' + esc(t('Ver el detalle')) + '">' +
       '<span class="est-linea-cat">' + esc(nombreCategoria(c)) + '</span>' +
-      '<span class="est-linea-valor" title="' + esc(top.valor) + '">' + (otro ? '<small>' + esc(t('Cantidad')) + '</small> ' : '') + nombreHtml(c, top.valor) +
-      (otro ? ' <small class="est-junto">' + esc(t('Tamaño')) + '</small> ' + nombreHtml(JUNTO[c], otro.valor) + ' <small>' + esc(otro.porcentaje) + '%</small>' : '') + '</span>' +
+      '<span class="est-linea-valor" title="' + esc(sinDisco ? t('Ninguno') : top.valor) + '">' + (otro ? '<small>' + esc(t('Cantidad')) + '</small> ' : '') + (sinDisco ? esc(t('Ninguno')) : nombreHtml(c, top.valor)) +
+      (otro ? ' <small class="est-junto">' + esc(t('Tamaño')) + '</small> ' + nombreHtml(JUNTO[c], otro.valor) + ' <small>' + pct(otro.porcentaje) + '</small>' : '') + '</span>' +
       '<span class="est-linea-barra">' + barra(top.porcentaje, colorMarca(c, top.valor) || color) + cifra(top) + '</span>' +
       (empatados ? '<span class="est-linea-nota">' + esc(tp('Empatado con 1 más', 'Empatado con {n} más', empatados)) + '</span>' : '') + '</button>'
   }

@@ -232,6 +232,15 @@
         (i === este ? ' aria-current="true"' : '') + '>' + bandera(i[0]) + i[3] + '</a>'
     }).join('') + '</div></details>'
 
+  // Con una ventanita abierta (Hall of Fame, Estadísticas), el tabulador da la vuelta dentro y no pasa a la página de detrás.
+  window.tabDentro = function (e, capa) {
+    if (e.key !== 'Tab' || !capa) return
+    var l = [].filter.call(capa.querySelectorAll('a[href], button, input, select, [tabindex]'), function (x) { return !x.disabled && x.tabIndex >= 0 && x.getClientRects().length })
+    if (!l.length) return
+    var a = document.activeElement, i = l.indexOf(a)
+    if (i < 0 || (e.shiftKey ? i === 0 : i === l.length - 1)) { e.preventDefault(); l[e.shiftKey ? l.length - 1 : 0].focus() }
+  }
+
   var cabecera = document.querySelector('[data-cabecera]')
   if (cabecera) {
     cabecera.outerHTML =
@@ -297,6 +306,10 @@
       if (abiertoAlgo()) cerrarTodo()
     })
     window.addEventListener('pageshow', function () { irA = null; if (abiertoAlgo()) cerrarTodo() })
+    // Con teclado: Esc cierra el menú ☰ (si dentro hay un desplegable abierto, primero ese).
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && cab.classList.contains('abierta') && !funciones.open && !selector.open) { boton.click(); boton.focus() }
+    }, true)
     // Con teclado: Esc cierra el desplegable abierto (y vuelve a su botón) y salir de él con Tab también lo cierra.
     ;[funciones, selector].forEach(function (d) {
       d.addEventListener('keydown', function (e) {
@@ -600,13 +613,13 @@
   else clips()
   // Cifras de la portada (10-11-2026): las publica Control Hub con cada BD en bd/cifras.json. Sin el archivo, no sale.
   var CIFRAS = {
-    es: ['Instalaciones totales de Arlequin {n}', 'Instalaciones nuevas últimos 30 días {n}', 'Usuarios activos últimos 30 días {n}', '{n} H jugadas usando Arlequin', '{n} juegos en la base de datos'],
-    en: ['Total Arlequin installs {n}', 'New installs in the last 30 days {n}', 'Active users in the last 30 days {n}', '{n} H played using Arlequin', '{n} games in the database'],
+    es: ['Instalaciones totales de Arlequin {n}', 'Instalaciones nuevas últimos 30 días {n}', 'Usuarios activos últimos 30 días {n}', '{n} h jugadas usando Arlequin', '{n} juegos en la base de datos'],
+    en: ['Total Arlequin installs {n}', 'New installs in the last 30 days {n}', 'Active users in the last 30 days {n}', '{n} h played using Arlequin', '{n} games in the database'],
     'zh-CN': ['Arlequin 总安装量 {n}', '最近 30 天新增安装 {n}', '最近 30 天活跃用户 {n}', '使用 Arlequin 游玩了 {n} 小时', '数据库中有 {n} 款游戏'],
     ru: ['Всего установок Arlequin {n}', 'Новых установок за 30 дней {n}', 'Активных пользователей за 30 дней {n}', '{n} ч игры с Arlequin', '{n} игр в базе данных'],
-    'pt-BR': ['Instalações totais do Arlequin {n}', 'Novas instalações nos últimos 30 dias {n}', 'Usuários ativos nos últimos 30 dias {n}', '{n} H jogadas usando o Arlequin', '{n} jogos no banco de dados'],
+    'pt-BR': ['Instalações totais do Arlequin {n}', 'Novas instalações nos últimos 30 dias {n}', 'Usuários ativos nos últimos 30 dias {n}', '{n} h jogadas usando o Arlequin', '{n} jogos no banco de dados'],
     de: ['Arlequin-Installationen gesamt {n}', 'Neue Installationen der letzten 30 Tage {n}', 'Aktive Nutzer der letzten 30 Tage {n}', '{n} Std. gespielt mit Arlequin', '{n} Spiele in der Datenbank'],
-    fr: ['Installations totales d’Arlequin {n}', 'Nouvelles installations ces 30 derniers jours {n}', 'Utilisateurs actifs ces 30 derniers jours {n}', '{n} H de jeu avec Arlequin', '{n} jeux dans la base de données'],
+    fr: ['Installations totales d’Arlequin {n}', 'Nouvelles installations ces 30 derniers jours {n}', 'Utilisateurs actifs ces 30 derniers jours {n}', '{n} h de jeu avec Arlequin', '{n} jeux dans la base de données'],
     it: ['Installazioni totali di Arlequin {n}', 'Nuove installazioni ultimi 30 giorni {n}', 'Utenti attivi ultimi 30 giorni {n}', '{n} ore giocate usando Arlequin', '{n} giochi nel database'],
     ja: ['Arlequin 総インストール数 {n}', '直近30日の新規インストール {n}', '直近30日のアクティブユーザー {n}', 'Arlequin を使って {n} 時間プレイ', 'データベースに {n} 本のゲーム'],
     pl: ['Łączna liczba instalacji Arlequin {n}', 'Nowe instalacje z ostatnich 30 dni {n}', 'Aktywni użytkownicy z ostatnich 30 dni {n}', '{n} godz. gry z Arlequinem', '{n} gier w bazie danych'],

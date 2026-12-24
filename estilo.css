@@ -161,7 +161,7 @@ a.funcion { transition: transform .15s, box-shadow .15s; }
 a.funcion:hover { transform: translateY(-3px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 50%, transparent), 0 0 30px -12px var(--c); }
 .funcion .icono { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; font-size: 20px; margin-bottom: 12px;
   background: color-mix(in srgb, var(--c) 16%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 45%, transparent), 0 0 24px -8px var(--c); }
-.funcion h3 { margin: 0 0 6px; font-size: 17px; }
+.funcion h2, .funcion h3 { margin: 0 0 6px; font-size: 17px; letter-spacing: normal; line-height: 1.6; }
 .funcion p { margin: 0; color: var(--tenue); font-size: 14.5px; }
 .funcion .mas { display: inline-block; margin-top: 10px; font-size: 13px; font-weight: 700; color: var(--c); }
 
@@ -174,7 +174,7 @@ a.funcion:hover { transform: translateY(-3px); box-shadow: inset 0 0 0 1px color
 /* Free / Pro */
 .planes { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
 .plan { padding: 24px; }
-.plan h3 { margin: 0 0 4px; font-size: 26px; }
+.plan h2 { margin: 0 0 4px; font-size: 26px; line-height: 1; }
 .plan ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 8px; }
 .plan li { display: flex; gap: 10px; font-size: 14.5px; }
 .plan li::before { content: "✓"; color: var(--c); font-weight: 800; }
@@ -197,7 +197,7 @@ details p { color: var(--tenue); margin: 10px 0 0; font-size: 14.5px; }
 .barra { height: 5px; border-radius: 3px; margin: 64px 0 22px; background: linear-gradient(90deg, #ff3b3b, #ff9000, #ffd23f, #2ee6a0, #1de9d0, #3d9bff, #b06bff, #ff5fb8); }
 .pie-web { color: var(--tenue); font-size: 13.5px; display: flex; flex-wrap: wrap; align-items: center; gap: 18px; padding-bottom: 40px; }
 .pie-web .logo { font-size: 16px; margin-right: auto; }
-.pie-web a { text-decoration: none; } .pie-web a:hover { color: var(--texto); }
+.pie-web a { text-decoration: none; display: inline-block; padding: 3px 0; } .pie-web a:hover { color: var(--texto); }
 .pie-web .discord { color: #8b95ff; font-weight: 800; }
 
 /* ---- Comparativa y pros/contras ---------------------------------------------- */
@@ -264,6 +264,7 @@ details p { color: var(--tenue); margin: 10px 0 0; font-size: 14.5px; }
 
 /* ---- Novedades ----------------------------------------------------------------- */
 .version-publicada { padding: 22px 24px; margin-bottom: 12px; }
+.titulo-version { letter-spacing: normal; line-height: 1.6; }
 .version-publicada h3 { margin: 0; font-size: 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .version-publicada .fecha { color: var(--tenue); font-size: 13.5px; font-weight: 600; }
 .version-publicada .notas { margin: 12px 0 0; color: #c9cfe3; font-size: 15px; white-space: pre-line; }
@@ -272,6 +273,7 @@ details p { color: var(--tenue); margin: 10px 0 0; font-size: 14.5px; }
 .legal { max-width: 860px; padding-top: 44px; }
 .legal h1 { font-size: clamp(30px, 5vw, 44px); letter-spacing: -.02em; line-height: 1.15; margin: 0 0 6px; }
 .legal .fecha { color: var(--tenue); margin: 0 0 28px; }
+.legal h2[id], .legal h3[id] { scroll-margin-top: 80px; } /* al llegar por un enlace (#steam), la barra no tapa el titulo */
 .legal h2 { font-size: 21px; margin: 38px 0 10px; padding-top: 18px; border-top: 1px solid var(--borde); }
 .legal ul { padding-left: 22px; } .legal li { margin: 6px 0; }
 .legal p, .legal li { color: #d3d9ec; }
@@ -359,7 +361,8 @@ details p { color: var(--tenue); margin: 10px 0 0; font-size: 14.5px; }
 
 /* Hall of Fame: la ventana de una prueba y la comparación (hasta 4). */
 .hall-lista li[data-pos] { cursor: pointer; transition: background .15s; }
-.hall-lista li[data-pos]:hover, .hall-lista li[data-pos]:focus-visible { background: rgb(255 255 255 / .06); outline: none; }
+.hall-lista li[data-pos]:hover, .hall-lista li[data-pos]:focus-visible { background: rgb(255 255 255 / .06); }
+.hall-lista li[data-pos]:focus-visible { outline: 2px solid var(--amarillo); outline-offset: -2px; border-radius: 10px; }
 .hall-capa { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 20px; background: rgb(7 8 15 / .8); backdrop-filter: blur(3px); }
 .hall-capa-caja { width: min(1100px, 100%); max-height: calc(100vh - 40px); display: flex; flex-direction: column; padding: 18px 20px; background: #0d1020; }
 .hall-capa-cabeza { display: flex; align-items: center; justify-content: space-between; font-size: 18px; }
@@ -411,12 +414,12 @@ details p { color: var(--tenue); margin: 10px 0 0; font-size: 14.5px; }
 .est-top-col { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
 .est-caja { padding: 12px; border-radius: 16px; }
 .est-seccion { margin: 0 10px 4px; font-size: 12.5px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
-.est-grupo-top { margin: 8px 10px 2px; font-size: 11px; font-weight: 700; color: rgb(138 147 178 / .75); }
+.est-grupo-top { margin: 8px 10px 2px; font-size: 11px; font-weight: 700; color: var(--tenue); }
 .est-linea { width: 100%; display: grid; grid-template-columns: minmax(0, 12rem) minmax(0, 1fr) 8rem; align-items: center; gap: 2px 12px; padding: 7px 10px; border-radius: 11px;
   border: 0; background: none; font: inherit; color: var(--texto); text-align: left; cursor: pointer; }
 .est-linea:hover { background: rgb(255 255 255 / .05); }
-.est-linea-cat { font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--tenue); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.est-linea-valor { font-size: 14px; font-weight: 800; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.est-linea-cat { font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--tenue); overflow-wrap: anywhere; }
+.est-linea-valor { font-size: 14px; line-height: 1.35; font-weight: 800; color: #fff; overflow-wrap: anywhere; }
 .est-linea-valor small { font-size: 10.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--tenue); }
 .est-linea-valor .est-junto { margin-left: 12px; }
 .est-linea-barra { display: flex; align-items: center; gap: 8px; }

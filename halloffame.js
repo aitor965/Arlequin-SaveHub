@@ -1102,7 +1102,7 @@
     if (volverA && volverA.focus && document.contains(volverA)) volverA.focus()
     volverA = null
   }
-  function teclaCapa(e) { if (e.key === 'Escape') cerrar() }
+  function teclaCapa(e) { if (e.key === 'Escape') cerrar(); else if (window.tabDentro) window.tabDentro(e, capa) }
   var COLORES = ['#ffd23f', '#1de9d0', '#ff5fb8', '#b06bff']
   function decimales(v) { return Math.abs(v) >= 100 ? 0 : Math.abs(v) >= 10 ? 1 : 2 }
   var nf = function (v) { return new Intl.NumberFormat(lang, { maximumFractionDigits: decimales(v) }).format(v) }
@@ -1135,7 +1135,7 @@
       h += '<div class="hall-capa-elegir"><input type="search" data-buscar aria-label="' + esc(N.buscar) + '" placeholder="' + esc(N.buscar) + '" value="' + esc(busqueda) + '"><div class="hall-capa-opciones">' +
         listaOpciones() + '</div></div>'
     }
-    h += '<div class="hall-capa-tabla"><div class="hall-capa-rejilla" style="grid-template-columns:' + plantilla + '"><span></span>' +
+    h += '<div class="hall-capa-tabla" tabindex="0"><div class="hall-capa-rejilla" style="grid-template-columns:' + plantilla + '"><span></span>' +
       comparando.map(function (f, i) {
         return '<div class="hall-capa-col" style="--c:' + COLORES[i] + '"><b>' + (f.nickname ? esc(f.nickname) : '<i>' + T.anonimo + '</i>') + '</b>' +
           (comparando.length > 1 ? '<button type="button" data-quitar-col="' + i + '" title="' + N.quitar + '">✕</button>' : '') +
@@ -1168,7 +1168,6 @@
       })
     })
     h += '</div></div></div>'
-    var nueva = !capa
     if (!capa) {
       volverA = document.activeElement
       capa = document.createElement('div')
@@ -1179,7 +1178,8 @@
     }
     capa.innerHTML = h
     capa.querySelector('[data-cerrar]').onclick = cerrar
-    if (nueva) capa.querySelector('[data-cerrar]').focus()
+    // También al repintar (añadir o quitar uno): si no, el foco se cae a la página de detrás.
+    capa.querySelector('[data-cerrar]').focus()
     var an = capa.querySelector('[data-anadir]')
     if (an) an.onclick = function () { eligiendo = !eligiendo; pintarCapa(); var b = capa.querySelector('[data-buscar]'); if (b) b.focus() }
     var bu = capa.querySelector('[data-buscar]')

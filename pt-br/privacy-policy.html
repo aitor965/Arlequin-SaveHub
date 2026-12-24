@@ -42,10 +42,10 @@
 
 <main class="contenedor legal">
   <h1>Política de privacidade</h1>
-  <p class="fecha">Última atualização: 23 de dezembro de 2026 · Aplica-se ao Arlequin GameHub (incluindo o SaveHub, sua parte de backup de saves) · Esta é uma tradução da <a href="../privacy-policy.html">versão em espanhol</a>, que prevalece em caso de dúvida.</p>
+  <p class="fecha">Última atualização: 24 de dezembro de 2026 · Aplica-se ao Arlequin GameHub (incluindo o SaveHub, sua parte de backup de saves) · Esta é uma tradução da <a href="../privacy-policy.html">versão em espanhol</a>, que prevalece em caso de dúvida.</p>
 
   <div class="caja">
-    <strong>Em resumo:</strong> o Arlequin GameHub roda no seu PC. Não precisa de conta, não mostra anúncios e seus saves ficam no seu computador, a não ser que você decida enviar backups para a sua própria conta do Google Drive, OneDrive ou Dropbox. Na primeira vez que você abre, ele oferece o <b>Ajude a melhorar o Arlequin</b>, que compartilha de forma anônima caminhos de saves, o hardware do computador, os minutos jogados a cada dia (com o jogo e o .exe de cada sessão) e, se você ativar, o FPS das suas sessões (seção 3). Você responde com um Sim ou um Não (nada vem escolhido de antemão) e pode mudar depois em Opções. Só a contagem de uso e os minutos jogados são sempre enviados (seção 3.3).
+    <strong>Em resumo:</strong> o Arlequin GameHub roda no seu PC. Não precisa de conta, não mostra anúncios e seus saves ficam no seu computador, a não ser que você decida enviar backups para a sua própria conta do Google Drive, OneDrive ou Dropbox. Na primeira vez que você abre, ele oferece o <b>Ajude a melhorar o Arlequin</b>, que compartilha de forma anônima caminhos de saves, o hardware do computador, os minutos jogados a cada dia (com o jogo e o .exe de cada sessão) e, se você ativar, o FPS das suas sessões (seção 3). Você responde com um Sim ou um Não (nada vem escolhido de antemão) e pode mudar depois em Opções. Sempre são enviados só a contagem de uso e os minutos jogados (seção 3.3) e, se houver Steam no PC, o SteamID da conta ativa (seção 2.2).
   </div>
 
   <h2>1. Quem é o responsável</h2>
@@ -61,32 +61,34 @@
     <li>Se você instalar o <b>serviço de sensores</b> do GameHub: enquanto você joga, quais pastas, arquivos e chaves do registro o próprio jogo escreve (só os nomes, nunca o conteúdo), para saber onde ele guarda saves e configurações. Ele não olha outros programas nem outros usuários do computador.</li>
     <li>As imagens que você escolhe como capa de um jogo, copiadas para a pasta de dados do GameHub.</li>
     <li>As especificações do seu computador (seção 3.2), para o filtro <b>Roda no meu PC</b> e a seção Seu PC.</li>
-    <li>Configurações, caches e logs, na pasta de dados do GameHub (<code>%APPDATA%\com.arlequin.gamehub</code>; abre em <b>Opções → Privacidade e dados → Seus dados</b>).</li>
+    <li>Configurações, caches e logs, na pasta de dados do GameHub (<code>%APPDATA%\com.arlequin.gamehub</code>; Linux: <code>~/.local/share/com.arlequin.gamehub</code>; abre em <b>Opções → Privacidade e dados → Seus dados</b>).</li>
   </ul>
-  <p>Nada disso é enviado ao desenvolvedor nem a nenhum servidor do projeto, exceto o descrito na seção 3 se você tiver <b>Ajude a melhorar o Arlequin</b> ativado. Só a contagem de uso e os minutos jogados são sempre enviados (seção 3.3).</p>
+  <p>Nada disso é enviado ao desenvolvedor nem a nenhum servidor do projeto, exceto o descrito na seção 3 se você tiver <b>Ajude a melhorar o Arlequin</b> ativado. Sempre são enviados só a contagem de uso e os minutos jogados (seção 3.3) e, se houver Steam no PC, o SteamID da conta ativa (seção 2.2).</p>
 
   <h2>2.1 Conexões à internet</h2>
   <table>
     <thead><tr><th>Serviço</th><th>Quando</th><th>O que é enviado</th></tr></thead>
     <tbody>
-      <tr><td>arlequingamehub.com, arlequinsavehub.com e GitHub</td><td>Ao procurar atualizações (ao iniciar e a cada 6 horas, nunca com um jogo aberto) e ao baixar os dados da comunidade (caminhos de saves, classificação de jogos, estatísticas e códigos de teste revogados): primeiro do arlequinsavehub.com (servido pela Cloudflare) e, como reserva, do GitHub. Quando você ativa a medição de FPS, o PresentMon é baixado (e, no Linux, ao baixar o GE-Proton no ProtonHub, essa versão também) das páginas oficiais deles no GitHub. De lá também são baixados a ferramenta adb, ao instalar o app da TV pelo TVHub, e, no Windows, o modelo da remoção de ruído «Avançada» do ReplayHub.</td>
+      <tr><td>arlequingamehub.com, arlequinsavehub.com e GitHub</td><td>Ao procurar atualizações (ao iniciar e a cada 30 minutos, nunca com um jogo aberto; instalado pela Microsoft Store, as versões novas são consultadas na própria Store ao iniciar e uma vez por dia) e ao baixar os dados da comunidade (caminhos de saves, classificação de jogos, estatísticas e códigos de teste revogados): primeiro do arlequingamehub.com (servido pela Cloudflare) e, como reserva, do GitHub e do Supabase. Quando você ativa a medição de FPS, o PresentMon é baixado (e, no Linux, ao baixar o GE-Proton no ProtonHub, essa versão também) das páginas oficiais deles no GitHub. De lá também são baixados a ferramenta adb, ao instalar o app da TV pelo TVHub, e, no Windows, o modelo da remoção de ruído «Avançada» do ReplayHub.</td>
         <td>Uma solicitação de download normal. A Cloudflare e o GitHub podem ver seu endereço IP conforme as próprias políticas de privacidade.</td></tr>
-      <tr><td>Loja da Steam</td><td>Para mostrar capas, páginas e requisitos dos jogos.</td>
+      <tr><td>Loja da Steam</td><td>Para mostrar capas, páginas e requisitos dos jogos, suas DLCs e os jogos parecidos.</td>
         <td>O ID ou o nome do jogo consultado.</td></tr>
       <tr><td>Loja da Epic Games</td><td>Para mostrar as capas dos seus jogos da Epic e, dos jogos que não estão na loja da Steam, a descrição, as capturas, os vídeos e os requisitos. Também os vídeos dos que não têm nenhum na Steam.</td>
         <td>O nome do jogo ou o identificador dele na Epic. Nada seu é enviado; esse site pode ver seu endereço IP.</td></tr>
-      <tr><td>GOG</td><td>Com jogos da GOG instalados, para saber quais pastas de saves a nuvem deles guarda. Também para os requisitos dos jogos que não os têm na Steam.</td>
+      <tr><td>GOG</td><td>Com jogos da GOG instalados, para saber quais pastas de saves a nuvem deles guarda. Também para os requisitos dos jogos que não os têm na Steam e para as DLCs dos seus jogos da GOG.</td>
         <td>O nome ou o identificador do jogo na GOG. Nada seu é enviado; esse site pode ver seu endereço IP.</td></tr>
       <tr><td>Microsoft Store</td><td>Para os requisitos dos seus jogos do app Xbox.</td>
         <td>O identificador do jogo. Nada seu é enviado; esse site pode ver seu endereço IP.</td></tr>
       <tr><td>Internet Archive (web.archive.org)</td><td>Só para jogos que a Steam retirou: a página deles (descrição, estúdio, data, idiomas e capturas) e, se não aparecem em outras lojas, os requisitos.</td>
         <td>O número do jogo na Steam. Nada seu é enviado; esse site pode ver seu endereço IP.</td></tr>
+      <tr><td>Ubisoft, EA, Battle.net e GOG (seus launchers no Linux)</td><td>Só no Linux e só se você pressionar <b>Instalar</b> em um desses launchers dentro do GameHub.</td>
+        <td>Uma solicitação normal de download do instalador oficial; o servidor dessa loja pode ver seu endereço IP.</td></tr>
       <tr><td>Imagens dos jogos grátis (LootHub)</td><td>Ao abrir o GameHub e a cada 4 horas, para guardar a capa e o fundo dos jogos grátis da lista (da loja da Steam ou do endereço que a lista indica: lojas como Epic, GOG ou itch.io, ou GamerPower). Dos jogos da Epic, também as capturas e os vídeos e, se não estiverem na Steam, a descrição e os requisitos. Ao abrir um jogo da lista, é pedido o que faltar e, se a Steam não tiver vídeos, eles são pedidos à Epic (a Epic só recebe o identificador ou o nome do jogo).</td>
         <td>Uma solicitação de download normal; esses sites podem ver seu endereço IP. O GameHub não resgata jogos nem envia nada às lojas.</td></tr>
       <tr><td>Lojas Steam, GOG, Epic Games e Microsoft Store (ShopHub)</td><td>Só ao usar o <b>ShopHub</b>. Com os avisos da lista de desejos ativados, também a cada 6 horas com o GameHub aberto, para ver se os jogos da sua lista baixaram de preço, já têm preço ou já foram lançados.</td>
         <td>As buscas, filtros e jogos que você vê, para trazer preços, imagens e páginas da loja. Para sua lista de desejos da Steam, o SteamID da conta Steam ativa (só funciona se seu perfil for público). Sua lista de desejos do Arlequin fica só no seu PC.</td></tr>
-      <tr><td>SteamGridDB (capas e fundos)</td><td>Só se você pressionar as setas da capa ou do fundo na página de um jogo.</td>
-        <td>O ID da Steam ou o nome do jogo, para um servidor do Arlequin na Cloudflare, que pede as imagens à SteamGridDB; nada é guardado. As imagens são baixadas diretamente da SteamGridDB, que pode ver seu endereço IP.</td></tr>
+      <tr><td>SteamGridDB (capas e fundos)</td><td>Ao pressionar as setas da capa ou do fundo na página de um jogo e também sozinho, sem pressionar nada, quando falta a capa vertical ou o fundo a um jogo que aparece no GameHub (também no FixHub).</td>
+        <td>O nome do jogo e, se for da Steam, o ID dele, para um servidor do Arlequin na Cloudflare, que pede as imagens à SteamGridDB; nada é guardado. As imagens são baixadas diretamente da SteamGridDB, que pode ver seu endereço IP.</td></tr>
       <tr><td>CheapShark (ShopHub)</td><td>Só ao abrir a página de um jogo no <b>ShopHub</b>.</td>
         <td>O número da Steam ou o nome do jogo que você está vendo, para buscar preços de outras lojas oficiais de chaves. Nada seu é enviado; esse site pode ver seu endereço IP.</td></tr>
       <tr><td>Instant Gaming (ShopHub)</td><td>Só se você clicar em <b>Ver preço</b> na linha “Instant Gaming · Patrocinado” da página de um jogo no <b>ShopHub</b>.</td>
@@ -117,17 +119,22 @@
         <td>Os backups de saves que você envia e o índice de sincronização (seções 4 a 6). Se você enviar um clipe pelo ReplayHub, esse vídeo vai para a pasta Clips dessa nuvem; no Google Drive, fica visível para quem tiver o link.</td></tr>
       <tr><td>Discord, Steam (chat)</td><td>Só se você abrir o Chat do GameHub.</td>
         <td>Os sites oficiais do Discord e da Steam são carregados e você entra neles: o GameHub não vê nem guarda sua senha. As sessões ficam no seu PC, como num navegador.</td></tr>
+      <tr><td>Google Apps Script (seus jogos da Steam)</td><td>Sempre que houver uma conta da Steam no PC, mesmo com <b>Ajude a melhorar o Arlequin</b> desativado: ao abrir o GameHub, no máximo uma vez por dia (a cada 6 horas enquanto não houver resposta).</td>
+        <td>O SteamID da conta Steam ativa. Voltam os números e os nomes dos jogos dela (seção 2.2).</td></tr>
       <tr><td>Google Apps Script (projeto)</td><td>Só com <b>Ajude a melhorar o Arlequin</b> ativado.</td>
         <td>Os dados anônimos da seção 3.</td></tr>
-      <tr><td>Supabase (projeto)</td><td>Com <b>Ajude a melhorar o Arlequin</b> ativado (os envios da seção 3 e os relatórios de falhas da 3.7; com ele desativado, só o relatório da janela que você aceitar enviar); ao enviar uma sugestão (3.8); ao abrir o GameHub e a cada 6 horas, para ler os avisos e configurações do projeto; ao abrir o Hall da Fama, para lê-lo atualizado; e ao começar uma partida do AimHub com o AimHub compartilhado, para pedir o ticket dela (3.5.1); e ao abrir o GameHub, ao abrir o LootHub e a cada 4 horas, para ler a lista de jogos grátis.</td>
+      <tr><td>Supabase (projeto)</td><td>Com <b>Ajude a melhorar o Arlequin</b> ativado (os envios da seção 3 e os relatórios de falhas da 3.7; com ele desativado, só o relatório da janela que você aceitar enviar); ao enviar uma sugestão (3.8); ao abrir o GameHub e a cada 6 horas, para ler os avisos e configurações do projeto; ao abrir o Hall da Fama, para lê-lo atualizado; e ao começar uma partida do AimHub com o AimHub compartilhado, para pedir o ticket dela (3.5.1); e ao abrir o GameHub, ao abrir o LootHub e a cada 4 horas, para ler a lista de jogos grátis; e, no Windows, a cada 12 horas, para ler quais são os últimos drivers da NVIDIA e da AMD.</td>
         <td>O que essas seções descrevem. As leituras são uma solicitação normal: o Supabase pode ver seu endereço IP conforme a própria política de privacidade.</td></tr>
     </tbody>
   </table>
   <p>Alguns recursos conversam só com programas do seu próprio PC, sem passar pela internet: o <b>status do Discord</b> (mostra aos seus amigos do Discord "Arlequin GameHub" e o jogo que você está jogando; desliga em <b>Opções → Ao jogar</b>) e o <b>TeamSpeak</b> (lê o servidor, o canal e as mensagens do TeamSpeak que você já tem aberto).</p>
   <p>O <b>HUD</b> também conversa só com o seu PC: lê os contadores de desempenho do Windows e, se você os tiver abertos, os sensores compartilhados pelo <b>HWiNFO</b> (memória compartilhada), <b>LibreHardwareMonitor</b> (o servidor web dele no seu próprio computador, <code>127.0.0.1:8085</code>) ou <b>MSI Afterburner</b> (memória compartilhada). Essas leituras só servem para mostrá-las na tela e para o aviso do conector da placa de vídeo: não são guardadas nem enviadas. O HUD, a mira e suas configurações ficam na pasta de dados do GameHub.</p>
 
+  <h2 id="steam">2.2 Jogos da Steam na sua conta</h2>
+  <p>A Steam guarda no PC os jogos de todas as contas que entraram nele e os da sua Família Steam, sem dizer de quem são. Para diferenciá-los, o GameHub envia o <b>SteamID da conta Steam ativa</b> para o meu serviço (Google Apps Script), que pergunta à Steam quais jogos essa conta tem e devolve os números e os nomes desses jogos. Não guardo a resposta em lugar nenhum, e o SteamID só é lembrado por no máximo uma hora, para limitar as consultas; seu GameHub guarda a lista no PC. Isso é feito sempre que houver uma conta da Steam no PC, mesmo com <b>Ajude a melhorar o Arlequin</b> desativado, porque a biblioteca precisa: no máximo uma vez por dia (a cada 6 horas enquanto não houver resposta). Só funciona se os detalhes dos jogos estiverem públicos no seu perfil da Steam.</p>
+
   <h2 id="ayuda">3. Ajude a melhorar o Arlequin (opcional)</h2>
-  <p>Você é perguntado no final da janela de boas-vindas, com um <b>Sim</b> ou um <b>Não</b> (nada vem escolhido de antemão), e pode ligar ou desligar quando quiser em <b>Opções → Privacidade e dados</b>. Nada é enviado antes de você ver essa janela. Nessa mesma página você pode escolher um por um o que compartilha (seção 3.3).</p>
+  <p>Você é perguntado no final da janela de boas-vindas, com um <b>Sim</b> ou um <b>Não</b> (nada vem escolhido de antemão), e pode ligar ou desligar quando quiser em <b>Opções → Privacidade e dados</b>. Nada desta seção é enviado antes de você ver essa janela. Nessa mesma página você pode escolher um por um o que compartilha (seção 3.3).</p>
 
   <h3 id="rutas">3.1 Caminhos de saves</h3>
   <p>O GameHub envia de forma anônima o que aprendeu e o banco de dados do Arlequin ainda não sabe, para comparar com o que outros computadores enviam e ampliar esse banco:</p>
@@ -144,7 +151,6 @@
   <p>O conteúdo de um save nunca é enviado. É enviado no máximo uma vez por hora e só se houver algo novo.</p>
   <p><b>Catálogo de jogos:</b> para reconhecer jogos em outros computadores (por exemplo, um instalado numa pasta onde a loja não o registrou), o GameHub também envia o <b>nome, loja, ID na loja, nome da pasta de instalação e nome do executável</b> dos jogos das suas lojas, instalados ou não, e as <b>pastas de saves que a Steam Cloud e a Epic informam</b> para esses jogos (como modelo com curingas, nunca com seu nome de usuário). Vai <b>separado</b> do resto: cada envio leva um identificador aleatório novo, não o da sua instalação. Só sai se você tiver ativada a métrica “Caminhos de saves e configurações”. Só é enviado o que o banco ainda não tem e não foi enviado antes, no máximo a cada 5 dias ou quando você clica em Atualizar, e nunca com um jogo aberto. Mesmo assim, ele não é totalmente anônimo: sai da sua própria conexão (o servidor vê o seu endereço IP, como em qualquer envio) e uma lista completa de jogos pode acabar identificando uma pessoa. Por isso ele não leva nem o identificador da sua instalação nem o ID deste computador, e sai em um horário aleatório, entre 10 minutos e 2 horas depois, não logo após o envio normal.</p>
   <p><b>Jogos de console (EmuHub):</b> dos jogos de console do EmuHub que o GameHub reconhece pelo número de série ou pela impressão digital e que têm nome oficial, também são enviados o <b>console, o número de série (ou a impressão digital), a região e o nome oficial</b>. Nunca o caminho nem o nome do arquivo, nem pastas de saves nem FPS.</p>
-  <p><b>Jogos da Steam na sua conta:</b> a Steam guarda no PC os jogos de todas as contas que entraram nele e os da sua Família Steam, sem dizer de quem são. Para diferenciá-los, o GameHub envia o <b>SteamID da conta Steam ativa</b> para o meu serviço (Google Apps Script), que pergunta à Steam quais jogos essa conta tem e devolve só a lista de números dos jogos. Nem o SteamID nem a resposta ficam guardados em nada meu; seu GameHub guarda a lista no PC por um dia. Só funciona se os detalhes dos jogos estiverem públicos no seu perfil da Steam.</p>
   <p><b>Jogos encontrados enquanto você joga:</b> se você abrir um programa que não está na sua biblioteca e parece um jogo, o GameHub o reconhece no seu computador (pelo executável ou pela pasta) ou pergunta, ao fechar, se é um jogo. Isso acontece só no seu PC; se você adicionar, ele é tratado como qualquer outro jogo da biblioteca.</p>
 
   <h3 id="hardware">3.2 O hardware do seu computador e FPS</h3>
@@ -268,7 +274,7 @@
     <li>No GameHub, <strong>SaveHub → Nuvem → Desconectar</strong>: apaga o token do seu PC.</li>
     <li>Você pode revogar o acesso quando quiser: Google em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, Microsoft em <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a> e Dropbox em <a href="https://www.dropbox.com/account/connected_apps">dropbox.com/account/connected_apps</a>.</li>
     <li>Os backups que você enviou ficam na sua nuvem até você apagá-los.</li>
-    <li>Para apagar todos os dados locais, desinstale o GameHub, apague a pasta de dados dele (<code>%APPDATA%\com.arlequin.gamehub</code>) e sua pasta de backups.</li>
+    <li>Para apagar todos os dados locais, desinstale o GameHub, apague a pasta de dados dele (<code>%APPDATA%\com.arlequin.gamehub</code>; Linux: <code>~/.local/share/com.arlequin.gamehub</code>) e sua pasta de backups.</li>
     <li>Para apagar o que você compartilhou com o Ajude a melhorar o Arlequin, siga a seção 3.4.</li>
   </ul>
 

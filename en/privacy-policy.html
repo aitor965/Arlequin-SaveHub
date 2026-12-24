@@ -42,14 +42,14 @@
 
 <main class="contenedor legal">
   <h1>Privacy policy</h1>
-  <p class="fecha">Last updated: 23 December 2026 · Applies to Arlequin GameHub (including SaveHub, its save backup part) · This is a translation of the <a href="../privacy-policy.html">Spanish version</a>, which prevails in case of doubt.</p>
+  <p class="fecha">Last updated: 24 December 2026 · Applies to Arlequin GameHub (including SaveHub, its save backup part) · This is a translation of the <a href="../privacy-policy.html">Spanish version</a>, which prevails in case of doubt.</p>
 
   <div class="caja">
     <strong>In short:</strong> Arlequin GameHub runs on your PC. It doesn't need an account, doesn't show ads and your
     saves stay on your computer, unless you decide to upload backups to your own Google Drive, OneDrive or Dropbox
     account. The first time you open it you're offered <b>Help improve Arlequin</b>, which anonymously shares save paths,
     the computer's hardware, the minutes played each day (with the game and the .exe of each session) and, if you turn it on, your sessions' FPS (section 3). You're asked with a Yes or a No
-    (nothing is chosen in advance) and you can change it later in Options. Only the usage count and the minutes played are always sent (section 3.3).
+    (nothing is chosen in advance) and you can change it later in Options. The only things always sent are the usage count and the minutes played (section 3.3) and, if Steam is on the PC, the SteamID of the active account (section 2.2).
   </div>
 
   <h2>1. Who is responsible</h2>
@@ -75,35 +75,37 @@
     <li>The images you choose as a game's cover, copied into GameHub's data folder.</li>
     <li>Your computer's specifications (section 3.2), for the <b>Runs on my PC</b> filter and the Your PC section.</li>
     <li>Settings, caches and logs, in GameHub's data folder
-      (<code>%APPDATA%\com.arlequin.gamehub</code>; it opens from <b>Options → Privacy and data → Your data</b>).</li>
+      (<code>%APPDATA%\com.arlequin.gamehub</code>; Linux: <code>~/.local/share/com.arlequin.gamehub</code>; it opens from <b>Options → Privacy and data → Your data</b>).</li>
   </ul>
   <p>None of this is sent to the developer or to any project server, except what's described in section 3 if you have
-  <b>Help improve Arlequin</b> turned on. Only the usage count and the minutes played are always sent (section 3.3).</p>
+  <b>Help improve Arlequin</b> turned on. The only things always sent are the usage count and the minutes played (section 3.3) and, if Steam is on the PC, the SteamID of the active account (section 2.2).</p>
 
   <h2>2.1 Internet connections</h2>
   <table>
     <thead><tr><th>Service</th><th>When</th><th>What is sent</th></tr></thead>
     <tbody>
-      <tr><td>arlequingamehub.com, arlequinsavehub.com and GitHub</td><td>When checking for updates (at startup and every 6 hours, never with a game open) and when
-        downloading the community data (save paths, game classification, statistics and revoked test codes): first from arlequinsavehub.com (served by Cloudflare) and, as a fallback, from GitHub. When
+      <tr><td>arlequingamehub.com, arlequinsavehub.com and GitHub</td><td>When checking for updates (at startup and every 30 minutes, never with a game open; when installed from the Microsoft Store, the Store is asked about new versions at startup and once a day) and when
+        downloading the community data (save paths, game classification, statistics and revoked test codes): first from arlequingamehub.com (served by Cloudflare) and, as a fallback, from GitHub and Supabase. When
         you turn on FPS measuring, PresentMon is downloaded (and, on Linux, when you download GE-Proton in ProtonHub, that version too) from their official pages on GitHub. The adb tool (when you install the TV app from TVHub) and, on Windows, the model for ReplayHub's “Advanced” noise removal are also downloaded from there.</td>
         <td>A normal download request. Cloudflare and GitHub may see your IP address under their own privacy policies.</td></tr>
-      <tr><td>Steam store</td><td>To show games' covers, pages and requirements.</td>
+      <tr><td>Steam store</td><td>To show games' covers, pages and requirements, their DLC and similar games.</td>
         <td>The ID or name of the game being looked up.</td></tr>
       <tr><td>Epic Games store</td><td>To show the covers of your Epic games and, for games that are not in the Steam store, the description, screenshots, videos and requirements. Also the videos of games that have none on Steam.</td>
         <td>The name of the game or its Epic identifier. Nothing of yours is sent; that site can see your IP address.</td></tr>
-      <tr><td>GOG</td><td>With GOG games installed, to know which save folders their cloud keeps. Also for the requirements of games that have none on Steam.</td>
+      <tr><td>GOG</td><td>With GOG games installed, to know which save folders their cloud keeps. Also for the requirements of games that have none on Steam and for the DLC of your GOG games.</td>
         <td>The game's name or its GOG identifier. Nothing of yours is sent; that site may see your IP address.</td></tr>
       <tr><td>Microsoft Store</td><td>For the requirements of your Xbox app games.</td>
         <td>The game's identifier. Nothing of yours is sent; that site may see your IP address.</td></tr>
       <tr><td>Internet Archive (web.archive.org)</td><td>Only for games that Steam has withdrawn: their page (description, studio, date, languages and screenshots) and, if they are not found in other stores, their requirements.</td>
         <td>The game's Steam number. Nothing of yours is sent; that site may see your IP address.</td></tr>
+      <tr><td>Ubisoft, EA, Battle.net and GOG (their launchers on Linux)</td><td>Only on Linux and only if you press <b>Install</b> on one of those launchers inside GameHub.</td>
+        <td>A normal download request for its official installer; that store’s server may see your IP address.</td></tr>
       <tr><td>Free game images (LootHub)</td><td>When GameHub starts and every 4 hours, to save the cover and background of the free games on the list (from the Steam store or from the address the list gives: stores such as Epic, GOG or itch.io, or GamerPower). For Epic games, also the screenshots and videos and, if they are not on Steam, the description and requirements. Opening a game on the list requests whatever is missing and, if Steam has no videos, they are requested from Epic (Epic only receives the game’s identifier or name).</td>
         <td>A normal download request; those sites can see your IP address. GameHub does not claim games or send anything to the stores.</td></tr>
       <tr><td>Steam, GOG, Epic Games and Microsoft Store stores (ShopHub)</td><td>Only when using <b>ShopHub</b>. With wishlist alerts on, also every 6 hours while GameHub is open, to see whether the games on your wishlist have dropped in price, now have a price or are out.</td>
         <td>The searches, filters and games you look at, to fetch prices, images and store pages. For your Steam wishlist, the SteamID of the active Steam account (it only works if your profile is public). Your Arlequin wishlist is stored only on your PC.</td></tr>
-      <tr><td>SteamGridDB (covers and backgrounds)</td><td>Only if you press the cover or background arrows on a game’s page.</td>
-        <td>The game’s Steam ID or name, to an Arlequin server on Cloudflare that asks SteamGridDB for the images; nothing is stored. The images are downloaded straight from SteamGridDB, which can see your IP address.</td></tr>
+      <tr><td>SteamGridDB (covers and backgrounds)</td><td>When you press the cover or background arrows on a game’s page and also on its own, without pressing anything, when a game shown in GameHub (FixHub included) has no vertical cover or no background.</td>
+        <td>The game’s name and, if it is a Steam game, its ID, to an Arlequin server on Cloudflare that asks SteamGridDB for the images; nothing is stored. The images are downloaded straight from SteamGridDB, which can see your IP address.</td></tr>
       <tr><td>CheapShark (ShopHub)</td><td>Only when you open a game’s page in <b>ShopHub</b>.</td>
         <td>The Steam number or the name of the game you are viewing, to get prices from other official key stores. Nothing of yours is sent; that site can see your IP address.</td></tr>
       <tr><td>Instant Gaming (ShopHub)</td><td>Only if you press <b>See price</b> in the “Instant Gaming · Sponsored” row of a game’s page in <b>ShopHub</b>.</td>
@@ -135,12 +137,14 @@
       <tr><td>Discord, Steam (chat)</td><td>Only if you open GameHub's Chat.</td>
         <td>Discord's and Steam's official websites are loaded and you sign in on them: GameHub doesn't see or store
         your password. Sessions are kept on your PC, as in a browser.</td></tr>
+      <tr><td>Google Apps Script (your Steam games)</td><td>Whenever there is a Steam account on the PC, even with <b>Help improve Arlequin</b> turned off: when GameHub starts, at most once a day (every 6 hours while there is no answer).</td>
+        <td>The SteamID of the active Steam account. The numbers and names of its games come back (section 2.2).</td></tr>
       <tr><td>Google Apps Script (project)</td><td>Only with <b>Help improve Arlequin</b> turned on.</td>
         <td>The anonymous data in section 3.</td></tr>
       <tr><td>Supabase (project)</td><td>With <b>Help improve Arlequin</b> turned on (the submissions in section 3 and the
         crash reports in 3.7; with it turned off, only the window report you agree to send); when you send a suggestion (3.8); when GameHub starts and every 6 hours, to read the
         project's notices and settings; when you open the Hall of Fame, to read it up to date; and when an AimHub run
-        starts with AimHub shared, to ask for its run ticket (3.5.1); and when GameHub starts, when you open LootHub and every 4 hours, to read the list of free games.</td>
+        starts with AimHub shared, to ask for its run ticket (3.5.1); and when GameHub starts, when you open LootHub and every 4 hours, to read the list of free games; and, on Windows, every 12 hours, to read which are the latest NVIDIA and AMD drivers.</td>
         <td>What those sections describe. The reads are a normal request: Supabase may see your IP address under its own
         privacy policy.</td></tr>
     </tbody>
@@ -154,9 +158,14 @@
   screen and for the graphics card connector warning: they're not stored or sent. The HUD, the crosshair and their
   settings are stored in GameHub's data folder.</p>
 
+  <h2 id="steam">2.2 Steam games on your account</h2>
+  <p>Steam keeps on the PC the games of every account that has signed in on it and
+  those of your Steam Family, without saying whose they are. To tell them apart, GameHub sends the <b>SteamID of the
+  active Steam account</b> to my service (Google Apps Script), which asks Steam which games that account has and returns the numbers and names of those games. I don't store the response anywhere, and the SteamID is only remembered for an hour at most, to limit the number of requests; your GameHub keeps the list on your PC. This is done whenever there is a Steam account on the PC, even with <b>Help improve Arlequin</b> turned off, because the library needs it: at most once a day (every 6 hours while there is no answer). It only works if game details are public on your Steam profile.</p>
+
   <h2 id="ayuda">3. Help improve Arlequin (optional)</h2>
   <p>You're asked at the end of the welcome window, with a <b>Yes</b> or a <b>No</b> (nothing is chosen in advance), and you can turn it on
-  or off whenever you want in <b>Options → Privacy and data</b>. Nothing is sent before you've seen that window. On
+  or off whenever you want in <b>Options → Privacy and data</b>. Nothing in this section is sent before you've seen that window. On
   that same page you can choose one by one what you share (section 3.3).</p>
 
   <h3 id="rutas">3.1 Save paths</h3>
@@ -189,11 +198,6 @@
   have yet and hasn't been sent before is sent, at most every 5 days or when you click Refresh, and never with a game
   open. Even so, it is not entirely anonymous: it leaves from your own connection (the server sees your IP address, as with any submission) and a full list of games can end up identifying a person. That is why it carries neither your installation identifier nor this computer's ID, and it is sent at a random time, between 10 minutes and 2 hours later, not right after the normal submission.</p>
   <p><b>Console games (EmuHub):</b> for the console games in EmuHub that GameHub recognises by their serial number or fingerprint and that have an official name, the <b>console, serial number (or fingerprint), region and official name</b> are also sent. Never the path or the file name, nor save folders or FPS.</p>
-  <p><b>Steam games on your account:</b> Steam keeps on the PC the games of every account that has signed in on it and
-  those of your Steam Family, without saying whose they are. To tell them apart, GameHub sends the <b>SteamID of the
-  active Steam account</b> to my service (Google Apps Script), which asks Steam which games that account has and
-  returns only the list of game numbers. Neither the SteamID nor the response is stored anywhere of mine; your GameHub
-  keeps the list on your PC for one day. It only works if game details are public on your Steam profile.</p>
   <p><b>Games found while you play:</b> if you open a program that isn't in your library and looks like a game,
   GameHub recognises it on your computer (by its executable or its folder) or asks you whether it is one when you close
   it. That happens only on your PC; if you add it, it's treated like any other game in your library.</p>
@@ -424,7 +428,7 @@
       <a href="https://www.dropbox.com/account/connected_apps">dropbox.com/account/connected_apps</a>.</li>
     <li>The backups you uploaded stay in your cloud until you delete them.</li>
     <li>To delete all local data, uninstall GameHub, delete its data folder
-      (<code>%APPDATA%\com.arlequin.gamehub</code>) and your backup folder.</li>
+      (<code>%APPDATA%\com.arlequin.gamehub</code>; Linux: <code>~/.local/share/com.arlequin.gamehub</code>) and your backup folder.</li>
     <li>To delete what you've shared with Help improve Arlequin, follow section 3.4.</li>
   </ul>
 

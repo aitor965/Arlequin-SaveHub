@@ -42,10 +42,10 @@
 
 <main class="contenedor legal">
   <h1>Kebijakan privasi</h1>
-  <p class="fecha">Terakhir diperbarui: 23 Desember 2026 · Berlaku untuk Arlequin GameHub (termasuk SaveHub, bagiannya yang mencadangkan save game) · Ini adalah terjemahan dari <a href="../privacy-policy.html">versi bahasa Spanyol</a>, yang berlaku jika ada keraguan.</p>
+  <p class="fecha">Terakhir diperbarui: 24 Desember 2026 · Berlaku untuk Arlequin GameHub (termasuk SaveHub, bagiannya yang mencadangkan save game) · Ini adalah terjemahan dari <a href="../privacy-policy.html">versi bahasa Spanyol</a>, yang berlaku jika ada keraguan.</p>
 
   <div class="caja">
-    <strong>Singkatnya:</strong> Arlequin GameHub berjalan di PC Anda. Tidak memerlukan akun, tidak menampilkan iklan, dan save game Anda tetap berada di komputer Anda, kecuali Anda memutuskan untuk mengunggah cadangan ke akun Google Drive, OneDrive, atau Dropbox Anda sendiri. Saat pertama kali membukanya, Anda ditawari <b>Bantu tingkatkan Arlequin</b>, yang secara anonim membagikan jalur save game, perangkat keras komputer, menit bermain setiap hari (beserta game dan .exe tiap sesi) dan, jika Anda mengaktifkannya, FPS sesi Anda (bagian 3). Anda ditanya dengan Ya atau Tidak (tidak ada yang dipilih sebelumnya) dan bisa mengubahnya nanti di Opsi. Hanya hitungan penggunaan dan menit bermain yang selalu dikirim (bagian 3.3).
+    <strong>Singkatnya:</strong> Arlequin GameHub berjalan di PC Anda. Tidak memerlukan akun, tidak menampilkan iklan, dan save game Anda tetap berada di komputer Anda, kecuali Anda memutuskan untuk mengunggah cadangan ke akun Google Drive, OneDrive, atau Dropbox Anda sendiri. Saat pertama kali membukanya, Anda ditawari <b>Bantu tingkatkan Arlequin</b>, yang secara anonim membagikan jalur save game, perangkat keras komputer, menit bermain setiap hari (beserta game dan .exe tiap sesi) dan, jika Anda mengaktifkannya, FPS sesi Anda (bagian 3). Anda ditanya dengan Ya atau Tidak (tidak ada yang dipilih sebelumnya) dan bisa mengubahnya nanti di Opsi. Yang selalu dikirim hanyalah hitungan penggunaan dan menit bermain (bagian 3.3) serta, jika ada Steam di PC, SteamID akun yang aktif (bagian 2.2).
   </div>
 
   <h2>1. Siapa yang bertanggung jawab</h2>
@@ -61,32 +61,34 @@
     <li>Jika Anda menginstal <b>layanan sensor</b> GameHub: saat Anda bermain, folder, berkas, dan kunci registry apa yang ditulis game itu sendiri (hanya namanya, tidak pernah isinya), untuk mengetahui di mana game menyimpan save dan pengaturannya. Layanan ini tidak melihat program lain atau pengguna lain di komputer.</li>
     <li>Gambar yang Anda pilih sebagai sampul game, disalin ke folder data GameHub.</li>
     <li>Spesifikasi komputer Anda (bagian 3.2), untuk filter <b>Berjalan di PC saya</b> dan bagian PC Anda.</li>
-    <li>Pengaturan, cache, dan log, di folder data GameHub (<code>%APPDATA%\com.arlequin.gamehub</code>; dibuka dari <b>Opsi → Privasi dan data → Data Anda</b>).</li>
+    <li>Pengaturan, cache, dan log, di folder data GameHub (<code>%APPDATA%\com.arlequin.gamehub</code>; Linux: <code>~/.local/share/com.arlequin.gamehub</code>; dibuka dari <b>Opsi → Privasi dan data → Data Anda</b>).</li>
   </ul>
-  <p>Tidak ada dari ini yang dikirim ke pengembang atau ke server proyek mana pun, kecuali yang dijelaskan di bagian 3 jika <b>Bantu tingkatkan Arlequin</b> Anda aktifkan. Hanya hitungan penggunaan dan menit bermain yang selalu dikirim (bagian 3.3).</p>
+  <p>Tidak ada dari ini yang dikirim ke pengembang atau ke server proyek mana pun, kecuali yang dijelaskan di bagian 3 jika <b>Bantu tingkatkan Arlequin</b> Anda aktifkan. Yang selalu dikirim hanyalah hitungan penggunaan dan menit bermain (bagian 3.3) serta, jika ada Steam di PC, SteamID akun yang aktif (bagian 2.2).</p>
 
   <h2>2.1 Koneksi internet</h2>
   <table>
     <thead><tr><th>Layanan</th><th>Kapan</th><th>Apa yang dikirim</th></tr></thead>
     <tbody>
-      <tr><td>arlequingamehub.com, arlequinsavehub.com dan GitHub</td><td>Saat memeriksa pembaruan (saat mulai dan setiap 6 jam, tidak pernah saat game terbuka) dan saat mengunduh data komunitas (jalur save, klasifikasi game, statistik, dan kode uji yang dicabut): pertama dari arlequinsavehub.com (dilayani Cloudflare) dan, sebagai cadangan, dari GitHub. Saat Anda mengaktifkan pengukuran FPS, PresentMon diunduh (dan, di Linux, saat Anda mengunduh GE-Proton di ProtonHub, versi itu juga) dari halaman resminya di GitHub. Dari sana juga diunduh alat adb (saat memasang aplikasi TV dari TVHub) dan, di Windows, model peredam bising “Lanjutan” ReplayHub.</td>
+      <tr><td>arlequingamehub.com, arlequinsavehub.com dan GitHub</td><td>Saat memeriksa pembaruan (saat mulai dan setiap 30 menit, tidak pernah saat game terbuka; jika dipasang dari Microsoft Store, versi baru ditanyakan ke Store itu sendiri saat mulai dan sekali sehari) dan saat mengunduh data komunitas (jalur save, klasifikasi game, statistik, dan kode uji yang dicabut): pertama dari arlequingamehub.com (dilayani Cloudflare) dan, sebagai cadangan, dari GitHub dan Supabase. Saat Anda mengaktifkan pengukuran FPS, PresentMon diunduh (dan, di Linux, saat Anda mengunduh GE-Proton di ProtonHub, versi itu juga) dari halaman resminya di GitHub. Dari sana juga diunduh alat adb (saat memasang aplikasi TV dari TVHub) dan, di Windows, model peredam bising “Lanjutan” ReplayHub.</td>
         <td>Permintaan unduhan biasa. Cloudflare dan GitHub mungkin melihat alamat IP Anda sesuai kebijakan privasi masing-masing.</td></tr>
-      <tr><td>Toko Steam</td><td>Untuk menampilkan sampul, halaman, dan persyaratan game.</td>
+      <tr><td>Toko Steam</td><td>Untuk menampilkan sampul, halaman, dan persyaratan game, DLC-nya, serta game yang mirip.</td>
         <td>ID atau nama game yang dicari.</td></tr>
       <tr><td>Toko Epic Games</td><td>Untuk menampilkan sampul game Epic Anda dan, untuk game yang tidak ada di toko Steam, deskripsi, tangkapan layar, video, dan persyaratannya. Juga video game yang tidak punya video di Steam.</td>
         <td>Nama game atau pengenalnya di Epic. Tidak ada data Anda yang dikirim; situs itu bisa melihat alamat IP Anda.</td></tr>
-      <tr><td>GOG</td><td>Dengan game GOG terpasang, untuk mengetahui folder save mana yang disimpan cloud-nya. Juga untuk persyaratan game yang tidak mencantumkannya di Steam.</td>
+      <tr><td>GOG</td><td>Dengan game GOG terpasang, untuk mengetahui folder save mana yang disimpan cloud-nya. Juga untuk persyaratan game yang tidak mencantumkannya di Steam dan untuk DLC game GOG Anda.</td>
         <td>Nama game atau pengenalnya di GOG. Tidak ada data Anda yang dikirim; situs itu dapat melihat alamat IP Anda.</td></tr>
       <tr><td>Microsoft Store</td><td>Untuk persyaratan game aplikasi Xbox Anda.</td>
         <td>Pengenal game. Tidak ada data Anda yang dikirim; situs itu dapat melihat alamat IP Anda.</td></tr>
       <tr><td>Internet Archive (web.archive.org)</td><td>Hanya untuk game yang sudah ditarik Steam: halamannya (deskripsi, studio, tanggal, bahasa, dan tangkapan layar) dan, jika tidak ada di toko lain, persyaratannya.</td>
         <td>Nomor game di Steam. Tidak ada data Anda yang dikirim; situs itu dapat melihat alamat IP Anda.</td></tr>
+      <tr><td>Ubisoft, EA, Battle.net, dan GOG (launcher-nya di Linux)</td><td>Hanya di Linux dan hanya jika Anda menekan <b>Pasang</b> pada salah satu launcher itu di dalam GameHub.</td>
+        <td>Permintaan unduhan biasa untuk penginstal resminya; server toko itu mungkin melihat alamat IP Anda.</td></tr>
       <tr><td>Gambar game gratis (LootHub)</td><td>Saat GameHub mulai dan setiap 4 jam, untuk menyimpan sampul dan latar game gratis di daftar (dari toko Steam atau dari alamat yang diberikan daftar: toko seperti Epic, GOG, atau itch.io, atau GamerPower). Untuk game Epic, juga tangkapan layar dan videonya dan, jika tidak ada di Steam, deskripsi dan persyaratannya. Saat game di daftar dibuka, yang belum ada akan diminta dan, jika Steam tidak punya video, video diminta dari Epic (Epic hanya menerima pengenal atau nama game).</td>
         <td>Permintaan unduhan biasa; situs-situs itu bisa melihat alamat IP Anda. GameHub tidak mengklaim game atau mengirim apa pun ke toko.</td></tr>
       <tr><td>Toko Steam, GOG, Epic Games, dan Microsoft Store (ShopHub)</td><td>Hanya saat memakai <b>ShopHub</b>. Jika pemberitahuan wishlist aktif, juga setiap 6 jam selama GameHub terbuka, untuk melihat apakah game di wishlist Anda turun harga, sudah ada harganya, atau sudah rilis.</td>
         <td>Pencarian, filter, dan game yang Anda lihat, untuk mengambil harga, gambar, dan halaman toko. Untuk wishlist Steam Anda, SteamID akun Steam yang aktif (hanya berfungsi jika profil Anda publik). Wishlist Arlequin Anda hanya disimpan di PC Anda.</td></tr>
-      <tr><td>SteamGridDB (sampul dan latar)</td><td>Hanya jika Anda menekan panah sampul atau latar di halaman game.</td>
-        <td>ID Steam atau nama game, ke server Arlequin di Cloudflare yang meminta gambar dari SteamGridDB; tidak ada yang disimpan. Gambar diunduh langsung dari SteamGridDB, yang bisa melihat alamat IP Anda.</td></tr>
+      <tr><td>SteamGridDB (sampul dan latar)</td><td>Saat Anda menekan panah sampul atau latar di halaman game dan juga otomatis, tanpa menekan apa pun, jika game yang tampil di GameHub (termasuk di FixHub) tidak punya sampul vertikal atau latar.</td>
+        <td>Nama game dan, jika dari Steam, ID-nya, ke server Arlequin di Cloudflare yang meminta gambar dari SteamGridDB; tidak ada yang disimpan. Gambar diunduh langsung dari SteamGridDB, yang bisa melihat alamat IP Anda.</td></tr>
       <tr><td>CheapShark (ShopHub)</td><td>Hanya saat Anda membuka halaman game di <b>ShopHub</b>.</td>
         <td>Nomor Steam atau nama game yang Anda lihat, untuk mendapatkan harga dari toko kunci resmi lainnya. Tidak ada milik Anda yang dikirim; situs itu bisa melihat alamat IP Anda.</td></tr>
       <tr><td>Instant Gaming (ShopHub)</td><td>Hanya jika Anda menekan <b>Lihat harga</b> di baris “Instant Gaming · Sponsor” pada halaman game di <b>ShopHub</b>.</td>
@@ -117,17 +119,22 @@
         <td>Cadangan save game yang Anda unggah dan indeks sinkronisasi (bagian 4 sampai 6). Jika Anda mengunggah klip dari ReplayHub, video itu masuk ke folder Klip di cloud tersebut; di Google Drive, video itu terlihat oleh siapa pun yang memiliki tautannya.</td></tr>
       <tr><td>Discord, Steam (chat)</td><td>Hanya jika Anda membuka Chat GameHub.</td>
         <td>Situs web resmi Discord dan Steam dimuat dan Anda masuk di sana: GameHub tidak melihat atau menyimpan kata sandi Anda. Sesi disimpan di PC Anda, seperti di browser.</td></tr>
+      <tr><td>Google Apps Script (game Steam Anda)</td><td>Setiap kali ada akun Steam di PC, juga saat <b>Bantu tingkatkan Arlequin</b> dinonaktifkan: saat GameHub mulai, paling banyak sekali sehari (setiap 6 jam selama belum ada jawaban).</td>
+        <td>SteamID akun Steam yang aktif. Nomor dan nama game-nya dikirim kembali (bagian 2.2).</td></tr>
       <tr><td>Google Apps Script (proyek)</td><td>Hanya dengan <b>Bantu tingkatkan Arlequin</b> diaktifkan.</td>
         <td>Data anonim di bagian 3.</td></tr>
-      <tr><td>Supabase (proyek)</td><td>Dengan <b>Bantu tingkatkan Arlequin</b> diaktifkan (kiriman di bagian 3 dan laporan crash di 3.7; dengan dimatikan, hanya laporan jendela yang Anda setujui untuk dikirim); saat Anda mengirim saran (3.8); saat GameHub mulai dan setiap 6 jam, untuk membaca pemberitahuan dan pengaturan proyek; saat Anda membuka Hall of Fame, untuk membacanya yang terbaru; dan saat latihan AimHub dimulai dengan AimHub dibagikan, untuk meminta tiket latihannya (3.5.1); dan saat GameHub mulai, saat Anda membuka LootHub, dan setiap 4 jam, untuk membaca daftar game gratis.</td>
+      <tr><td>Supabase (proyek)</td><td>Dengan <b>Bantu tingkatkan Arlequin</b> diaktifkan (kiriman di bagian 3 dan laporan crash di 3.7; dengan dimatikan, hanya laporan jendela yang Anda setujui untuk dikirim); saat Anda mengirim saran (3.8); saat GameHub mulai dan setiap 6 jam, untuk membaca pemberitahuan dan pengaturan proyek; saat Anda membuka Hall of Fame, untuk membacanya yang terbaru; dan saat latihan AimHub dimulai dengan AimHub dibagikan, untuk meminta tiket latihannya (3.5.1); dan saat GameHub mulai, saat Anda membuka LootHub, dan setiap 4 jam, untuk membaca daftar game gratis; dan, di Windows, setiap 12 jam, untuk membaca driver NVIDIA dan AMD terbaru.</td>
         <td>Apa yang dijelaskan bagian-bagian itu. Pembacaan adalah permintaan biasa: Supabase mungkin melihat alamat IP Anda sesuai kebijakan privasinya sendiri.</td></tr>
     </tbody>
   </table>
   <p>Beberapa fitur hanya berkomunikasi dengan program di PC Anda sendiri, tanpa melewati internet: <b>status Discord</b> (menampilkan kepada teman Discord Anda "Arlequin GameHub" dan game yang sedang Anda mainkan; dimatikan di <b>Opsi → Saat bermain</b>) dan <b>TeamSpeak</b> (membaca server, channel, dan pesan dari TeamSpeak yang sudah Anda buka).</p>
   <p><b>HUD</b> juga hanya berkomunikasi dengan PC Anda: membaca penghitung kinerja Windows dan, jika Anda membukanya, sensor yang dibagikan oleh <b>HWiNFO</b> (shared memory), <b>LibreHardwareMonitor</b> (server web-nya di komputer Anda sendiri, <code>127.0.0.1:8085</code>), atau <b>MSI Afterburner</b> (shared memory). Pembacaan itu hanya dipakai untuk menampilkannya di layar dan untuk peringatan konektor kartu grafis: tidak disimpan atau dikirim. HUD, crosshair, dan pengaturannya disimpan di folder data GameHub.</p>
 
+  <h2 id="steam">2.2 Game Steam di akun Anda</h2>
+  <p>Steam menyimpan di PC game dari setiap akun yang pernah masuk di sana dan milik Steam Family Anda, tanpa menyebutkan milik siapa. Untuk membedakannya, GameHub mengirim <b>SteamID akun Steam yang aktif</b> ke layanan saya (Google Apps Script), yang menanyakan kepada Steam game apa yang dimiliki akun itu dan mengembalikan nomor serta nama game-game itu. Responsnya tidak saya simpan di mana pun, dan SteamID hanya diingat paling lama satu jam, untuk membatasi jumlah permintaan; GameHub Anda menyimpan daftarnya di PC Anda. Ini dilakukan setiap kali ada akun Steam di PC, juga saat <b>Bantu tingkatkan Arlequin</b> dinonaktifkan, karena pustaka membutuhkannya: paling banyak sekali sehari (setiap 6 jam selama belum ada jawaban). Hanya berfungsi jika detail game bersifat publik di profil Steam Anda.</p>
+
   <h2 id="ayuda">3. Bantu tingkatkan Arlequin (opsional)</h2>
-  <p>Anda ditanya di akhir jendela sambutan, dengan <b>Ya</b> atau <b>Tidak</b> (tidak ada yang dipilih sebelumnya), dan Anda bisa mengaktifkan atau menonaktifkannya kapan saja di <b>Opsi → Privasi dan data</b>. Tidak ada yang dikirim sebelum Anda melihat jendela itu. Di halaman yang sama Anda bisa memilih satu per satu apa yang dibagikan (bagian 3.3).</p>
+  <p>Anda ditanya di akhir jendela sambutan, dengan <b>Ya</b> atau <b>Tidak</b> (tidak ada yang dipilih sebelumnya), dan Anda bisa mengaktifkan atau menonaktifkannya kapan saja di <b>Opsi → Privasi dan data</b>. Tidak ada isi bagian ini yang dikirim sebelum Anda melihat jendela itu. Di halaman yang sama Anda bisa memilih satu per satu apa yang dibagikan (bagian 3.3).</p>
 
   <h3 id="rutas">3.1 Jalur save</h3>
   <p>GameHub secara anonim mengirim apa yang telah dipelajarinya dan belum diketahui basis data Arlequin, untuk dibandingkan dengan apa yang dikirim komputer lain dan memperluas basis data itu:</p>
@@ -144,7 +151,6 @@
   <p>Isi sebuah save tidak pernah dikirim. Dikirim paling banyak sekali sejam dan hanya jika ada yang baru.</p>
   <p><b>Katalog game:</b> untuk mengenali game di komputer lain (misalnya, yang terinstal di folder yang tidak dicatat tokonya), GameHub juga mengirim <b>nama, toko, ID toko, nama folder instalasi, dan nama executable</b> game di toko Anda, terinstal atau tidak, dan <b>folder save yang disediakan Steam Cloud dan Epic</b> untuk game tersebut (sebagai templat dengan wildcard, tidak pernah dengan nama pengguna Anda). Dikirim <b>terpisah</b> dari yang lain: setiap kiriman membawa pengenal acak baru, bukan milik instalasi Anda. Hanya dikirim jika metrik “Jalur save dan pengaturan” aktif. Hanya yang belum dimiliki basis data dan belum pernah dikirim yang dikirim, paling sering setiap 5 hari atau saat Anda mengeklik Segarkan, dan tidak pernah saat game terbuka. Meski begitu, ini tidak sepenuhnya anonim: dikirim dari koneksi Anda sendiri (server melihat alamat IP Anda, seperti pada kiriman apa pun) dan daftar game yang lengkap bisa berakhir mengidentifikasi seseorang. Karena itu tidak membawa pengenal instalasi Anda maupun ID komputer ini, dan dikirim pada waktu acak, antara 10 menit dan 2 jam kemudian, bukan segera setelah kiriman normal.</p>
   <p><b>Game konsol (EmuHub):</b> untuk game konsol di EmuHub yang dikenali GameHub lewat nomor seri atau sidik jarinya dan memiliki nama resmi, <b>konsol, nomor seri (atau sidik jari), wilayah, dan nama resmi</b> juga dikirim. Tidak pernah jalur atau nama berkas, maupun folder save atau FPS.</p>
-  <p><b>Game Steam di akun Anda:</b> Steam menyimpan di PC game dari setiap akun yang pernah masuk di sana dan milik Steam Family Anda, tanpa menyebutkan milik siapa. Untuk membedakannya, GameHub mengirim <b>SteamID akun Steam yang aktif</b> ke layanan saya (Google Apps Script), yang menanyakan kepada Steam game apa yang dimiliki akun itu dan hanya mengembalikan daftar nomor game. Baik SteamID maupun responsnya tidak disimpan di mana pun milik saya; GameHub Anda menyimpan daftarnya di PC Anda selama satu hari. Hanya berfungsi jika detail game bersifat publik di profil Steam Anda.</p>
   <p><b>Game yang ditemukan saat Anda bermain:</b> jika Anda membuka program yang tidak ada di pustaka Anda dan tampak seperti game, GameHub mengenalinya di komputer Anda (lewat executable atau foldernya) atau menanyakan apakah itu game saat Anda menutupnya. Itu terjadi hanya di PC Anda; jika Anda menambahkannya, diperlakukan seperti game lain di pustaka Anda.</p>
 
   <h3 id="hardware">3.2 Perangkat keras komputer Anda dan FPS</h3>
@@ -268,7 +274,7 @@
     <li>Di GameHub, <strong>SaveHub → Cloud → Putuskan</strong>: menghapus token dari PC Anda.</li>
     <li>Anda bisa mencabut akses kapan saja: Google di <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, Microsoft di <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>, dan Dropbox di <a href="https://www.dropbox.com/account/connected_apps">dropbox.com/account/connected_apps</a>.</li>
     <li>Cadangan yang Anda unggah tetap berada di cloud Anda sampai Anda menghapusnya.</li>
-    <li>Untuk menghapus semua data lokal, copot instalasi GameHub, hapus folder datanya (<code>%APPDATA%\com.arlequin.gamehub</code>) dan folder cadangan Anda.</li>
+    <li>Untuk menghapus semua data lokal, copot instalasi GameHub, hapus folder datanya (<code>%APPDATA%\com.arlequin.gamehub</code>; Linux: <code>~/.local/share/com.arlequin.gamehub</code>) dan folder cadangan Anda.</li>
     <li>Untuk menghapus apa yang Anda bagikan lewat Bantu tingkatkan Arlequin, ikuti bagian 3.4.</li>
   </ul>
 

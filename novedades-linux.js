@@ -26,7 +26,7 @@
   if (!windows) return
   var lang = document.documentElement.lang || 'es'
   var T = TEXTOS[lang] || TEXTOS.en
-  var titulos = windows.querySelectorAll('h3')
+  var titulos = windows.querySelectorAll('.titulo-version')
   var texto = function (s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML }
 
   var botones = document.createElement('div')
@@ -39,7 +39,7 @@
   linux.hidden = true
   linux.style.paddingTop = '28px'
   var columna = function (i, color, caja) {
-    return '<div><h3 style="margin: 0 0 14px; font-size: 22px; color: var(--' + color + ')">' + texto(titulos[i] ? titulos[i].textContent : '') + '</h3><div data-caja="' + caja + '"></div></div>'
+    return '<div><h2 class="titulo-version" style="margin: 0 0 14px; font-size: 22px; color: var(--' + color + ')">' + texto(titulos[i] ? titulos[i].textContent : '') + '</h2><div data-caja="' + caja + '"></div></div>'
   }
   linux.innerHTML = '<p class="nota" style="margin-top: 0">' + texto(T[0]) + '</p>' +
     '<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 28px; align-items: start">' +
