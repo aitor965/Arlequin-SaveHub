@@ -285,121 +285,35 @@
 <footer data-pie></footer>
 </main>
 <script src="/novedades-apartados.js"></script>
+<script src="/novedades-filtros.js"></script>
 <script>
-  // The latest published versions, with their notes, straight from GitHub.
+  // Las últimas versiones publicadas, con sus notas, de descargas/versiones.json de esta web (lo pone publicar_web.py de GameHub): las estables y las betas por separado.
   (function () {
     var ERROR = '<p class="nota">Không tải được các phiên bản.</p>'
+    var ULTIMA = 'MỚI NHẤT'
     var cajas = { estables: document.getElementById('lista-estables'), betas: document.getElementById('lista-betas') }
-    var texto = function (s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML }
-    // Las notas están en español (`body`); si la versión trae su traducción a este idioma (`body_idiomas`), se enseña esa, con las mismas líneas.
-    var LANG = document.documentElement.lang || 'es'
-    var cuerpo = function (v) { return ((v.body_idiomas && v.body_idiomas[LANG]) || v.body || '').trim() }
-    var lineas = function (s) { return (s || '').trim().split(/\r?\n/).map(function (l) { return l.replace(/^\s*[-*•]\s*/, '').trim() }).filter(Boolean) }
     fetch('/descargas/versiones.json')
       .then(function (r) { return r.ok ? r.json() : Promise.reject() })
       .then(function (lista) {
-        // GitHub doesn't return them by date (with the same commit, beta9 comes before beta24): sorted here.
+        // GitHub no las da por fecha (con el mismo commit, beta9 sale antes que beta24): se ordenan aquí.
         lista = lista.filter(function (v) { return !v.draft })
           .sort(function (x, y) { return new Date(y.published_at) - new Date(x.published_at) })
-        var esBeta = function (v) { return /beta/i.test(v.name || v.tag_name) }
+        lista.forEach(function (v) { v.nombre = (v.name || v.tag_name).replace('Arlequin GameHub ', '') })
+        var esBeta = function (v) { return /beta/i.test(v.nombre) }
         var estables = lista.filter(function (v) { return !esBeta(v) })
-        pintar(cajas.estables, estables.slice(0, 4))
+        var pintar = function (cuales) { NOVEDADES.versiones(cajas.estables, cuales, { color: 'var(--turquesa)', borde: '#1de9d066', ultima: ULTIMA }) }
+        pintar(estables.slice(0, 4))
         // «Ver todas las versiones»: todas las estables aquí mismo.
         var todas = document.querySelector('[data-todas]')
-        if (todas) todas.addEventListener('click', function (e) { e.preventDefault(); pintar(cajas.estables, estables); todas.parentNode.remove() })
-        pintarNuevo(cajas.betas, lista, esBeta)
+        if (todas) todas.addEventListener('click', function (e) { e.preventDefault(); pintar(estables); todas.parentNode.remove() })
+        // Las betas: solo las publicadas después de la última estable.
+        var betas = lista.filter(function (v) { return esBeta(v) && (!estables[0] || new Date(v.published_at) > new Date(estables[0].published_at)) })
+        if (betas.length) NOVEDADES.versiones(cajas.betas, betas, { color: 'var(--naranja)', borde: '#ff900066', ultima: ULTIMA })
+        else cajas.betas.innerHTML = '<p class="nota">Các bản beta chưa có gì mới: những gì mới nhất đã có trong bản ổn định.</p>'
       })
       .catch(function () {
         cajas.estables.innerHTML = cajas.betas.innerHTML = ERROR
       })
-    // Todo lo de las betas publicadas después de la última estable: una caja por beta con lo de cada apartado junto, y
-    // botones para ver solo un apartado (las notas se escriben en español: «Apartado: lo que cambia»).
-    var SECCIONES = [
-      ['todo', 'Tất cả', '#1de9d0', null],
-      ['biblioteca', 'Thư viện', '#ff9000', /biblioteca|caja de la suerte|car[aá]tula|portada|ficha|ajustes gr[aá]ficos|ubisoft|xbox|game pass|steam|epic|\bgog\b|itch\.io|rockstar|battle\.net|\bea app/i],
-      ['savehub', 'SaveHub', '#ff4d5e', /savehub|partidas?\b|\bcopias?\b|\bnube\b/i],
-      ['playhub', 'Play Hub', '#ff9000', /play hub|\bmandos?\b/i],
-      ['hud', 'HUD và tâm ngắm', '#ff3b3b', /\bhud\b|mirilla/i],
-      ['aimhub', 'AimHub', '#b06bff', /aimhub/i],
-      ['replayhub', 'ReplayHub', '#ff6a3d', /replayhub/i],
-      ['bench', 'BenchHub', '#2ee6a0', /benchhub|benchlab|hall of fame/i],
-      ['pc', 'Máy của bạn', '#3d9bff', /tu pc|sensor|gr[aá]fica\b|procesador|\bram\b|whea|overclock|bater[ií]a|\bdiscos?\b|nvidia|\bamd\b|temperatura|monitor/i],
-      ['estadisticas', 'Thống kê', '#3d9bff', /estad[ií]stica/i],
-      ['otros', 'Khác', '#1de9d0', null]
-    ]
-    function pintarNuevo(caja, lista, esBeta) {
-      var estable = lista.filter(function (v) { return !esBeta(v) })[0]
-      var betas = lista.filter(function (v) { return esBeta(v) && (!estable || new Date(v.published_at) > new Date(estable.published_at)) })
-      // Cada línea de las notas: «Apartado: lo que cambia». El apartado manda (desde el 20-10-2026 las notas van así);
-      // si una línea no lo lleva, se adivina por sus palabras (puede caer en varios).
-      var cosas = []
-      betas.forEach(function (v, n) {
-        // El apartado se saca de la línea en español; lo que se enseña, de la traducida (misma línea).
-        var es = lineas(v.body), tr = lineas(cuerpo(v))
-        if (tr.length !== es.length) tr = es
-        es.forEach(function (l, i) {
-            var m = l.match(/^([^:]{2,45}):\s*(.+)$/)
-            var persona = '', de, titulo = null, resto = tr[i]
-            var mt = tr[i].match(/^([^:：]{1,45})[:：]\s*(.+)$/)
-            if (m) {
-              resto = mt ? mt[2] : m[2]
-              var s = SECCIONES.filter(function (x) { return x[3] && x[3].test(m[1]) })[0]
-              de = [s ? s[0] : 'otros']
-              if (!s) titulo = (mt ? mt[1] : m[1]).trim()
-              persona = NOVEDADES.deQuien(m[1])
-              if (persona) { de = ['otros']; titulo = NOVEDADES.titulo }
-            } else {
-              de = SECCIONES.filter(function (x) { return x[3] && x[3].test(l) }).map(function (x) { return x[0] })
-              if (!de.length) de = ['otros']
-            }
-            cosas.push({ texto: persona ? { persona: persona, texto: resto } : NOVEDADES.linea(resto, !!m && NOVEDADES.sugerencia(m[1])), beta: n, de: de, titulo: titulo, color: titulo && NOVEDADES.color(persona ? 'Sugerencias de usuarios' : m[1]), sugerencia: !!persona || (!!m && NOVEDADES.sugerencia(m[1])) })
-          })
-      })
-      if (!cosas.length) { caja.innerHTML = '<p class="nota">Các bản beta chưa có gì mới: những gì mới nhất đã có trong bản ổn định.</p>'; return }
-      var hay = SECCIONES.filter(function (s) { return s[0] === 'todo' || cosas.some(function (c) { return c.de.indexOf(s[0]) >= 0 }) })
-      caja.innerHTML = '<div class="hall-pestanas" style="gap: 6px">' + hay.map(function (s, i) {
-        var n = s[0] === 'todo' ? cosas.length : cosas.filter(function (c) { return c.de.indexOf(s[0]) >= 0 }).length
-        return '<button type="button" data-s="' + s[0] + '" class="' + (i ? '' : 'activa') + '" style="--c: ' + s[2] + '; font-size: 13px; padding: 6px 12px">' + texto(s[1]) + ' · ' + n + '</button>'
-      }).join('') + '</div><div class="betas-cajas"></div>'
-      var cajas = caja.querySelector('.betas-cajas')
-      // Una caja por beta (la más nueva arriba) y dentro, lo de cada apartado junto.
-      function ver(sel) {
-        cajas.innerHTML = betas.map(function (v, n) {
-          var suyas = cosas.filter(function (c) { return c.beta === n && (sel === 'todo' || c.de.indexOf(sel) >= 0) })
-          if (!suyas.length) return ''
-          var grupos = []
-          suyas.forEach(function (c) {
-            var s = sel !== 'todo' ? sel : c.de[0]
-            var clave = s + '|' + (c.titulo || '')
-            var g = grupos.filter(function (x) { return x.clave === clave })[0]
-            if (!g) {
-              var sec = SECCIONES.filter(function (x) { return x[0] === s })[0]
-              g = { orden: SECCIONES.indexOf(sec) + (c.sugerencia ? 1 : 0), clave: clave, titulo: c.titulo || sec[1], color: c.color || sec[2], sugerencia: c.sugerencia, lineas: [] }
-              grupos.push(g)
-            }
-            g.lineas.push(c.texto)
-          })
-          grupos.sort(function (a, b) { return a.orden - b.orden || (a.titulo < b.titulo ? -1 : a.titulo > b.titulo ? 1 : 0) })
-          var fecha = new Date(v.published_at).toLocaleDateString('vi-VN', { day: 'numeric', month: 'long', year: 'numeric' })
-          var nombre = (v.name || v.tag_name).replace('Arlequin GameHub ', '')
-          return '<div class="cristal version-publicada"' + (n === 0 ? ' style="box-shadow: inset 0 0 0 1px #ff900066"' : '') + '>' +
-            '<h3>' + texto(nombre) + (n === 0 ? ' <span class="chip" style="--c: var(--naranja)">' + 'MỚI NHẤT' + '</span>' : '') + ' <span class="fecha">' + texto(fecha) + '</span></h3>' +
-            grupos.map(NOVEDADES.lista).join('') + '</div>'
-        }).join('')
-        caja.querySelectorAll('[data-s]').forEach(function (b) { b.classList.toggle('activa', b.dataset.s === sel) })
-      }
-      caja.querySelector('.hall-pestanas').addEventListener('click', function (e) { var b = e.target.closest('[data-s]'); if (b) ver(b.dataset.s) })
-      ver('todo')
-    }
-    function pintar(caja, lista) {
-      caja.innerHTML = lista.map(function (v, i) {
-        var fecha = new Date(v.published_at).toLocaleDateString('vi-VN', { day: 'numeric', month: 'long', year: 'numeric' })
-        var nombre = (v.name || v.tag_name).replace('Arlequin GameHub ', '')
-        return '<div class="cristal version-publicada"' + (i === 0 ? ' style="box-shadow: inset 0 0 0 1px #1de9d066"' : '') + '>' +
-          '<h3>' + texto(nombre) + (i === 0 ? ' <span class="chip" style="--c: var(--turquesa)">MỚI NHẤT</span>' : '') + ' <span class="fecha">' + texto(fecha) + '</span></h3>' +
-          NOVEDADES.html(v.body, cuerpo(v)) + '</div>'
-      }).join('')
-    }
   })()
 </script>
 <script src="/novedades-linux.js"></script>

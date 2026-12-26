@@ -61,13 +61,9 @@
   })
 
   var pintar = function (caja, lista) {
-    caja.innerHTML = lista.length ? lista.map(function (v, i) {
-      var fecha = new Date(v.published_at).toLocaleDateString(lang === 'en' ? 'en-GB' : lang, { day: 'numeric', month: 'long', year: 'numeric' })
-      return '<div class="cristal version-publicada"' + (i === 0 ? ' style="box-shadow: inset 0 0 0 1px #ffd23f66"' : '') + '>' +
-        '<h3>' + texto(v.visible) + (i === 0 ? ' <span class="chip" style="--c: var(--amarillo)">' + texto(T[2]) + '</span>' : '') + ' <span class="fecha">' + texto(fecha) + '</span></h3>' +
-        (v.base_windows ? '<p class="nota" style="margin: 0 0 8px">' + texto(T[1].replace('{v}', v.base_windows)) + '</p>' : '') +
-        '<div' + (v.body_idiomas && v.body_idiomas[lang] ? '' : ' dir="ltr"') + '>' + NOVEDADES.html(v.body, v.body_idiomas && v.body_idiomas[lang]) + '</div></div>'
-    }).join('') : '<p class="nota">' + texto(T[3]) + '</p>'
+    if (!lista.length) { caja.innerHTML = '<p class="nota">' + texto(T[3]) + '</p>'; return }
+    lista.forEach(function (v) { v.nombre = v.visible; v.nota = v.base_windows && T[1].replace('{v}', v.base_windows) })
+    NOVEDADES.versiones(caja, lista, { color: 'var(--amarillo)', borde: '#ffd23f66', ultima: T[2] })
   }
   var estables = linux.querySelector('[data-caja="estables"]'), betas = linux.querySelector('[data-caja="betas"]')
   fetch('/descargas/versiones-linux.json')
