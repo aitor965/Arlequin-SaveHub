@@ -2,25 +2,25 @@
 // Windows (novedades.html) y las de Linux (novedades-linux.js). Va después de novedades-apartados.js.
 (function () {
   var NOMBRES = {
-    es: ['Todo', 'Biblioteca', 'HUD y mirilla', 'Tu PC', 'Estadísticas', 'Otras cosas'],
-    en: ['All', 'Library', 'HUD & crosshair', 'Your PC', 'Statistics', 'Other'],
-    ar: ['الكل', 'المكتبة', 'HUD وعلامة التصويب', 'حاسوبك', 'الإحصاءات', 'أخرى'],
-    ca: ['Tot', 'Biblioteca', 'HUD i mira', 'El teu PC', 'Estadístiques', 'Altres'],
-    de: ['Alle', 'Bibliothek', 'HUD und Fadenkreuz', 'Dein PC', 'Statistiken', 'Sonstiges'],
-    fr: ['Tout', 'Bibliothèque', 'HUD et réticule', 'Ton PC', 'Statistiques', 'Autres'],
-    hi: ['सभी', 'लाइब्रेरी', 'HUD और क्रॉसहेयर', 'आपका PC', 'आँकड़े', 'अन्य'],
-    id: ['Semua', 'Pustaka', 'HUD dan crosshair', 'PC Anda', 'Statistik', 'Lainnya'],
-    it: ['Tutti', 'Libreria', 'HUD e mirino', 'Il tuo PC', 'Statistiche', 'Altro'],
-    ja: ['すべて', 'ライブラリ', 'HUDとクロスヘア', 'あなたのPC', '統計', 'その他'],
-    ko: ['전체', '라이브러리', 'HUD 및 조준선', '내 PC', '통계', '기타'],
-    pl: ['Wszystko', 'Biblioteka', 'HUD i celownik', 'Twój PC', 'Statystyki', 'Inne'],
-    'pt-BR': ['Todos', 'Biblioteca', 'HUD e mira', 'Seu PC', 'Estatísticas', 'Outros'],
-    ru: ['Все', 'Библиотека', 'HUD и прицел', 'Ваш ПК', 'Статистика', 'Другое'],
-    th: ['ทั้งหมด', 'คลังเกม', 'HUD และ crosshair', 'พีซีของคุณ', 'สถิติ', 'อื่นๆ'],
-    tr: ['Tümü', 'Kütüphane', 'HUD ve nişangâh', 'Bilgisayarın', 'İstatistikler', 'Diğer'],
-    uk: ['Усі', 'Бібліотека', 'HUD і приціл', 'Ваш ПК', 'Статистика', 'Інше'],
-    vi: ['Tất cả', 'Thư viện', 'HUD và tâm ngắm', 'Máy của bạn', 'Thống kê', 'Khác'],
-    'zh-CN': ['全部', '游戏库', 'HUD 和准星', '你的电脑', '统计', '其他'],
+    es: ['Todo', 'Biblioteca', 'HUD y mirilla', 'Tu PC', 'Estadísticas', 'Otras cosas', 'Mi resumen', 'Chat', 'Opciones'],
+    en: ['All', 'Library', 'HUD & crosshair', 'Your PC', 'Statistics', 'Other', 'My summary', 'Chat', 'Options'],
+    ar: ['الكل', 'المكتبة', 'HUD وعلامة التصويب', 'حاسوبك', 'الإحصاءات', 'أخرى', 'ملخّصي', 'الدردشة', 'الخيارات'],
+    ca: ['Tot', 'Biblioteca', 'HUD i mira', 'El teu PC', 'Estadístiques', 'Altres', 'El meu resum', 'Xat', 'Opcions'],
+    de: ['Alle', 'Bibliothek', 'HUD und Fadenkreuz', 'Dein PC', 'Statistiken', 'Sonstiges', 'Meine Übersicht', 'Chat', 'Optionen'],
+    fr: ['Tout', 'Bibliothèque', 'HUD et réticule', 'Ton PC', 'Statistiques', 'Autres', 'Mon résumé', 'Chat', 'Options'],
+    hi: ['सभी', 'लाइब्रेरी', 'HUD और क्रॉसहेयर', 'आपका PC', 'आँकड़े', 'अन्य', 'मेरा सारांश', 'चैट', 'विकल्प'],
+    id: ['Semua', 'Pustaka', 'HUD dan crosshair', 'PC Anda', 'Statistik', 'Lainnya', 'Ringkasan saya', 'Chat', 'Opsi'],
+    it: ['Tutti', 'Libreria', 'HUD e mirino', 'Il tuo PC', 'Statistiche', 'Altro', 'Il mio riepilogo', 'Chat', 'Opzioni'],
+    ja: ['すべて', 'ライブラリ', 'HUDとクロスヘア', 'あなたのPC', '統計', 'その他', 'マイサマリー', 'チャット', 'オプション'],
+    ko: ['전체', '라이브러리', 'HUD 및 조준선', '내 PC', '통계', '기타', '내 요약', '채팅', '옵션'],
+    pl: ['Wszystko', 'Biblioteka', 'HUD i celownik', 'Twój PC', 'Statystyki', 'Inne', 'Moje podsumowanie', 'Czat', 'Opcje'],
+    'pt-BR': ['Todos', 'Biblioteca', 'HUD e mira', 'Seu PC', 'Estatísticas', 'Outros', 'Meu resumo', 'Chat', 'Opções'],
+    ru: ['Все', 'Библиотека', 'HUD и прицел', 'Ваш ПК', 'Статистика', 'Другое', 'Моя сводка', 'Чат', 'Настройки'],
+    th: ['ทั้งหมด', 'คลังเกม', 'HUD และ crosshair', 'พีซีของคุณ', 'สถิติ', 'อื่นๆ', 'สรุปของฉัน', 'แชต', 'ตัวเลือก'],
+    tr: ['Tümü', 'Kütüphane', 'HUD ve nişangâh', 'Bilgisayarın', 'İstatistikler', 'Diğer', 'Özetim', 'Sohbet', 'Seçenekler'],
+    uk: ['Усі', 'Бібліотека', 'HUD і приціл', 'Ваш ПК', 'Статистика', 'Інше', 'Мій підсумок', 'Чат', 'Параметри'],
+    vi: ['Tất cả', 'Thư viện', 'HUD và tâm ngắm', 'Máy của bạn', 'Thống kê', 'Khác', 'Tổng kết của tôi', 'Trò chuyện', 'Tùy chọn'],
+    'zh-CN': ['全部', '游戏库', 'HUD 和准星', '你的电脑', '统计', '其他', '我的概览', '聊天', '选项'],
   }
   var lang = document.documentElement.lang || 'es'
   var N = NOMBRES[lang] || NOMBRES.en
@@ -29,16 +29,20 @@
   var hub = function (nombre, color) { return [nombre.toLowerCase(), nombre, color, new RegExp(nombre, 'i')] }
   var SECCIONES = [
     ['todo', N[0], '#1de9d0', null],
-    ['biblioteca', N[1], '#ff9000', /biblioteca|caja de la suerte|car[aá]tula|portada|ficha|ajustes gr[aá]ficos|ubisoft|xbox|game pass|steam|epic|\bgog\b|itch\.io|rockstar|battle\.net|\bea app/i],
+    ['biblioteca', N[1], '#ff9000', /biblioteca|caja de la suerte|car[aá]tula|portada|ficha|ajustes gr[aá]ficos|ubisoft|xbox|game pass|steam|epic|\bgog\b|itch\.io|rockstar|battle\.net|\bea app|b[uú]squeda|colecci[oó]n|horas jugadas|opciones de(l juego| lanzamiento)/i],
     ['savehub', 'SaveHub', '#ff4d5e', /savehub|partidas?\b|\bcopias?\b|\bnube\b/i],
-    hub('LootHub', '#1de9d0'), hub('ShopHub', '#c6ff3d'), hub('SocialHub', '#5b8cff'), hub('FixHub', '#ffe14d'),
+    hub('LootHub', '#1de9d0'), hub('ShopHub', '#c6ff3d'), ['socialhub', 'SocialHub', '#5b8cff', /socialhub|^directos$/i], hub('FixHub', '#ffe14d'),
     ['playhub', 'Play Hub', '#ff9000', /play hub|\bmandos?\b/i],
     ['hud', N[2], '#ff3b3b', /\bhud\b|mirilla/i],
     hub('AimHub', '#b06bff'), hub('ReplayHub', '#ff6a3d'),
     ['bench', 'BenchHub', '#2ee6a0', /benchhub|benchlab|hall of fame/i],
     hub('EmuHub', '#ff3d9a'), hub('TVHub', '#3ddcff'), hub('RemoteHub', '#7c6bff'), hub('DiskHub', '#ffb547'), hub('ProtonHub', '#ff5fc8'),
-    ['pc', N[3], '#3d9bff', /tu pc|sensor|gr[aá]fica\b|procesador|\bram\b|whea|overclock|bater[ií]a|\bdiscos?\b|nvidia|\bamd\b|temperatura|monitor/i],
+    ['pc', N[3], '#3d9bff', /tu pc|\bfps\b|sensor|gr[aá]fica\b|procesador|\bram\b|whea|overclock|bater[ií]a|\bdiscos?\b|nvidia|\bamd\b|temperatura|monitor/i],
     ['estadisticas', N[4], '#3d9bff', /estad[ií]stica/i],
+    ['resumen', N[6], '#ff5fb8', /mi resumen|tu a[nñ]o/i],
+    ['potato', 'POTATO MODE', '#ffd23f', /potato|poca memoria|rendimiento/i],
+    ['chat', N[7], '#ff5fb8', /\bchat\b|discord/i],
+    ['opciones', N[8], '#b06bff', /^opciones$|idiomas?\b|actualizar|privacidad|^datos$|ayuda a mejorar|^avisos$|^ventana$|men[uú]|barra lateral|arranque|bandeja|interfaz|bienvenida|instala|\bplanes\b|^pro$/i],
     ['otros', N[5], '#1de9d0', null]
   ]
   var texto = function (s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML }
@@ -51,8 +55,11 @@
     var m = /^([^:]{2,45}):\s*(.+)$/.exec(l)
     var donde = m ? m[1] : l
     if (m && (NOVEDADES.sugerencia(donde) || NOVEDADES.deQuien(donde))) return ['otros']
-    var de = SECCIONES.filter(function (s) { return s[3] && s[3].test(donde) }).map(function (s) { return s[0] })
-    return de.length ? (m ? de.slice(0, 1) : de) : ['otros']
+    var en = function (s) { return SECCIONES.filter(function (x) { return x[3] && x[3].test(s) }).map(function (x) { return x[0] }) }
+    var de = en(donde)
+    // «LootHub y ShopHub: …» va en los dos; de cada nombre, el primero que encaja (revisión 5, V11-8).
+    if (m) de = donde.split(/,| y | e |·|\/|\+/).map(function (s) { return en(s.trim())[0] }).filter(function (s, i, a) { return s && a.indexOf(s) === i })
+    return de.length ? de : ['otros']
   }
 
   // Pinta en `caja` esas versiones ({ nombre, nota, published_at, body, body_idiomas }), la más nueva primero.

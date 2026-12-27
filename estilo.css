@@ -552,6 +552,13 @@ html[dir="rtl"] .en-beta { margin-right: 0; margin-left: 4px; }
 @media (max-width: 420px) {
   .boton { white-space: normal; text-align: center; }
   .idioma summary { padding: 7px 7px; }
+  .plan .logo { white-space: normal; }
+  .legal a { overflow-wrap: anywhere; }
+}
+/* Más estrechos aún (345 px, revisión 5): «日本語» y «한국어» no cabían al lado del menú. */
+@media (max-width: 370px) {
+  .cabecera .contenedor { gap: 8px; }
+  .idioma summary { padding: 7px 5px; gap: 4px; letter-spacing: 0; }
 }
 
 /* Soporte: elegir Windows o Linux. Sin JavaScript se ve todo. */
