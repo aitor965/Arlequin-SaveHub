@@ -13,7 +13,7 @@
   var DIRECTA = ['26.12.17.beta8', '2026-12-29', 24446868]
   // La versión de Linux del botón «Linux (beta)» (versión, día, bytes de la AppImage, que está en una release de GitHub):
   // la cambia publicar_linux_web.py de GameHub. null = aún no hay AppImage: el botón no sale.
-  var LINUX = ['26.12.0.beta31', '2026-12-30', 205773304]
+  var LINUX = ['26.12.0.beta32', '2026-12-30', 205781496]
   var APPIMAGE = 'https://arlequinsavehub.com/descargas/Arlequin-GameHub-Linux.AppImage'
   // ¿Entra desde Linux de escritorio o Steam Deck? (Android y ChromeOS también dicen «Linux»).
   var ES_LINUX = /Linux|X11/.test(navigator.userAgent) && !/Android|CrOS/.test(navigator.userAgent)
